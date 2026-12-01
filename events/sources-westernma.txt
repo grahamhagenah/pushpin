@@ -17,8 +17,8 @@ umassfac       https://arts.umass.edu/performing-arts/events           music  UM
 ticketmaster   KovZpZAkvdtA                                          music  Calvin Theatre
 bombyx         https://bombyx.live/events/                           music  Bombyx
 # Greenfield Garden Cinemas turns GitHub's servers away (403), though not a browser, so its own site's reader
-# (gardencinemas) is set aside; its showtimes are on Abenity's too, linked to its own site.
-abenity        https://m.movies.abenity.com/theatre?id=3618#https://www.gardencinemas.net/   film   Garden Cinemas
+# (gardencinemas) is set aside; its showtimes are on the BigScreen Cinema Guide's too, linked to its own site.
+bigscreen      https://www.bigscreen.com/Marquee.php?theater=2768#https://www.gardencinemas.net/   film   Garden Cinemas
 marigold       https://marigold.org/                                 music  Marigold Theater
 # The Five Colleges' own calendars: their concerts, plays, dance and screenings, and their talks and readings on
 # the arts; not their students' coursework. Amherst College's kept to its lectures and performances by its own
@@ -31,10 +31,11 @@ wixevents      https://www.theheavyculture.coop/shows                music  The 
 venuepilot     https://www.cityspaceeasthampton.org/all-events/#924  music  CitySpace
 squarespace    https://www.newcitybrewery.com/events-1               music  New City Brewery
 # Tower Theaters (South Hadley): its own site loads its showtimes from a server that turns Pushpin away; the same
-# showtimes are on Abenity's public movie pages.
-abenity        https://m.movies.abenity.com/theatre?id=725#https://www.towertheaters.com/   film   Tower Theaters
-# Agawam Cinemas: its own site turns automated readers away (Incapsula); its showtimes are on Abenity's too.
-abenity        https://m.movies.abenity.com/theatre?id=1316#https://agawamcinemas.org/   film   Agawam Cinemas
+# showtimes are on the BigScreen Cinema Guide's public pages. (Abenity's movie pages had them until they stopped
+# answering.)
+bigscreen      https://www.bigscreen.com/Marquee.php?theater=725#https://www.towertheaters.com/   film   Tower Theaters
+# Agawam Cinemas: its own site turns automated readers away (Incapsula); its showtimes are on BigScreen's too.
+bigscreen      https://www.bigscreen.com/Marquee.php?theater=1316#https://agawamcinemas.org/   film   Agawam Cinemas
 doubleedge     https://doubleedgetheatre.org/events/                 art    Double Edge Theatre
 # Shelburne Falls Memorial Hall's seasons: Pothole Pictures' films, and the Met Opera's Live in HD broadcasts.
 memorialhall   https://shelburnefallsmemorialhall.org/pothole-pictures/   film   Pothole Pictures

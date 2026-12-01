@@ -2017,42 +2017,65 @@ def read_venuepilot(source):
     return events
 
 
-def read_abenity(source):
-    """A cinema's showtimes from Abenity's movie pages (Tower Theaters', South Hadley, whose own site loads them
-    from a server that turns Pushpin away), a day to a page (&date=11/27/2026), for the next two weeks or until a
-    day after the first has none: each film's name (without its rating), poster, cast and running time, what it's
-    about, and its times. Linked to the theater's own site, which its line gives after the #, never to Abenity's: a
-    line without one is a mistake, and fails rather than send anyone to a perks site."""
+# The most of a cinema's days read from the BigScreen Cinema Guide, a page each: two weeks' worth, as Abenity's
+# were, not a month's, which would be a hundred pages a build from a small site for the three cinemas.
+BIGSCREEN_PAGES = 15
+
+
+def read_bigscreen(source):
+    """A cinema's showtimes from the BigScreen Cinema Guide (bigscreen.com/Marquee.php?theater=725), for the
+    small Western Mass cinemas whose own sites turn Pushpin away: Tower Theaters' (South Hadley) loads its
+    showtimes from a server that refuses anything but its own pages, Agawam Cinemas' is behind Incapsula, and
+    Greenfield Garden Cinemas' answers GitHub's servers 403. (Abenity's movie pages, which had the same
+    showtimes, stopped answering at all.) Its page is a day's showtimes, with the days after it in a row of
+    links (&showdate=2026-12-02), followed as far as films are listed, up to BIGSCREEN_PAGES of them: each film's
+    name, poster, running time and times ("9:45a", "2:15": a time without an "a" is after noon), from the
+    ticket link's own 24-hour time where it has one. A film it lists twice on a day (an open-captioned showing
+    apart from the rest) is one listing with all its times. Linked to the theater's own site, which its line
+    gives after the #, never to BigScreen's: a line without one is a mistake, and fails."""
     url, _, home = source["url"].partition("#")
     if not home.startswith("http"):
         raise ValueError("no site of its own to link to: give it after a # in its line")
-    events, empty = [], 0
-    for ahead in range(14):
-        day = today() + timedelta(days=ahead)
-        page = fetch(f"{url}&date={day:%m/%d/%Y}", encoding="cp1252")
-        films = page.split("<div id='movie'>")[1:]
-        if not films:
-            empty += 1
-            if ahead and empty >= 2:
-                break
+    first, last = today(), window_end("film")
+    films, pending, read = {}, [None], set()
+    while pending and len(read) < BIGSCREEN_PAGES:
+        asked = pending.pop(0)
+        read.add(asked)
+        page = fetch(f"{url}&view=sched&showdate={asked:%Y-%m-%d}&sort=date" if asked else url)
+        shown = re.search(r"<h2>Showtimes on \w+, (\w+ \d{1,2}, \d{4})</h2>", page)
+        day = datetime.strptime(shown.group(1), "%B %d, %Y").date() if shown else None
+        read.add(day)  # The first page's, so it isn't read again by its date.
+        later = {date.fromisoformat(on) for on in re.findall(r"[?&](?:amp;)?showdate=(\d{4}-\d{2}-\d{2})", page)}
+        pending += sorted(on for on in later - read - set(pending) if first <= on <= last)
+        if not day or not first <= day <= last:
             continue
-        for film in films:
-            named = re.search(r"<h3>(.*?)</h3>", film, re.S)
-            times = sorted({datetime.strptime(f"{hour}:{minute}", "%H:%M").time()
-                            for hour, minute in re.findall(r"perft=(\d{2}):(\d{2})", film)})
-            if not (named and times):
+        for row in re.findall(r'<tr class="graybar_\d">(.*?)</tr>', page, re.S):
+            named = re.search(r'class="movieNameList">(.*?)</a>', row, re.S)
+            cell = re.search(r'<td class="col_showtimes">(.*?)</td>', row, re.S)
+            if not (named and cell):
                 continue
-            # Without its rating, or the empty brackets a film without one has ("Pinocchio: A True Story ()").
-            title = re.sub(r"\s*\((?:G|PG|PG-13|R|NC-17|NR|Not Rated|Unrated|\s*)\)\s*$", "", text(named.group(1)))
-            said = re.search(r"<span class='synopsis'>(.*?)</span>", film, re.S)
-            runtime = re.search(r"Runtime:</strong>\s*([^<]+)", film)
-            poster = re.search(r"<img src='([^']+)' class='poster'", film)
-            described = about(said.group(1)) if said else []
-            if runtime:
-                described.append(text(runtime.group(1)).rstrip("."))
-            listing = event(source, title, day, times[0], link=home, about=described, image=poster.group(1) if poster else "")
-            events.append(dict(listing, times=times, category="film"))
-    return events
+            # The ticket links' own times (&date=2026-12-01+14:15), or else the times as written, after noon
+            # unless marked "a".
+            times = {time(int(hour), int(minute)) for hour, minute in re.findall(r"date=\d{4}-\d{2}-\d{2}\+(\d{1,2}):(\d{2})", cell.group(1))}
+            if not times:
+                written = re.sub(r'<span class="showcomment">.*?</span>', "", cell.group(1), flags=re.S)
+                times = {time(int(hour) % 12 + (0 if half == "a" else 12), int(minute))
+                         for hour, minute, half in re.findall(r"\b(\d{1,2}):(\d{2})([ap]?)\b", text(written))}
+            if not times:
+                continue
+            title = text(named.group(1))
+            known = films.get((title, day))
+            if known:
+                known["times"] = sorted(set(known["times"]) | times)
+                continue
+            runtime = re.search(r"Running Time: (\d+):(\d{2})", row)
+            # Its poster at the size BigScreen's own film page shows, not the list's thumbnail.
+            poster = re.search(r'<img src="(https://www\.bigscreenimages\.com/Graphics/MovieGraphics/)(?:thumbs/)?([^"]+)"', row)
+            described = [f"{int(runtime.group(1))} hr. {int(runtime.group(2))} mins"] if runtime and runtime.group(1) != "0" else []
+            listing = event(source, title, day, min(times), link=home, about=described,
+                            image="".join(poster.groups()) if poster else "")
+            films[(title, day)] = dict(listing, times=sorted(times), category="film")
+    return list(films.values())
 
 
 def read_double_edge(source):
@@ -4175,7 +4198,7 @@ READERS = {
     "marigold": read_marigold,
     "wixevents": read_wix_events,
     "venuepilot": read_venuepilot,
-    "abenity": read_abenity,
+    "bigscreen": read_bigscreen,
     "doubleedge": read_double_edge,
     "memorialhall": read_memorial_hall,
     "tickettailor": read_tickettailor,
@@ -4564,9 +4587,9 @@ FRESH_SPARE = 3
 # Where a film's own art comes from, in the order they're preferred (a poster from any of them still comes before
 # a still from any): a film database's or a chain's own, never a theater's photograph, as often its lobby as the film.
 PICTURE_HOSTS = ("image.tmdb.org", "img-assets.drafthouse.com", "cms-assets.webediamovies.pro",
-                 # Webedia's posters by a film's number, which Abenity's movie pages give (Tower Theaters', Agawam's):
-                 # without it, the card showed a film's still where its view showed this poster.
-                 "movienewsletters.net",
+                 # The BigScreen Cinema Guide's posters (Tower Theaters', Agawam's, Garden Cinemas'): without it, the
+                 # card showed a film's still where its view showed this poster.
+                 "www.bigscreenimages.com",
                  "indy-systems.imgix.net", "img.vwassets.com", "ticketing.phoenixmovies.net",
                  # New York's cinemas, whose own pictures are each film's still, not the house: BAM's first, cut to
                  # sixteen by nine and 800 pixels wide by its address; Nitehawk's (its uploads' folder at Amazon)

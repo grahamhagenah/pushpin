@@ -135,8 +135,9 @@ ROUTES = [
     ("bso.org/events/nov-27-tli-jazz-ted-rosenthal", "bso_rosenthal.html"),
     ("bso.org/events/h-h-handels-messiah-2026", "bso_messiah.html"),
     ("thefoundryws.com/event/", "foundry.html"),  # Its later pages too: they can be its first again.
-    ("m.movies.abenity.com/theatre?id=725&date=11/24/2026", "abenity.html"),
-    ("m.movies.abenity.com/theatre", "empty.html"),  # Its other days.
+    ("bigscreen.com/Marquee.php?theater=725&view=sched&showdate=2026-12-02&", "bigscreen_day.html"),
+    ("bigscreen.com/Marquee.php?theater=725&view=sched", "empty.html"),  # Its other days.
+    ("bigscreen.com/Marquee.php?theater=725", "bigscreen.html"),  # Today's, Dec 1.
     ("amherst.edu/news/events/calendar?f%5B0%5D=type_of_event%3Alec&f%5B1%5D=type_of_event%3Aperform&page=", "empty.html"),
     ("amherst.edu/news/events/calendar", "amherst.html"),
     ("events.umass.edu/api/2/events", "localist_umass.json"),
@@ -1072,22 +1073,28 @@ class WesternMass(unittest.TestCase):
         self.assertNotIn("SALA: Holiday Ornament Craft Night!", by_title, "not its craft nights")
         self.assertTrue(by_title["The Kwintet"]["about"] and by_title["The Kwintet"]["link"].startswith("https://thefoundryws.com/event/"))
 
-    def test_tower_theaters_from_abenity_linked_to_its_own_site(self):
-        with mock.patch.object(build, "today", lambda: date(2026, 11, 24)):
-            found = build.read_abenity(source("abenity", "https://m.movies.abenity.com/theatre?id=725#https://www.towertheaters.com/",
-                                              "film", "Tower Theaters"))
-        by_title = {item["title"]: item for item in found}
-        self.assertEqual(set(by_title), {"The Hunger Games: Sunrise on the Reaping", "Ebenezer"}, "without their ratings")
-        ebenezer = by_title["Ebenezer"]
-        self.assertEqual((ebenezer["date"], ebenezer["times"]), (date(2026, 11, 24), [time(10, 0), time(13, 0), time(15, 45), time(18, 15)]))
-        self.assertTrue(all(item["link"] == "https://www.towertheaters.com/" for item in found), "the theater's own site, from its line")
-        self.assertTrue(ebenezer["image"] and ebenezer["about"][0].startswith("This November"))
-        self.assertEqual(ebenezer["about"][-1], "1 hr. 56 mins")
-        with self.assertRaises(ValueError, msg="a line without its own site fails, rather than link to Abenity"):
-            build.read_abenity(source("abenity", "https://m.movies.abenity.com/theatre?id=725", "film", "Tower Theaters"))
+    def test_tower_theaters_from_bigscreen_linked_to_its_own_site(self):
+        line = "https://www.bigscreen.com/Marquee.php?theater=725#https://www.towertheaters.com/"
+        with mock.patch.object(build, "today", lambda: date(2026, 12, 1)):
+            found = build.read_bigscreen(source("bigscreen", line, "film", "Tower Theaters"))
+        by_day = {(item["title"], item["date"]): item for item in found}
+        self.assertEqual(len(found), len(by_day), "a film it lists twice on a day (its open-captioned showing apart) is one listing")
+        hexed = by_day["Hexed", date(2026, 12, 1)]
+        self.assertEqual(hexed["times"], [time(9, 45), time(12, 0), time(14, 15), time(16, 30), time(18, 45)],
+                         "all its times that day, the captioned one's (noon) among them; 9:45a in the morning")
+        self.assertEqual(by_day["Hexed", date(2026, 12, 2)]["times"], [time(15, 45), time(18, 15)], "the next day's, from its own page")
+        self.assertEqual({day for _, day in by_day}, {date(2026, 12, 1), date(2026, 12, 2)}, "and none from the days it lists nothing")
+        self.assertEqual(hexed["about"], ["1 hr. 49 mins"])
+        self.assertEqual(hexed["image"], "https://www.bigscreenimages.com/Graphics/MovieGraphics/351537.jpg", "its poster, not the thumbnail")
+        self.assertTrue(all(item["link"] == "https://www.towertheaters.com/" and item["category"] == "film" for item in found),
+                        "the theater's own site, from its line")
+        with self.assertRaises(ValueError, msg="a line without its own site fails, rather than link to BigScreen"):
+            build.read_bigscreen(source("bigscreen", line.split("#")[0], "film", "Tower Theaters"))
         sources = build.read_sources(WESTERN_MASS_SOURCES, "westernma")
-        self.assertTrue(all(re.search(r"#https?://", s["url"]) and "abenity" not in s["url"].split("#")[1]
-                            for s in sources if s["kind"] == "abenity"), "every Abenity line gives its cinema's own site")
+        cinemas = {s["name"] for s in sources if s["kind"] == "bigscreen"}
+        self.assertEqual(cinemas, {"Tower Theaters", "Agawam Cinemas", "Garden Cinemas"})
+        self.assertTrue(all(re.search(r"#https?://", s["url"]) and "bigscreen" not in s["url"].split("#")[1]
+                            for s in sources if s["kind"] == "bigscreen"), "every BigScreen line gives its cinema's own site")
 
     def test_cityspace_from_venuepilot(self):
         answer = json.loads((FIXTURES / "venuepilot.json").read_text())
