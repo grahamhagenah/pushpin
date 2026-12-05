@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a5d7bf4f985b80a18ce2f7430dbff0823ffe6cb@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T214500Z
+DTEND:20261207T234500Z
+SUMMARY:Josephine
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/josephine
+URL:https://coolidge.org/films/josephine
+END:VEVENT
+END:VCALENDAR

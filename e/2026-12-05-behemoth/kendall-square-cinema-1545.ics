@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ce058f4ee8e70a9fe832e9d670355ae0eef5d3e6@pushpin.city
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T204500Z
+DTEND:20261205T224500Z
+SUMMARY:Behemoth!
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/8e15a030-
+ 7fb9-5bfd-abb4-e4a747a4555d
+URL:https://booking.landmarktheatres.com/launch/ticketing/8e15a030-7fb9-5bf
+ d-abb4-e4a747a4555d
+END:VEVENT
+END:VCALENDAR

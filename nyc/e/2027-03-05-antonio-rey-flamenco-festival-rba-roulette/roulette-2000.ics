@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18a887f248f3d6716e33ebe9c0b3948081c394ec@pushpin.city
+DTSTAMP:20270305T000000Z
+DTSTART:20270306T010000Z
+DTEND:20270306T030000Z
+SUMMARY:Antonio Rey: Flamenco Festival (RBA)
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/antonio-rey-flamenco-festival/
+URL:https://roulette.org/event/antonio-rey-flamenco-festival/
+END:VEVENT
+END:VCALENDAR

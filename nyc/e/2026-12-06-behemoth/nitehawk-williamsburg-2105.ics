@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:27a0320b63fdfaa130479da0b51cd87be67e6fd3@pushpin.city
+DTSTAMP:20261206T000000Z
+DTSTART:20261207T020500Z
+DTEND:20261207T040500Z
+SUMMARY:Behemoth!
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/behemoth/
+URL:https://nitehawkcinema.com/williamsburg/movies/behemoth/
+END:VEVENT
+END:VCALENDAR

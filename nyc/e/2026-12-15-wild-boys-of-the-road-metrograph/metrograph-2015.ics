@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a26b7bd29125c4b35ca97ade6bc8c6521455b3d6@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261216T011500Z
+DTEND:20261216T031500Z
+SUMMARY:Wild Boys of the Road
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999005124-wild-boys-of-the-road/
+URL:https://metrograph.com/film/9999005124-wild-boys-of-the-road/
+END:VEVENT
+END:VCALENDAR

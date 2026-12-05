@@ -1,0 +1,215 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Spectacle
+X-WR-CALDESC:What’s coming up at Spectacle\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:53f2283b71d5ce35ab635f582ce1adfdd31ae7fa@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T223000Z
+DTEND:20261206T003000Z
+SUMMARY:The Wacky World of DR. Morgus
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/
+END:VEVENT
+BEGIN:VEVENT
+UID:9286920890b709630f231e380eb9bcf695a91117@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+SUMMARY:Henrietta and Her Dismal Display of Affection
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king
+ -of-filth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king-of-filt
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f130b6d8df38f4d843b174796c42f8b07111af9@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T030000Z
+DTEND:20261206T050000Z
+SUMMARY:Faith of the Abomination
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#faith\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#faith
+END:VEVENT
+BEGIN:VEVENT
+UID:6034c736aef1edff6b926d425e767a5305bf7ee2@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T045500Z
+DTEND:20261206T065500Z
+SUMMARY:Garcia Shorts
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.google.com/url?q=https://www.spectacletheater.com/j
+ effrey-garcia-san-marcos-king-of-filth/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.google.com/url?q=https://www.spectacletheater.com/jeffrey-g
+ arcia-san-marcos-king-of-filth/
+END:VEVENT
+BEGIN:VEVENT
+UID:6470059a437f18337da83218b7fef71e44bad937@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Fist Church
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/fist-church/\nFrom Pushpin NYC
+ : https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/fist-church/
+END:VEVENT
+BEGIN:VEVENT
+UID:928168b06d215d0dcd23c898ad020ec249f3e205@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:Man of the Mountains
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/szots/\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/szots/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b5698ddbdfdd1b105b200a981c410818ea02d9b@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T003000Z
+DTEND:20261207T023000Z
+SUMMARY:The Wacky World of DR. Morgus
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/
+END:VEVENT
+BEGIN:VEVENT
+UID:42f472b985736a90024dc42eb18aba46193cfc0c@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T030000Z
+DTEND:20261208T050000Z
+SUMMARY:Shutka Book of Records
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/a-glimpse-of-macedonia/\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/a-glimpse-of-macedonia/
+END:VEVENT
+BEGIN:VEVENT
+UID:23c3f4b1568dd88b0239c645517c765f5aa42b2f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T003000Z
+DTEND:20261209T023000Z
+SUMMARY:Faith of the Abomination
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#faith\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#faith
+END:VEVENT
+BEGIN:VEVENT
+UID:17d48da36da2abd95228841b31ccff9068d55550@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T030000Z
+DTEND:20261209T050000Z
+SUMMARY:Marjoe
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#marjoe\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#marjoe
+END:VEVENT
+BEGIN:VEVENT
+UID:e76d3d4ea7504f00a0de5fe0580669845f4e3afc@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T003000Z
+DTEND:20261210T023000Z
+SUMMARY:Howling for God Q and a
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#howling\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#howling
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9bac790ec1af4fad98bb95551ccba66e40aced@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T030000Z
+DTEND:20261210T050000Z
+SUMMARY:Digging
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/a-glimpse-of-macedonia/\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/a-glimpse-of-macedonia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2f290421a08e286d0645e8e7ed25461f85777952@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261211T003000Z
+DTEND:20261211T023000Z
+SUMMARY:Wacky World of DR. Morgus
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/
+END:VEVENT
+BEGIN:VEVENT
+UID:a12af135251e4e0fecbba65877bd54a6c4e33883@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261211T030000Z
+DTEND:20261211T050000Z
+SUMMARY:Bubblegum
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.google.com/url?q=https://www.spectacletheater.com/j
+ effrey-garcia-san-marcos-king-of-filth/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.google.com/url?q=https://www.spectacletheater.com/jeffrey-g
+ arcia-san-marcos-king-of-filth/
+END:VEVENT
+BEGIN:VEVENT
+UID:875a7c7f2829a3b579f119ce2195dc22cae9609a@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261211T220000Z
+DTEND:20261212T000000Z
+SUMMARY:Holiday Traditions
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/szots/\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/szots/
+END:VEVENT
+BEGIN:VEVENT
+UID:0470ec3647a45a7466ece27e87f1fbb8d9f7af1c@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:Marjoe (w/Q&A)
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#marjoe\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#marjoe
+END:VEVENT
+BEGIN:VEVENT
+UID:23fd36e7c0ea3e1816eee10da3a5e660cb672e60@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T030000Z
+DTEND:20261212T050000Z
+SUMMARY:Faith of the Abomination
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#faith\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#faith
+END:VEVENT
+BEGIN:VEVENT
+UID:7c206f12ef7b2688ccb3777cfb4473ca6a628ebf@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T045500Z
+DTEND:20261212T065500Z
+SUMMARY:Psychovision
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/psychotic-holidays-two-more-fr
+ om-passeri/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/psychotic-holidays-two-more-from-passe
+ ri/
+END:VEVENT
+END:VCALENDAR

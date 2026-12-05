@@ -1,0 +1,913 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Garden Cinemas
+X-WR-CALDESC:What’s coming up at Garden Cinemas\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:d248e6d8ef547510b2f58baf0f8f25d231fd0c98@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:Hershey
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 11am\, 1:20pm\, 4:30pm\n1 hr. 50 mins\nhttps://www.garde
+ ncinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:4fa33df76772ca56381ebbf948a55bc6a4517c8f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:The Year Without a Santa Claus
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:https://www.gardencinemas.net/\nFrom Pushpin Western Mass: http
+ s://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:de18661a509424cdf60457adb47bb392f259e8cb@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T163000Z
+DTEND:20261205T183000Z
+SUMMARY:Paper Tiger
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 11:30am\, 9:30pm\n1 hr. 55 mins\nhttps://www.gardencinem
+ as.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:d022a32820f4c05c44c14a3448a5677e0935c51f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
+SUMMARY:Focker In-Law
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 2:20pm\, 4:45pm\, 7:10pm\, 9:30pm\n1 hr. 46 mins\
+ nhttps://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpi
+ n.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:a053b82feff6e3ee9a85a26527dbbe4b22f63102@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
+SUMMARY:The Gallerist
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 2:10pm\, 7:15pm\n1 hr. 34 mins\nhttps://www.garde
+ ncinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ad594bb31b79c8d46bd681cf41b733a0d2bb762@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 3pm\, 6:15pm\, 9pm\n2 hr. 30 mins\nhttps://www.ga
+ rdencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernm
+ a/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:c9d61c6819446dbbe4ca8d9d2c04bc54441bb49c@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T173000Z
+DTEND:20261205T193000Z
+SUMMARY:Violent Night 2
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:30pm\, 3:45pm\, 6:30pm\, 9:30pm\n1 hr. 50 mins\nhttps
+ ://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city
+ /westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f006e65215fa58e480e3ba84ecbbf1bc6a470b0@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T174500Z
+DTEND:20261205T194500Z
+SUMMARY:Hexed
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:45pm\, 3:30pm\, 6pm\, 8:30pm\n1 hr. 49 mins\nhttps://
+ www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:39c620f7fdaf94da1b90c243426ac26142d49d1c@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 2pm\, 7pm\n1 hr. 58 mins\nhttps://www.gardencinemas.net/
+ \nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:9d22c7dc01453968dfa4e1c5ad114dc953f3dbdb@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T204500Z
+DTEND:20261205T224500Z
+SUMMARY:November 1963
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:45pm\, 9:30pm\n2 hr. 0 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:18f64c3b96da254efd10b02bd6283a56fc38b2a4@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T213000Z
+DTEND:20261205T233000Z
+SUMMARY:I Play Rocky
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 4:30pm\, 9:30pm\n2 hr. 8 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:85bf01d2865047760b1d02c9723f31131e28c913@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T233000Z
+DTEND:20261206T013000Z
+SUMMARY:Romeo and Juliet
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 6 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:eb77e558d8e1f6878472a0734b5cc21b69558e18@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Focker In-Law
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 2:20pm\, 4:40pm\, 7pm\n1 hr. 46 mins\nhttps://www
+ .gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/weste
+ rnma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:44d4d9db41ebc34bb7caca40ecae721478516b21@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Hershey
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 5:05pm\n1 hr. 50 mins\nhttps://www.gardencinemas.
+ net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:c8b97da943757ced41b90248997d7a752d5b62aa@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:The Gallerist
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 2:10pm\, 7:15pm\n1 hr. 34 mins\nhttps://www.garde
+ ncinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:f07a8fb34d1522e29288005c1077d4760daa5d9a@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 3pm\, 6pm\n2 hr. 30 mins\nhttps://www.gardencinem
+ as.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:868cbb65d611fa1cd7e28a9d6104026a5edbf9c3@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 5pm\n1 hr. 58 mins\nhttps://www.gardencinemas.net
+ /\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9b25765e416cb3f7335348391b06497b2b07bab@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T173000Z
+DTEND:20261206T193000Z
+SUMMARY:Violent Night 2
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:30pm\, 3:30pm\, 6:30pm\n1 hr. 50 mins\nhttps://www.ga
+ rdencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernm
+ a/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2f43d9710a3c89b16f7f30d55d77ebf0444e54f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T174500Z
+DTEND:20261206T194500Z
+SUMMARY:Hexed
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:45pm\, 3:30pm\, 6pm\n1 hr. 49 mins\nhttps://www.garde
+ ncinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:0d34b8e9ac2227d64979a8b321b8294c88da7c88@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T193000Z
+DTEND:20261206T213000Z
+SUMMARY:November 1963
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 2:30pm\, 7:30pm\n2 hr. 0 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:626d2582439789644e1ee020080466ed44339bf4@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T193000Z
+DTEND:20261206T213000Z
+SUMMARY:Paper Tiger
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 2:30pm\, 7:30pm\n1 hr. 55 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:3b8a3c045cc502dee7d5e78f25f1e87f83317a3e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T213000Z
+DTEND:20261206T233000Z
+SUMMARY:I Play Rocky
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 8 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e3dbebb253edf0fa136f6efb1cf848a57c7d2cf7@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T203000Z
+DTEND:20261207T223000Z
+SUMMARY:Hexed
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 49 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:666923dcdd4564010c8c413989e284228096c55e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T203000Z
+DTEND:20261207T223000Z
+SUMMARY:I Play Rocky
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 8 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:023bfe94ef4eee7e9f4d3e5af71295b1ec0c0a58@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T203000Z
+DTEND:20261207T223000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6pm\n2 hr. 30 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0651060f474adb2191b3dc6ebca1d2697772518@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T203000Z
+DTEND:20261207T223000Z
+SUMMARY:Violent Night 2
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:45pm\n1 hr. 50 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:a5b359756b7b06db1099daf07c57b08696cdbdac@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T210000Z
+DTEND:20261207T230000Z
+SUMMARY:Focker In-Law
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 4pm\, 6:45pm\n1 hr. 46 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e4631275c83afb90189c911524b2f4cf12e4ffb8@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T210000Z
+DTEND:20261207T230000Z
+SUMMARY:Hershey
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 50 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:9662a011ad2b4310ee851513800fe124f24e1623@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T211500Z
+DTEND:20261207T231500Z
+SUMMARY:Paper Tiger
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 55 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:283de915539a05fed4f572eb5fadaec14019bad2@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T231500Z
+DTEND:20261208T011500Z
+SUMMARY:Romeo and Juliet
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 6 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a39bc6011518a6bf35075bcc3f6c1099f541717@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T233000Z
+DTEND:20261208T013000Z
+SUMMARY:Father of the Bride
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 32 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:75ee8a8c3ae1ba01fcd784a5403a81372254124a@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T233000Z
+DTEND:20261208T013000Z
+SUMMARY:November 1963
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 0 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:08dc69851f1d6575afae169645d88aee6ceadc2b@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T000000Z
+DTEND:20261208T020000Z
+SUMMARY:The Gallerist
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 34 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:8a4ae17eb27d8d85e39436c30083344fd6b9c730@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T203000Z
+DTEND:20261208T223000Z
+SUMMARY:Hexed
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6pm\n1 hr. 49 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:38e546df607bfc83e310abf4f4670d4580e4626f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T203000Z
+DTEND:20261208T223000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6pm\n2 hr. 30 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:5c2e7fb2c7b95904b39e5f2081d977884a15bad1@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T203000Z
+DTEND:20261208T223000Z
+SUMMARY:Violent Night 2
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:45pm\n1 hr. 50 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:507face5252eeb9e29e3d75a1c8a60d5f382e500@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T204500Z
+DTEND:20261208T224500Z
+SUMMARY:Wild Horse Nine
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 58 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:55712135c9296412bfdb917ebdfca5253816d430@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T210000Z
+DTEND:20261208T230000Z
+SUMMARY:Focker In-Law
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 4pm\, 6:45pm\n1 hr. 46 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:21a6574a10a799cb773843fe1d638aaa23f759fd@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T210000Z
+DTEND:20261208T230000Z
+SUMMARY:Hershey
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 50 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:bb8d1e9776c07b4f7538c2400663feddb13481b9@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T211500Z
+DTEND:20261208T231500Z
+SUMMARY:Paper Tiger
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 55 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:f85c0d5d17cb966043d07662598ac5b181a17b6f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T233000Z
+DTEND:20261209T013000Z
+SUMMARY:I Play Rocky
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 8 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:deb4c5c57fb19b84cebe66410e065255f0d484f9@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T233000Z
+DTEND:20261209T013000Z
+SUMMARY:November 1963
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 0 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:9115fa3fbb85c97e91c971a582c651292d5f136b@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T000000Z
+DTEND:20261209T020000Z
+SUMMARY:The Gallerist
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 34 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:73627226f1c61e0eb1e058775a5ef2a8a4103888@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T203000Z
+DTEND:20261209T223000Z
+SUMMARY:Hexed
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6pm\n1 hr. 49 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:55e8258f3e771c5a58fd090a7d2a65413ed0d519@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T203000Z
+DTEND:20261209T223000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6pm\n2 hr. 30 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:bc8e91a8e80f278544f1fc29af4523251568b39a@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T203000Z
+DTEND:20261209T223000Z
+SUMMARY:Violent Night 2
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:45pm\n1 hr. 50 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:0c7f8a50bdbf73e1d46c881f8a055867b2900249@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T204500Z
+DTEND:20261209T224500Z
+SUMMARY:Wild Horse Nine
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 58 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e49eba3ea23d94af87c3dab9df19fc19feb66520@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T210000Z
+DTEND:20261209T230000Z
+SUMMARY:Focker In-Law
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 4pm\, 6:45pm\n1 hr. 46 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:907178f99b5d08c1e1e96087ed192330ff5e12d4@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T210000Z
+DTEND:20261209T230000Z
+SUMMARY:Hershey
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 50 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2c17a54c29a8c8f9ed4cede290e183154065099@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T211500Z
+DTEND:20261209T231500Z
+SUMMARY:Paper Tiger
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 55 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9ac546d8af45f63f25fc3a79959f5ab5fc4bb00@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T233000Z
+DTEND:20261210T013000Z
+SUMMARY:I Play Rocky
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 8 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:13dc5bc9357eab0ab3c12c0845a77b35a79dfddc@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T233000Z
+DTEND:20261210T013000Z
+SUMMARY:November 1963
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 0 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:c3337b32362c6ee4bf75a37e5faebb8932f927f8@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T000000Z
+DTEND:20261210T020000Z
+SUMMARY:The Gallerist
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 34 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:3d456c286558933b1e12ad27a17d64d44e33852d@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T203000Z
+DTEND:20261210T223000Z
+SUMMARY:Hershey
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 50 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:bc196026531673baa20b80facd81fe6a27e29583@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T203000Z
+DTEND:20261210T223000Z
+SUMMARY:Hexed
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6pm\n1 hr. 49 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:a38f7994038e83f98a5c14b49488db3830c7151a@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T203000Z
+DTEND:20261210T223000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6pm\n2 hr. 30 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc9767f8522e3351a1d4fe2ded118184f9d10844@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T203000Z
+DTEND:20261210T223000Z
+SUMMARY:Violent Night 2
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:45pm\n1 hr. 50 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:c336b389b50a062e2cb0a7606953cf94a10cdbcd@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T203000Z
+DTEND:20261210T223000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:15pm\n1 hr. 55 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e548d2c57ec720f6f15e59d2415de8822cb8136f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T210000Z
+DTEND:20261210T230000Z
+SUMMARY:Paper Tiger
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 55 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:43672a3fcd942e2e44772f9492a5997ad23c0f04@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T210000Z
+DTEND:20261210T230000Z
+SUMMARY:The Gallerist
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 34 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb42a7165ccd0bbe51019093a569938f0a427e69@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T233000Z
+DTEND:20261211T013000Z
+SUMMARY:I Play Rocky
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 8 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:3c1432ca657c98e967faa6420b444ce123461f06@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T233000Z
+DTEND:20261211T013000Z
+SUMMARY:November 1963
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 0 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:738e4e6aa2887f1e3e287538a3a5f245c75fad95@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T234500Z
+DTEND:20261211T014500Z
+SUMMARY:Focker In-Law
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 46 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:42a800dd51dfc0a697c2cfac36d93311e80833ea@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261211T173000Z
+DTEND:20261211T193000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:30pm\, 3:30pm\, 6:30pm\, 9:15pm\n1 hr. 55 mins\nhttps
+ ://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city
+ /westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:d98ab2cbdef0b0d9ea6c476ccebe369ed4d2f90d@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Rudolph the Red-Nosed Reindeer 4D
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:https://www.gardencinemas.net/\nFrom Pushpin Western Mass: http
+ s://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:f6d19e39cae1547f64fd07e6b02a1106d42a0cc0@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:30pm\, 3:30pm\, 6:15pm\, 9pm\n1 hr. 55 mins\nhttps://
+ www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:4d462038f52aae5cbcfc8342116163115d0d2f18@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T233000Z
+DTEND:20261213T013000Z
+SUMMARY:High Society
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 51 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:d739aa2c9bc48a4b40f365cf4a1a577b80a3919f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T233000Z
+DTEND:20261213T013000Z
+SUMMARY:Moulin Rouge!
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 6 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:c9a4b542a855c3d4a0b0ea41503635e890001fe7@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 1pm\, 3:45pm\, 6:30pm\n1 hr. 55 mins\nhttps://www.garden
+ cinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:41ef7d19be0d2589e30a130493e5eb9412b2138b@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Moulin Rouge!
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 6 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:32b2594a276d44197b06884840d602ad097d1a31@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261214T203000Z
+DTEND:20261214T223000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:15pm\n1 hr. 55 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e53ac24c006ed43a0149f5ea9491004af767396@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261215T203000Z
+DTEND:20261215T223000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:15pm\n1 hr. 55 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:30fe0e8d615cf4397a251e6ebbf0c353a747e8b1@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261216T203000Z
+DTEND:20261216T223000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:15pm\n1 hr. 55 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:20d39fd5f5d7da4a3aa33ec7bb8455413e4c3fa3@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261217T203000Z
+DTEND:20261217T223000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 45 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:259b80a20535c06c0b00aa9fceb8c62863dce94a@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261217T203000Z
+DTEND:20261217T223000Z
+SUMMARY:Dune: Part Three
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:45pm\n2 hr. 31 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:29a9f062b3d5566d340d8eac901b3471dabf23a8@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261217T203000Z
+DTEND:20261217T223000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:15pm\n1 hr. 55 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:945f588a8226cbca69ce91d37b5cd5d3a380bd6c@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T000000Z
+DTEND:20261218T020000Z
+SUMMARY:Avengers: Doomsday in 3D
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 45 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:72f5dd7cc98cdd5c7a0e5e8954abd8e5956e1f88@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 1:30pm\, 5pm\, 6pm\, 8:30pm\n2 hr. 45 mins\nhttps
+ ://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city
+ /westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:12b962e1c9f23e80d614a6712232c0a562f12d90@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
+SUMMARY:Dune: Part Three
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 12:45pm\, 3:05pm\, 4pm\, 6:10pm\, 7:15pm\, 9:15pm
+ \n2 hr. 31 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Western Mass
+ : https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:be162415be0355c7c8b275c8b8227ae7c48c7731@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T200000Z
+DTEND:20261218T220000Z
+SUMMARY:Avengers: Doomsday in 3D
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3pm\, 9pm\n2 hr. 45 mins\nhttps://www.gardencinemas.net/
+ \nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:25b8f5bc5788e8c03c88e0ad733278717f922422@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T231500Z
+DTEND:20261219T011500Z
+SUMMARY:It's a Wonderful Life - 80th Anniversary
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:2 hr. 15 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+END:VCALENDAR

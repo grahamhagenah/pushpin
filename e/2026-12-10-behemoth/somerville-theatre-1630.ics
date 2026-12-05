@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68b10a4845df17ab62521443c74854741723a291@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T213000Z
+DTEND:20261210T233000Z
+SUMMARY:Behemoth!
+LOCATION:Somerville Theatre\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.somervilletheatre.com/production/behemoth/
+URL:https://www.somervilletheatre.com/production/behemoth/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:470edd7080985a581bc2adba5d8f9d5b7b8237fb@pushpin.city
+DTSTAMP:20270214T000000Z
+DTSTART:20270214T170000Z
+DTEND:20270214T190000Z
+SUMMARY:Brian O’Donovan Legacy Series: Dallahan Special Brunch Show
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1943
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1943
+END:VEVENT
+END:VCALENDAR

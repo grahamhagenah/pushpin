@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Agawam Cinemas
+X-WR-CALDESC:What’s coming up at Agawam Cinemas\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:eafe388d717ae861a2671c15130ac661b442d287@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T171500Z
+DTEND:20261205T191500Z
+SUMMARY:Ebenezer
+LOCATION:Agawam Cinemas\, 866 Suffield St\, Agawam\, MA 01001
+DESCRIPTION:Times: 12:15pm\, 2:15pm\, 4:15pm\, 6:15pm\, 8:15pm\n1 hr. 55 mi
+ ns\nhttps://agawamcinemas.org/\nFrom Pushpin Western Mass: https://pushpin
+ .city/westernma/
+URL:https://agawamcinemas.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:b70203b8f592b7691265c053fd41c43ae8674c42@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T173000Z
+DTEND:20261205T193000Z
+SUMMARY:The Cat in the Hat
+LOCATION:Agawam Cinemas\, 866 Suffield St\, Agawam\, MA 01001
+DESCRIPTION:Times: 12:30pm\, 2:15pm\, 4pm\, 5:45pm\, 7:30pm\n1 hr. 54 mins\
+ nhttps://agawamcinemas.org/\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://agawamcinemas.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:1618cc04589f4bc977e83969c801b3d80606d151@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T171500Z
+DTEND:20261206T191500Z
+SUMMARY:Ebenezer
+LOCATION:Agawam Cinemas\, 866 Suffield St\, Agawam\, MA 01001
+DESCRIPTION:Times: 12:15pm\, 2:15pm\, 4:15pm\, 6:15pm\, 8:15pm\n1 hr. 55 mi
+ ns\nhttps://agawamcinemas.org/\nFrom Pushpin Western Mass: https://pushpin
+ .city/westernma/
+URL:https://agawamcinemas.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:148f8c040f3974e870bdf1b760211be22742886a@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T173000Z
+DTEND:20261206T193000Z
+SUMMARY:The Cat in the Hat
+LOCATION:Agawam Cinemas\, 866 Suffield St\, Agawam\, MA 01001
+DESCRIPTION:Times: 12:30pm\, 2:15pm\, 4pm\, 5:45pm\, 7:30pm\n1 hr. 54 mins\
+ nhttps://agawamcinemas.org/\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://agawamcinemas.org/
+END:VEVENT
+END:VCALENDAR

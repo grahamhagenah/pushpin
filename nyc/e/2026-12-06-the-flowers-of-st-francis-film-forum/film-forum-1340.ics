@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a74e66cabfec37227aa7531a694168f831cdcd28@pushpin.city
+DTSTAMP:20261206T000000Z
+DTSTART:20261206T184000Z
+DTEND:20261206T204000Z
+SUMMARY:The Flowers of ST. Francis
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/the-flowers-of-st-francis-rossellini
+ -120
+URL:https://filmforum.org/film/the-flowers-of-st-francis-rossellini-120
+END:VEVENT
+END:VCALENDAR

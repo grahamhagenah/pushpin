@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:81c0e11451bce73f3d038abb29e9d7a99fd53e0a@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART:20261209T210000Z
+DTEND:20261209T230000Z
+SUMMARY:Behemoth!
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/behemoth
+URL:https://www.westnewtoncinema.com/movie/behemoth
+END:VEVENT
+END:VCALENDAR

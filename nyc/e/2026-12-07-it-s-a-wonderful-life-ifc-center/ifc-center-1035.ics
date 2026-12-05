@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:49ff360a2f1355e91f9bf12469c259e35d3e252c@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T153500Z
+DTEND:20261207T173500Z
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/its-a-wonderful-life/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+END:VCALENDAR

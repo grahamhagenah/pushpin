@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6ef0bb31a0a0f5f4dd75f6adce46a8ebab844c06@pushpin.city
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:National Lampoon's Christmas Vacation
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/national-lampoons-christmas-
+ vacation
+URL:https://drafthouse.com/boston/show/national-lampoons-christmas-vacation
+END:VEVENT
+END:VCALENDAR

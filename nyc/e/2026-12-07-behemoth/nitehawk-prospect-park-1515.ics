@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d94f1b506976ab08b9f203e92c8f239729a39cc@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T201500Z
+DTEND:20261207T221500Z
+SUMMARY:Behemoth!
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/behemoth/
+URL:https://nitehawkcinema.com/prospectpark/movies/behemoth/
+END:VEVENT
+END:VCALENDAR

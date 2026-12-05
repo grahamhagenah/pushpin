@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c0fbacd9d163fa9194ff0555a4e7b001ee645a3@pushpin.city
+DTSTAMP:20270121T000000Z
+DTSTART:20270121T223000Z
+DTEND:20270122T003000Z
+SUMMARY:Art as Invitation: Reflect & Respond
+LOCATION:Brattleboro Museum & Art Center\, 10 Vernon St\, Brattleboro\, VT 
+ 05301
+DESCRIPTION:https://www.brattleboromuseum.org/event/art-as-invitation/
+URL:https://www.brattleboromuseum.org/event/art-as-invitation/
+END:VEVENT
+END:VCALENDAR

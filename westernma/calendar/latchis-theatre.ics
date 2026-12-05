@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Latchis Theatre
+X-WR-CALDESC:What’s coming up at Latchis Theatre\, from Pushpin Western M
+ ass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:fdc879fd6f1d3b185ab9958f4fef6ff60d47ea5e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
+SUMMARY:The Met: Live in HD – Samson et Dalila – Dec. 5
+LOCATION:Latchis Theatre\, 50 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:The Metropolitan Opera’s 2026-27 Live in HD season continues 
+ with Camille Saint Saens’ Samson et Dalila on Saturday\, Dec. 5\, at the
+  Latchis Theatre. Please note the special start time of 12 noon.\nhttps://
+ latchis.com/event/the-met-live-in-hd-samson-et-dalila-dec-5/\nFrom Pushpin
+  Western Mass: https://pushpin.city/westernma/
+URL:https://latchis.com/event/the-met-live-in-hd-samson-et-dalila-dec-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2020c3d4e6b1e02fc02ba9d40f2711a4bf0c446e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Joel Veena: Ragas & Sagas
+LOCATION:Latchis Theatre\, 50 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:Original and traditional music played on the Indian slide guita
+ r alongside dynamic storytelling\; fascinating tales from the lore of Hind
+ ustani music. Accompanied by Yousuf Kerai on tabla. An immersive performan
+ ce experience in which the rich atmosphere of traditional ragas is woven i
+ nto deftly told stories\; guiding and uplifting the imagination of the aud
+ ience while celebrating and continuing the rich tradition of Hindustani cl
+ assical music.\nhttps://latchis.com/event/joel-veena-ragas-sagas/\nFrom Pu
+ shpin Western Mass: https://pushpin.city/westernma/
+URL:https://latchis.com/event/joel-veena-ragas-sagas/
+END:VEVENT
+BEGIN:VEVENT
+UID:a402ccde4ed42ac559d1aa7ccb5a221195b75eb2@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261215T000000Z
+DTEND:20261215T020000Z
+SUMMARY:Windham Philharmonic: Beethoven with Holiday Treats – Dec. 14
+LOCATION:Latchis Theatre\, 50 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:The Windham Philharmonic keeps its December custom with Beethov
+ en\, three days before the anniversary of his baptism in Bonn. Music Direc
+ tor Hugh Keelan conducts Beethoven’s Symphony No. 4\, Liszt’s Hungaria
+ n Rhapsody No. 2\, and other traditional Holiday treats\, at the Latchis T
+ heatre on Monday\, Dec. 14\, at 7:00pm.\nhttps://latchis.com/event/windham
+ -philharmonic-beethoven-with-holiday-treats-dec-14/\nFrom Pushpin Western 
+ Mass: https://pushpin.city/westernma/
+URL:https://latchis.com/event/windham-philharmonic-beethoven-with-holiday-t
+ reats-dec-14/
+END:VEVENT
+END:VCALENDAR

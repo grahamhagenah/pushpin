@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f1608e8f69441da1be1b2d79a02cc2f102636d7b@pushpin.city
+DTSTAMP:20270303T000000Z
+DTSTART:20270303T173000Z
+DTEND:20270303T193000Z
+SUMMARY:Gallery Talk: Alfonso Ossorio: Line and Lineage
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:https://harvardartmuseums.org/event/4195
+URL:https://harvardartmuseums.org/event/4195
+END:VEVENT
+END:VCALENDAR

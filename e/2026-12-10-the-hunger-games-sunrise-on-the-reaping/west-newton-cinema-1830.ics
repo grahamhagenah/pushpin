@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:21a91aa2e5687e0ab668ca2f280b535856581d02@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T233000Z
+DTEND:20261211T013000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/the-hunger-games-sunrise
+ -on-the-reaping
+URL:https://www.westnewtoncinema.com/movie/the-hunger-games-sunrise-on-the-
+ reaping
+END:VEVENT
+END:VCALENDAR

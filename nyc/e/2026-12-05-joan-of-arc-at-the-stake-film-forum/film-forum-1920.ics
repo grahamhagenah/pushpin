@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5f53b5491cc16c2e042679ff7e29bed5aef5d9a4@pushpin.city
+DTSTAMP:20261205T000000Z
+DTSTART:20261206T002000Z
+DTEND:20261206T022000Z
+SUMMARY:Joan of Arc at the Stake
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/joan-of-arc-at-the-stake-rossellini-
+ 120
+URL:https://filmforum.org/film/joan-of-arc-at-the-stake-rossellini-120
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c2022e1f6c81d01f83c8c0a9f534bc8a2c214e6b@pushpin.city
+DTSTAMP:20261206T000000Z
+DTSTART:20261206T223000Z
+DTEND:20261207T003000Z
+SUMMARY:Joan of Arc (1948)
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/joan-of-arc-rossellini-120
+URL:https://filmforum.org/film/joan-of-arc-rossellini-120
+END:VEVENT
+END:VCALENDAR

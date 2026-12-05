@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:350f604b0eec2869ccc5c862356011bf22b79f99@pushpin.city
+DTSTAMP:20261208T000000Z
+DTSTART:20261209T000000Z
+DTEND:20261209T020000Z
+SUMMARY:Boston Conservatory Orchestra: "United Nations General Assembly: A 
+ Concert for Peace” at Carnegie Hall
+LOCATION:Boston Conservatory\, 881 Seventh Avenue\, New York\, MA 10019
+DESCRIPTION:https://bostonconservatory.berklee.edu/events/boston-conservato
+ ry-orchestra-united-nations-general-assembly-a-concert-for-peace-at-carneg
+ ie-hall
+URL:https://bostonconservatory.berklee.edu/events/boston-conservatory-orche
+ stra-united-nations-general-assembly-a-concert-for-peace-at-carnegie-hall
+END:VEVENT
+END:VCALENDAR

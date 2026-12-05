@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8b98d59592bf343f330f1d80365d5f63cbb5ef11@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T012000Z
+DTEND:20261208T032000Z
+SUMMARY:Germany\, Year Zero
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/germany-year-zero-rossellini-120
+URL:https://filmforum.org/film/germany-year-zero-rossellini-120
+END:VEVENT
+END:VCALENDAR

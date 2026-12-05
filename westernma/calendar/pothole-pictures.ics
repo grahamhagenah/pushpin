@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Pothole Pictures
+X-WR-CALDESC:What’s coming up at Pothole Pictures\, from Pushpin Western 
+ Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:4fceca19281768f7fb537e4b96c4944ec4acbf09@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T003000Z
+DTEND:20261207T023000Z
+SUMMARY:Jack London’s Martin Eden December 4 & 5
+LOCATION:Pothole Pictures\, 51 Bridge St\, Shelburne Falls\, MA 01370
+DESCRIPTION:https://shelburnefallsmemorialhall.org/jack-londons-martin-eden
+ /\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://shelburnefallsmemorialhall.org/jack-londons-martin-eden/
+END:VEVENT
+BEGIN:VEVENT
+UID:8890d552bc10bb87787d107af05a595cd4a49f43@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:It’s a Wonderful Life (1946) December 18 & 19
+LOCATION:Pothole Pictures\, 51 Bridge St\, Shelburne Falls\, MA 01370
+DESCRIPTION:Free live music at 7 pm: Friday: Outfielders: “Old-time fiddl
+ e\, mandolin & banjo tunes” Saturday: Shelburne Falls old-time jam sessi
+ on\nhttps://shelburnefallsmemorialhall.org/its-a-wonderful-life-1946/\nFro
+ m Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://shelburnefallsmemorialhall.org/its-a-wonderful-life-1946/
+END:VEVENT
+BEGIN:VEVENT
+UID:c1346fbafb09c1494b477eb6c762f9ff9ace9af6@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261220T003000Z
+DTEND:20261220T023000Z
+SUMMARY:It’s a Wonderful Life (1946) December 18 & 19
+LOCATION:Pothole Pictures\, 51 Bridge St\, Shelburne Falls\, MA 01370
+DESCRIPTION:Free live music at 7 pm: Friday: Outfielders: “Old-time fiddl
+ e\, mandolin & banjo tunes” Saturday: Shelburne Falls old-time jam sessi
+ on\nhttps://shelburnefallsmemorialhall.org/its-a-wonderful-life-1946/\nFro
+ m Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://shelburnefallsmemorialhall.org/its-a-wonderful-life-1946/
+END:VEVENT
+END:VCALENDAR

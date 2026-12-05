@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8eacbccebdd7d6c670381fcc425ab533f7155536@pushpin.city
+DTSTAMP:20270227T000000Z
+DTSTART:20270227T190000Z
+DTEND:20270227T210000Z
+SUMMARY:Concert Reading: A Revelation of Character
+LOCATION:Bombyx\, 130 Pine St\, Florence\, MA 01062
+DESCRIPTION:https://bombyx.live/events/concert-reading-a-revelation-of-char
+ acter/
+URL:https://bombyx.live/events/concert-reading-a-revelation-of-character/
+END:VEVENT
+END:VCALENDAR

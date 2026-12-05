@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3f8d3f37996df1511eb1a509c1afcc6ed64d5ff8@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T184000Z
+DTEND:20261207T204000Z
+SUMMARY:Nuisance Bear
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/nuisance-bear/
+URL:https://www.ifccenter.com/films/nuisance-bear/
+END:VEVENT
+END:VCALENDAR

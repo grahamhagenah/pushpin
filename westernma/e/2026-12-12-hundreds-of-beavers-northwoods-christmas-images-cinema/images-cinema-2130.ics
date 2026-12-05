@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a303cd5e97806251c45b3fc4d447909e40202721@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:Hundreds of Beavers: Northwoods Christmas
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/hundreds-of-beavers-northwoo
+ ds-christmas
+URL:https://www.imagescinema.org/movie/hundreds-of-beavers-northwoods-chris
+ tmas
+END:VEVENT
+END:VCALENDAR

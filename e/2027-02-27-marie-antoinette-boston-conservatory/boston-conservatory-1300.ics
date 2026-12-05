@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eed0f147816545407bd2770338737daff00238b2@pushpin.city
+DTSTAMP:20270227T000000Z
+DTSTART:20270227T180000Z
+DTEND:20270227T200000Z
+SUMMARY:Marie Antoinette
+LOCATION:Boston Conservatory\, 31 Hemenway Street\, Boston\, MA 02115
+DESCRIPTION:https://bostonconservatory.berklee.edu/events/i-marie-antoinett
+ e-i
+URL:https://bostonconservatory.berklee.edu/events/i-marie-antoinette-i
+END:VEVENT
+END:VCALENDAR

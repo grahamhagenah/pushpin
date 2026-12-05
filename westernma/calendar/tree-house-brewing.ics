@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Tree House Brewing
+X-WR-CALDESC:What’s coming up at Tree House Brewing\, from Pushpin Wester
+ n Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:856008a7dbc4d464d3bc8f01690e6b9e92eac862@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Eggy (Night 1)
+LOCATION:Tree House Brewing\, 1 Community Pl\, South Deerfield\, MA 01373
+DESCRIPTION:Tickets to Night 2 on Saturday\, January 16th are available HER
+ E.EggyEggy is redefining the modern jam band experience with a blend of ri
+ ch songwriting\, exploratory improvisation\, and magnetic live energy. The
+  Connecticut-based quartet—Jake Brownstein (guitar\, vocals)\, Dani Batt
+ at (keys\, vocals)\, Mike Goodman (bass\, vocals)\, and Alex Bailey (drums
+ \, vocals)—has built a reputation for emotionally resonant songs and liv
+ e performances that turn every set into an unpredictable\, communal experi
+ ence.2024 marked a breakout moment for the band with the release of their 
+ sophomore album Waiting Game\, a refined studio statement co-produced by W
+ hite Denim’s James Petralli. The album propelled Eggy into their largest
+  headline touring year to date\, while earning standout performances at ma
+ jor festivals including Austin City Limits\, Electric Forest\, and Suwanne
+ e Hulaween.That momentum only accelerated through 2025. Eggy continued exp
+ anding their footprint with extensive headline touring\, a growing list of
+  festival appearances\, and a reputation as one of the most consistently c
+ ompelling live acts in the jam and rock space. Around Halloween\, the band
+  sold out back-to-back nights at Cervantes in Denver\, transforming the ci
+ ty into a pilgrimage site for fans with their themed run celebrating The B
+ allad of Blucifer. The shows underscored the band’s ability to create mo
+ ments that feel both playful and deeply meaningful\, while proving their s
+ taying power in key markets.As they look ahead to 2026\, Eggy enters a new
+  chapter defined by confidence\, creative ambition\, and sustained growth.
+  With continued headline touring on the horizon and plans to begin creatin
+ g new music in early 2026\, the band is focused on pushing their sound for
+ ward without losing the emotional core that has defined them. From intimat
+ e rooms to sold-out club runs and marquee festival stages\, Eggy continues
+  to convert first-time listeners into lifelong fans. Wherever they play ne
+ xt\, one thing remains constant: no two shows are ever the same\, and the 
+ journey is just getting started.\nhttps://www.tixr.com/groups/treehousebre
+ w/events/eggy-night-1--213904\nFrom Pushpin Western Mass: https://pushpin.
+ city/westernma/
+URL:https://www.tixr.com/groups/treehousebrew/events/eggy-night-1--213904
+END:VEVENT
+BEGIN:VEVENT
+UID:b87bc2e9562dbed2eeeeb84a2f165b0b2ee85ce9@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:Eggy (Night 2)
+LOCATION:Tree House Brewing\, 1 Community Pl\, South Deerfield\, MA 01373
+DESCRIPTION:Tickets to Night 1 on Friday\, January 15th are available HERE.
+ EggyEggy is redefining the modern jam band experience with a blend of rich
+  songwriting\, exploratory improvisation\, and magnetic live energy. The C
+ onnecticut-based quartet—Jake Brownstein (guitar\, vocals)\, Dani Battat
+  (keys\, vocals)\, Mike Goodman (bass\, vocals)\, and Alex Bailey (drums\,
+  vocals)—has built a reputation for emotionally resonant songs and live 
+ performances that turn every set into an unpredictable\, communal experien
+ ce.2024 marked a breakout moment for the band with the release of their so
+ phomore album Waiting Game\, a refined studio statement co-produced by Whi
+ te Denim’s James Petralli. The album propelled Eggy into their largest h
+ eadline touring year to date\, while earning standout performances at majo
+ r festivals including Austin City Limits\, Electric Forest\, and Suwannee 
+ Hulaween.That momentum only accelerated through 2025. Eggy continued expan
+ ding their footprint with extensive headline touring\, a growing list of f
+ estival appearances\, and a reputation as one of the most consistently com
+ pelling live acts in the jam and rock space. Around Halloween\, the band s
+ old out back-to-back nights at Cervantes in Denver\, transforming the city
+  into a pilgrimage site for fans with their themed run celebrating The Bal
+ lad of Blucifer. The shows underscored the band’s ability to create mome
+ nts that feel both playful and deeply meaningful\, while proving their sta
+ ying power in key markets.As they look ahead to 2026\, Eggy enters a new c
+ hapter defined by confidence\, creative ambition\, and sustained growth. W
+ ith continued headline touring on the horizon and plans to begin creating 
+ new music in early 2026\, the band is focused on pushing their sound forwa
+ rd without losing the emotional core that has defined them. From intimate 
+ rooms to sold-out club runs and marquee festival stages\, Eggy continues t
+ o convert first-time listeners into lifelong fans. Wherever they play next
+ \, one thing remains constant: no two shows are ever the same\, and the jo
+ urney is just getting started.\nhttps://www.tixr.com/groups/treehousebrew/
+ events/eggy-night-2--213908\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://www.tixr.com/groups/treehousebrew/events/eggy-night-2--213908
+END:VEVENT
+END:VCALENDAR

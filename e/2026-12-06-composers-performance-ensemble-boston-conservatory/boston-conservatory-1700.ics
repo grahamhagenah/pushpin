@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d1aed13a96dad5c9ffb66f3853e5108089ebb999@pushpin.city
+DTSTAMP:20261206T000000Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:Composers Performance Ensemble
+LOCATION:Boston Conservatory\, 132 Ipswich Street (Richard Ortner Studio Bu
+ ilding)\, Boston\, MA 02115
+DESCRIPTION:https://bostonconservatory.berklee.edu/events/12-06-composers-p
+ erformance-ensemble
+URL:https://bostonconservatory.berklee.edu/events/12-06-composers-performan
+ ce-ensemble
+END:VEVENT
+END:VCALENDAR

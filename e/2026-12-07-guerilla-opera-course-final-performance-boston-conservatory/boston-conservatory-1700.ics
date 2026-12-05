@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c359930cce1a279beaa4444995d56bacaaea9dd4@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T220000Z
+DTEND:20261208T000000Z
+SUMMARY:Guerilla Opera Course Final Performance
+LOCATION:Boston Conservatory\, 31 Hemenway Street\, Boston\, MA 02215
+DESCRIPTION:https://bostonconservatory.berklee.edu/events/guerilla-opera-co
+ urse-final-performance
+URL:https://bostonconservatory.berklee.edu/events/guerilla-opera-course-fin
+ al-performance
+END:VEVENT
+END:VCALENDAR

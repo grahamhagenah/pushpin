@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8dbcd72600cceb6264a8143eabe9f7ae8ddb8e4e@pushpin.city
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T195500Z
+DTEND:20261208T215500Z
+SUMMARY:In Waves
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/d4659da2-
+ 7d86-55db-8ba0-ba45606ec5fc
+URL:https://booking.landmarktheatres.com/launch/ticketing/d4659da2-7d86-55d
+ b-8ba0-ba45606ec5fc
+END:VEVENT
+END:VCALENDAR

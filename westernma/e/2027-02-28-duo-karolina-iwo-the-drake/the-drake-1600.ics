@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fbefc63e297e0ff480184175b5f399cae33f91b5@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART:20270228T210000Z
+DTEND:20270228T230000Z
+SUMMARY:Duo Karolina & Iwo
+LOCATION:The Drake\, 44 N Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.thedrakeamherst.org/events/duo-karolina-iwo
+URL:https://www.thedrakeamherst.org/events/duo-karolina-iwo
+END:VEVENT
+END:VCALENDAR

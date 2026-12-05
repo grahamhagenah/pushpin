@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e5fdc10e1bf921ed36a39e963359112dbd9440f@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T190000Z
+DTEND:20261211T210000Z
+SUMMARY:HDR BY BARCO: PROJECT HAIL MARY
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/special-event-project-hail-m
+ ary-hdr-by-barco
+URL:https://drafthouse.com/boston/show/special-event-project-hail-mary-hdr-
+ by-barco
+END:VEVENT
+END:VCALENDAR

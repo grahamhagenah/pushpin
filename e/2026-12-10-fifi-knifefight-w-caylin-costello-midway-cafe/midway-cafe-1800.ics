@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94fdf926d4eafc458d4c2a2f062f1aafaff60ffd@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T230000Z
+DTEND:20261211T010000Z
+SUMMARY:fifi knifefight w/ Caylin Costello
+LOCATION:Midway Cafe\, 3496 Washington St\, Boston\, MA 02130
+DESCRIPTION:https://tockify.com/midwaycafejp/detail/2781/1796943600000
+URL:https://tockify.com/midwaycafejp/detail/2781/1796943600000
+END:VEVENT
+END:VCALENDAR

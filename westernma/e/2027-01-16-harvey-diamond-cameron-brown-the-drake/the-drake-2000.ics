@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ac2467fbe4ad5f501dbdf4ff181e278d909d1fd@pushpin.city
+DTSTAMP:20270116T000000Z
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+SUMMARY:HARVEY DIAMOND & CAMERON BROWN
+LOCATION:The Drake\, 44 N Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.thedrakeamherst.org/events/harvey-diamond-cameron-b
+ rown
+URL:https://www.thedrakeamherst.org/events/harvey-diamond-cameron-brown
+END:VEVENT
+END:VCALENDAR

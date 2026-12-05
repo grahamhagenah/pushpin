@@ -1,0 +1,211 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Alphaville
+X-WR-CALDESC:What’s coming up at Alphaville\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a0eb6322163bc339181b91bea4b417220e5262ae@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Wiring\, Touchdown Jesus\, Flatliner
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6a9f6c3552323b00016b0797\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6a9f6c3552323b00016b0797
+END:VEVENT
+BEGIN:VEVENT
+UID:e5db4dc6f80e256806c0d550d34c1abe316bca33@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T000000Z
+DTEND:20261207T020000Z
+SUMMARY:Evolfo\, Secret Family\, Abby Jeanne & the Shadowband\, Low Noon\, 
+ DJs Thomas G Weed & ZZOLA
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6ad6367b8c489300010ea6ba\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ad6367b8c489300010ea6ba
+END:VEVENT
+BEGIN:VEVENT
+UID:46b77bf27361ec3fbb453d9cf5a169d3f207ec8f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T000000Z
+DTEND:20261210T020000Z
+SUMMARY:Free Chess Night at Alphaville
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6a97a32fb45d1e00016cfdbb\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6a97a32fb45d1e00016cfdbb
+END:VEVENT
+BEGIN:VEVENT
+UID:6fcd8757701fa413fff945d67ab477dd7eb7c56a@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Colebrooke\, KORTEX \, The Scrabs
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6af637bb153c1d000168c398\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af637bb153c1d000168c398
+END:VEVENT
+BEGIN:VEVENT
+UID:dce151426f1991c95ec8786af0e7d8689d1a9bf8@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T033000Z
+DTEND:20261212T053000Z
+SUMMARY:Fifth Column\, Liveright
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6afe37542d01250001715374\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afe37542d01250001715374
+END:VEVENT
+BEGIN:VEVENT
+UID:cac47ed93cca9edbbdf5862ea13d1708f66dd8da@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:Rock bands For Kids
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0dc8fdc5677200016fa37e\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0dc8fdc5677200016fa37e
+END:VEVENT
+BEGIN:VEVENT
+UID:290fa845a51d437256e0e854931544c114267726@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:The Vinyl Word Verses Birthday Bash
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0b52fafa635d00012b8269\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0b52fafa635d00012b8269
+END:VEVENT
+BEGIN:VEVENT
+UID:9b03b08a2f3c34bce9961c70640937cf8843f7a8@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261213T033000Z
+DTEND:20261213T053000Z
+SUMMARY:MUTATIONS: A Darkwave Disco
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b05d52671f0700001f81a14\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b05d52671f0700001f81a14
+END:VEVENT
+BEGIN:VEVENT
+UID:86cdbdecd3d2afb11fa11b1f6d861e6461aa22c5@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261214T000000Z
+DTEND:20261214T020000Z
+SUMMARY:Bort and Steve\, Joe Crates & Jeremy Patterson (DJ)
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6ac513510c2462000116faaf\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ac513510c2462000116faaf
+END:VEVENT
+BEGIN:VEVENT
+UID:0b5e01016003e7fc34b7d16a108e9a28bbe57dbc@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261216T000000Z
+DTEND:20261216T020000Z
+SUMMARY:Victor Jones Solo
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6afc8723754b0b0001193323\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afc8723754b0b0001193323
+END:VEVENT
+BEGIN:VEVENT
+UID:914df400d6ed9fb00adf195808ce87a4240ecd05@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261217T000000Z
+DTEND:20261217T020000Z
+SUMMARY:Alphaville Holiday Cocktail Party
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0772484583b9000196b15c\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0772484583b9000196b15c
+END:VEVENT
+BEGIN:VEVENT
+UID:bd4c7ffd6616c8d9b6ff6a7681e77dd4f6154360@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T000000Z
+DTEND:20261218T020000Z
+SUMMARY:2/14\, French Kiss\, Ol'Domi
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0c906847bc09000164dbee\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0c906847bc09000164dbee
+END:VEVENT
+BEGIN:VEVENT
+UID:b19d7636df0ef04716035531295bcbfe6582a13e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T033000Z
+DTEND:20261218T053000Z
+SUMMARY:Illuminated Leaf's Holiday Disco House Party presented by High Time
+ s Magazine
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b05d2a1f119570001b5461f\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b05d2a1f119570001b5461f
+END:VEVENT
+BEGIN:VEVENT
+UID:3637ff44db31fb7c7024ed1aaed4a78ca887f775@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T233000Z
+DTEND:20261219T013000Z
+SUMMARY:Punkest\, Hands First\, Nett\, Cult Goddess
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6af62512153c1d0001be4d4b\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af62512153c1d0001be4d4b
+END:VEVENT
+BEGIN:VEVENT
+UID:a9b86efc5fdccda40fe039674bc33ab1310ae6a6@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Bushwick Princess\, Two Cats and a Ball of Yarn
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6afe2efc35d49e0001ad1c27\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afe2efc35d49e0001ad1c27
+END:VEVENT
+BEGIN:VEVENT
+UID:ecdddb75a377d026089cd31eafdae595f60e6f60@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:Coat Check
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b04942f3d41270001d696d8\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b04942f3d41270001d696d8
+END:VEVENT
+BEGIN:VEVENT
+UID:b1752805399704fb21618355731fd1409f446ade@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261223T230000Z
+DTEND:20261224T010000Z
+SUMMARY:Fushwick Bilm Follective: Hosted by Brainzap
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6adfcbdb3e362400012957f6\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6adfcbdb3e362400012957f6
+END:VEVENT
+BEGIN:VEVENT
+UID:4f190b5de9103bb785230d33dcf7180c43d256f4@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Cut The Kids In Half
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0c63ae47bc0900013f5b9f\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0c63ae47bc0900013f5b9f
+END:VEVENT
+END:VCALENDAR

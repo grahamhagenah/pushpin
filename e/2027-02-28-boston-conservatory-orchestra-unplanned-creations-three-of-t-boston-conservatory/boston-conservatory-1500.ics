@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:64484cd0241f315c36cd295567519a1296ad6502@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART:20270228T200000Z
+DTEND:20270228T220000Z
+SUMMARY:Boston Conservatory Orchestra: Unplanned Creations! Three of the Sa
+ me?
+LOCATION:Boston Conservatory\, 321 Main Street\, Worcester\, MA 01608
+DESCRIPTION:https://bostonconservatory.berklee.edu/events/boston-conservato
+ ry-orchestra-unplanned-creations-three-of-the-same
+URL:https://bostonconservatory.berklee.edu/events/boston-conservatory-orche
+ stra-unplanned-creations-three-of-the-same
+END:VEVENT
+END:VCALENDAR

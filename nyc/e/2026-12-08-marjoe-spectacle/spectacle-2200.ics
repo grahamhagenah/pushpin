@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:691925e97993ced71f4cc55f49bff3738cedeeab@pushpin.city
+DTSTAMP:20261208T000000Z
+DTSTART:20261209T030000Z
+DTEND:20261209T050000Z
+SUMMARY:Marjoe
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#marjoe
+URL:https://www.spectacletheater.com/divine-creations/#marjoe
+END:VEVENT
+END:VCALENDAR

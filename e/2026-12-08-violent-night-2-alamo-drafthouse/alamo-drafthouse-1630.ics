@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cef799aa8d6e76f4f2cb980e1b3f9856e1e0da98@pushpin.city
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T213000Z
+DTEND:20261208T233000Z
+SUMMARY:Violent Night 2
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/violent-night-2
+URL:https://drafthouse.com/boston/show/violent-night-2
+END:VEVENT
+END:VCALENDAR

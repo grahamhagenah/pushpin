@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4b1d70245ad3f8f20e2390d180d428011c8be21f@pushpin.city
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:You Can See Everything
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/1de33f75-
+ 6969-5b0f-9793-0c88165b9048
+URL:https://booking.landmarktheatres.com/launch/ticketing/1de33f75-6969-5b0
+ f-9793-0c88165b9048
+END:VEVENT
+END:VCALENDAR

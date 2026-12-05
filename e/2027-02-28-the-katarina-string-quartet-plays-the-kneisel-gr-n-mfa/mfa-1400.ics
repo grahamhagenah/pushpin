@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de5d9f0a47fd6051550b3f4d1e5e06515811262d@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART:20270228T190000Z
+DTEND:20270228T210000Z
+SUMMARY:The Katarina String Quartet Plays the “Kneisel\, Grün”
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/music/the-katarina-string-quartet-pla
+ ys-the-kneisel-grun?event=183691
+URL:https://www.mfa.org/event/music/the-katarina-string-quartet-plays-the-k
+ neisel-grun?event=183691
+END:VEVENT
+END:VCALENDAR

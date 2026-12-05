@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6b9eab3525619a1f91540d81253b59b800690fb8@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T191500Z
+DTEND:20261210T211500Z
+SUMMARY:Violent Night 2
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/violent-night-2/
+URL:https://nitehawkcinema.com/prospectpark/movies/violent-night-2/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebc18139412eb1896bb9cbe5b13df0111efcecc7@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T190000Z
+DTEND:20261207T210000Z
+SUMMARY:Minotaur with Director Andrey Zvyagintsev
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/events/minotaur-director-andrey-zvyagintse
+ v
+URL:https://coolidge.org/events/minotaur-director-andrey-zvyagintsev
+END:VEVENT
+END:VCALENDAR

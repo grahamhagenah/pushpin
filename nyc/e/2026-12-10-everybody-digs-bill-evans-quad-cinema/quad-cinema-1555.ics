@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9180d0900da841039b41201fae8836d038526eb@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T205500Z
+DTEND:20261210T225500Z
+SUMMARY:Everybody Digs Bill Evans
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/everybody-digs-bill-evans/
+URL:https://quadcinema.com/film/everybody-digs-bill-evans/
+END:VEVENT
+END:VCALENDAR

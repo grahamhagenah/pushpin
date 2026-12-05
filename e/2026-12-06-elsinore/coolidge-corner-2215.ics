@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fdae761208c2fc2cfb8a4bfdf8fe70e9c9ef9e40@pushpin.city
+DTSTAMP:20261206T000000Z
+DTSTART:20261207T031500Z
+DTEND:20261207T051500Z
+SUMMARY:Elsinore
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/elsinore
+URL:https://coolidge.org/films/elsinore
+END:VEVENT
+END:VCALENDAR

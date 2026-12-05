@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4ed700d6f27e4931c5680f657517afdfee9ec495@pushpin.city
+DTSTAMP:20261208T000000Z
+DTSTART:20261209T003000Z
+DTEND:20261209T023000Z
+SUMMARY:Faith of the Abomination
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#faith
+URL:https://www.spectacletheater.com/divine-creations/#faith
+END:VEVENT
+END:VCALENDAR

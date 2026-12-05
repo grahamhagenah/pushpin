@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:54ee62a418216101b7d913984bcf4f1f4df80289@pushpin.city
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Prayer Circle
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/prayer-circle
+URL:https://pioneerworks.org/programs/prayer-circle
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:461a2f1a5108e7bfe1c9315cb21bff43210cf624@pushpin.city
+DTSTAMP:20261205T000000Z
+DTSTART:20261206T042500Z
+DTEND:20261206T062500Z
+SUMMARY:Tokyo Godfathers
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/tokyo-godfathers/
+URL:https://www.ifccenter.com/films/tokyo-godfathers/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79c79b6ed27c7334b86c0e92c89ec23ebdea0cab@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261211T022000Z
+DTEND:20261211T042000Z
+SUMMARY:Voyage to Italy
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/voyage-to-italy-rossellini-120-rosse
+ llini-120
+URL:https://filmforum.org/film/voyage-to-italy-rossellini-120-rossellini-12
+ 0
+END:VEVENT
+END:VCALENDAR

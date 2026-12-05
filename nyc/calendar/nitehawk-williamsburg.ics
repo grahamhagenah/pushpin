@@ -1,0 +1,783 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Nitehawk Williamsburg
+X-WR-CALDESC:What’s coming up at Nitehawk Williamsburg\, from Pushpin NYC
+ .
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:3de4a10a004e21db9d9ac2e748d75aaec35ec664@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:Mouse
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:An introverted high-schooler loses her best friend to a car acc
+ ident and navigates the stages of grief\nhttps://nitehawkcinema.com/willia
+ msburg/movies/mouse/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/mouse/
+END:VEVENT
+BEGIN:VEVENT
+UID:bbb0b48e05d72ff1f01b7c2a54413a47a56b18dc@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T161500Z
+DTEND:20261205T181500Z
+SUMMARY:Home Alone
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A family comedy without the family\nhttps://nitehawkcinema.com/
+ williamsburg/movies/home-alone/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://nitehawkcinema.com/williamsburg/movies/home-alone/
+END:VEVENT
+BEGIN:VEVENT
+UID:fefa955b0b982f6de55088202d7c167567612e36@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T163000Z
+DTEND:20261205T183000Z
+SUMMARY:Behemoth!
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 11:30am\, 1:40pm\, 7:10pm\, 9:05pm\nA gifted cellist ret
+ urns home after 20 years on the road\nhttps://nitehawkcinema.com/williamsb
+ urg/movies/behemoth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/behemoth/
+END:VEVENT
+BEGIN:VEVENT
+UID:1bb2c81425b6e496c8e97fc934d55b681c2fa2a4@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:Paper Tiger
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two brothers become entangled in a scheme that turns out to be 
+ too good to be true\nhttps://nitehawkcinema.com/williamsburg/movies/paper-
+ tiger/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/paper-tiger/
+END:VEVENT
+BEGIN:VEVENT
+UID:4f545e6e18279428890e8788eb5a2fdbd44bf577@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T193000Z
+DTEND:20261205T213000Z
+SUMMARY:Club Kid
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 2:30pm\, 4:45pm\, 7:30pm\, 10pm\nA hard-partying club pr
+ omoter’s lifestyle is upended by son he never knew he had\nhttps://niteh
+ awkcinema.com/williamsburg/movies/club-kid/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/club-kid/
+END:VEVENT
+BEGIN:VEVENT
+UID:190af39cba902550eecd208497d69b801a85c6aa@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T213000Z
+DTEND:20261205T233000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:CIA agents face a trust-testing mission from Santiago to Easter
+  Island during 1973 in Chile\nhttps://nitehawkcinema.com/williamsburg/movi
+ es/wild-horse-nine/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/wild-horse-nine/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ccc436782895e3ea5bcb76acb30b254268f0648@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T222000Z
+DTEND:20261206T002000Z
+SUMMARY:You Can See Everything
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Elizabeth Holmes invites a skeptical film crew to document her 
+ every move before heading to prison\nhttps://nitehawkcinema.com/williamsbu
+ rg/movies/you-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:af1a034efc6f6b06c80b160f3828670e457c4c90@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T031500Z
+DTEND:20261206T051500Z
+SUMMARY:The Devils
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Hell holds no surprises for them\nhttps://nitehawkcinema.com/wi
+ lliamsburg/movies/the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:59f9786ff54ef4891bc25384851bbd9785b900d0@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T160000Z
+DTEND:20261206T180000Z
+SUMMARY:Mouse
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:An introverted high-schooler loses her best friend to a car acc
+ ident and navigates the stages of grief\nhttps://nitehawkcinema.com/willia
+ msburg/movies/mouse/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/mouse/
+END:VEVENT
+BEGIN:VEVENT
+UID:921a1f252349cc2508c7158f3a0ba48f1296e617@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T161500Z
+DTEND:20261206T181500Z
+SUMMARY:Home Alone
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A family comedy without the family\nhttps://nitehawkcinema.com/
+ williamsburg/movies/home-alone/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://nitehawkcinema.com/williamsburg/movies/home-alone/
+END:VEVENT
+BEGIN:VEVENT
+UID:1edc7f4cd0191633d301e9160340e65866bd5679@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T163000Z
+DTEND:20261206T183000Z
+SUMMARY:Behemoth!
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 11:30am\, 1:40pm\, 7:10pm\, 9:05pm\nA gifted cellist ret
+ urns home after 20 years on the road\nhttps://nitehawkcinema.com/williamsb
+ urg/movies/behemoth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/behemoth/
+END:VEVENT
+BEGIN:VEVENT
+UID:fde45e3652532f038dba6d5d574e089bcf372b11@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Paper Tiger
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two brothers become entangled in a scheme that turns out to be 
+ too good to be true\nhttps://nitehawkcinema.com/williamsburg/movies/paper-
+ tiger/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/paper-tiger/
+END:VEVENT
+BEGIN:VEVENT
+UID:115809878c9b944f59395dbb76d0bbad9db9dedd@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T193000Z
+DTEND:20261206T213000Z
+SUMMARY:Club Kid
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 2:30pm\, 4:45pm\, 7:30pm\, 10pm\nA hard-partying club pr
+ omoter’s lifestyle is upended by son he never knew he had\nhttps://niteh
+ awkcinema.com/williamsburg/movies/club-kid/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/club-kid/
+END:VEVENT
+BEGIN:VEVENT
+UID:919fcd7566e03a132a5ea8b2063fbd37e3dc87f5@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T213000Z
+DTEND:20261206T233000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:CIA agents face a trust-testing mission from Santiago to Easter
+  Island during 1973 in Chile\nhttps://nitehawkcinema.com/williamsburg/movi
+ es/wild-horse-nine/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/wild-horse-nine/
+END:VEVENT
+BEGIN:VEVENT
+UID:7feee74b22b58eee8ebb8518d703bdef08cddbe6@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T222000Z
+DTEND:20261207T002000Z
+SUMMARY:You Can See Everything
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Elizabeth Holmes invites a skeptical film crew to document her 
+ every move before heading to prison\nhttps://nitehawkcinema.com/williamsbu
+ rg/movies/you-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:803ccf52f4bc548e080be6101a126ef563f92b80@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T031500Z
+DTEND:20261207T051500Z
+SUMMARY:The Devils
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Hell holds no surprises for them\nhttps://nitehawkcinema.com/wi
+ lliamsburg/movies/the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:9801a25731cc5a9bcf7fe41fa634e19598daa16f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T201500Z
+DTEND:20261207T221500Z
+SUMMARY:Wild Horse Nine
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:CIA agents face a trust-testing mission from Santiago to Easter
+  Island during 1973 in Chile\nhttps://nitehawkcinema.com/williamsburg/movi
+ es/wild-horse-nine/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/wild-horse-nine/
+END:VEVENT
+BEGIN:VEVENT
+UID:329e56d492e8771334ee7eb100c514f43d0cd667@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T203000Z
+DTEND:20261207T223000Z
+SUMMARY:Club Kid
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6:45pm\, 9:15pm\nA hard-partying club promoter
+ ’s lifestyle is upended by son he never knew he had\nhttps://nitehawkcin
+ ema.com/williamsburg/movies/club-kid/\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/club-kid/
+END:VEVENT
+BEGIN:VEVENT
+UID:0248921706d99e2da50ee4729c4852660a6347db@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261207T204500Z
+DTEND:20261207T224500Z
+SUMMARY:Behemoth!
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6pm\, 8:40pm\nA gifted cellist returns home aft
+ er 20 years on the road\nhttps://nitehawkcinema.com/williamsburg/movies/be
+ hemoth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/behemoth/
+END:VEVENT
+BEGIN:VEVENT
+UID:da509be3ccf9a3e1b180f1fa43af5f425df97a36@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T015500Z
+DTEND:20261208T035500Z
+SUMMARY:You Can See Everything
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Elizabeth Holmes invites a skeptical film crew to document her 
+ every move before heading to prison\nhttps://nitehawkcinema.com/williamsbu
+ rg/movies/you-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:6988c2d6db39b5685bb121675ab4779f4ea589a8@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T023000Z
+DTEND:20261208T043000Z
+SUMMARY:Sex Wish
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:You’ve never seen anything like it!\nhttps://nitehawkcinema.c
+ om/williamsburg/movies/sex-wish/\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://nitehawkcinema.com/williamsburg/movies/sex-wish/
+END:VEVENT
+BEGIN:VEVENT
+UID:8a841d9c90c0353c4443a377ae2c472409fc6339@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T024500Z
+DTEND:20261208T044500Z
+SUMMARY:Paper Tiger
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two brothers become entangled in a scheme that turns out to be 
+ too good to be true\nhttps://nitehawkcinema.com/williamsburg/movies/paper-
+ tiger/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/paper-tiger/
+END:VEVENT
+BEGIN:VEVENT
+UID:593115faebb3e55105976414dde7e32556acec3f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T201500Z
+DTEND:20261208T221500Z
+SUMMARY:Wild Horse Nine
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:CIA agents face a trust-testing mission from Santiago to Easter
+  Island during 1973 in Chile\nhttps://nitehawkcinema.com/williamsburg/movi
+ es/wild-horse-nine/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/wild-horse-nine/
+END:VEVENT
+BEGIN:VEVENT
+UID:9006330413527000c43e8691913e476623eecae4@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T203000Z
+DTEND:20261208T223000Z
+SUMMARY:Club Kid
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6:40pm\, 9:45pm\nA hard-partying club promoter
+ ’s lifestyle is upended by son he never knew he had\nhttps://nitehawkcin
+ ema.com/williamsburg/movies/club-kid/\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/club-kid/
+END:VEVENT
+BEGIN:VEVENT
+UID:142396fca9f9ea6b051d43bce3d1f907df9e2066@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T204500Z
+DTEND:20261208T224500Z
+SUMMARY:Behemoth!
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6:15pm\, 8:55pm\nA gifted cellist returns home 
+ after 20 years on the road\nhttps://nitehawkcinema.com/williamsburg/movies
+ /behemoth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/behemoth/
+END:VEVENT
+BEGIN:VEVENT
+UID:62ef5bd8135ca047e94e1c0b670423990e3fa198@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261208T230000Z
+DTEND:20261209T010000Z
+SUMMARY:Paper Tiger
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two brothers become entangled in a scheme that turns out to be 
+ too good to be true\nhttps://nitehawkcinema.com/williamsburg/movies/paper-
+ tiger/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/paper-tiger/
+END:VEVENT
+BEGIN:VEVENT
+UID:c3b853b54310bf5386da71d76149a3b6cead1b34@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T021000Z
+DTEND:20261209T041000Z
+SUMMARY:You Can See Everything
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Elizabeth Holmes invites a skeptical film crew to document her 
+ every move before heading to prison\nhttps://nitehawkcinema.com/williamsbu
+ rg/movies/you-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:f5b340536092c8f559f40b49317da11f3e989ee6@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T023000Z
+DTEND:20261209T043000Z
+SUMMARY:Female Trouble
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A high point in low taste\nhttps://nitehawkcinema.com/williamsb
+ urg/movies/female-trouble/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/female-trouble/
+END:VEVENT
+BEGIN:VEVENT
+UID:4c8350c9b350253b7e7a5d0a5cf4467804f80af7@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T201500Z
+DTEND:20261209T221500Z
+SUMMARY:Wild Horse Nine
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:CIA agents face a trust-testing mission from Santiago to Easter
+  Island during 1973 in Chile\nhttps://nitehawkcinema.com/williamsburg/movi
+ es/wild-horse-nine/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/wild-horse-nine/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7b9d42ef97ef516694e38919de168f367ca7559@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T203000Z
+DTEND:20261209T223000Z
+SUMMARY:Behemoth!
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6pm\, 9:30pm\nA gifted cellist returns home aft
+ er 20 years on the road\nhttps://nitehawkcinema.com/williamsburg/movies/be
+ hemoth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/behemoth/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b096832433e50f06b86f54854773b0cd8ba7a18@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T204500Z
+DTEND:20261209T224500Z
+SUMMARY:Club Kid
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6:15pm\, 9:15pm\nA hard-partying club promoter
+ ’s lifestyle is upended by son he never knew he had\nhttps://nitehawkcin
+ ema.com/williamsburg/movies/club-kid/\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/club-kid/
+END:VEVENT
+BEGIN:VEVENT
+UID:ff3a75182154819356f3f8c1649e50d5c702e23d@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T233000Z
+DTEND:20261210T013000Z
+SUMMARY:Holiday Ghost Tales: A Benefit for The FOFIF
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:The fifth annual fundraiser for The Future of Film is Female!\n
+ https://nitehawkcinema.com/williamsburg/movies/holiday-ghost-tales-fofif/\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/holiday-ghost-tales-fofi
+ f/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc0e0851f40d85bfa4fa91c6baf9ce0bfb131b98@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T234500Z
+DTEND:20261210T014500Z
+SUMMARY:Paper Tiger
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two brothers become entangled in a scheme that turns out to be 
+ too good to be true\nhttps://nitehawkcinema.com/williamsburg/movies/paper-
+ tiger/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/paper-tiger/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a0d59c275030594aa4098a5ce0487b4fc1ca590@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T015000Z
+DTEND:20261210T035000Z
+SUMMARY:You Can See Everything
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Elizabeth Holmes invites a skeptical film crew to document her 
+ every move before heading to prison\nhttps://nitehawkcinema.com/williamsbu
+ rg/movies/you-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:4d3a48139d5c2160fb19aece2da36ec4f2580cec@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T201500Z
+DTEND:20261210T221500Z
+SUMMARY:Wild Horse Nine
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:CIA agents face a trust-testing mission from Santiago to Easter
+  Island during 1973 in Chile\nhttps://nitehawkcinema.com/williamsburg/movi
+ es/wild-horse-nine/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/wild-horse-nine/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca37d930e648e8423396d6e55f5879e4b3b3514b@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T203000Z
+DTEND:20261210T223000Z
+SUMMARY:Behemoth!
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6:15pm\, 9:10pm\nA gifted cellist returns home 
+ after 20 years on the road\nhttps://nitehawkcinema.com/williamsburg/movies
+ /behemoth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/behemoth/
+END:VEVENT
+BEGIN:VEVENT
+UID:a2aeb1fa9cb936e564f06e29b088589c52251631@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T203000Z
+DTEND:20261210T223000Z
+SUMMARY:Club Kid
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6:30pm\, 8:55pm\nA hard-partying club promoter
+ ’s lifestyle is upended by son he never knew he had\nhttps://nitehawkcin
+ ema.com/williamsburg/movies/club-kid/\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/club-kid/
+END:VEVENT
+BEGIN:VEVENT
+UID:7895f0a0f0930ca2e9e77c348685636ec6bd3a0c@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261210T230000Z
+DTEND:20261211T010000Z
+SUMMARY:Paper Tiger
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two brothers become entangled in a scheme that turns out to be 
+ too good to be true\nhttps://nitehawkcinema.com/williamsburg/movies/paper-
+ tiger/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/paper-tiger/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9188108faffa86f80f5d8a38831657664ad0058@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261211T014000Z
+DTEND:20261211T034000Z
+SUMMARY:You Can See Everything
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Elizabeth Holmes invites a skeptical film crew to document her 
+ every move before heading to prison\nhttps://nitehawkcinema.com/williamsbu
+ rg/movies/you-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:10f1734afb127734eb40b7624bd2d2f54db8a7fd@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261211T023000Z
+DTEND:20261211T043000Z
+SUMMARY:Lisztomania
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:The Deuce is going to stuff your stocking with the naughtiest n
+ icety on our list of lists of LISZTOMANIA!!\nhttps://nitehawkcinema.com/wi
+ lliamsburg/movies/lisztomania/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/lisztomania/
+END:VEVENT
+BEGIN:VEVENT
+UID:748840400e87d10d6535161fb256570244c81683@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T045500Z
+DTEND:20261212T065500Z
+SUMMARY:Visitor Q
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:The only thing stranger than this family is… VISITOR Q\nhttps
+ ://nitehawkcinema.com/williamsburg/movies/visitor-q/\nFrom Pushpin NYC: ht
+ tps://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/visitor-q/
+END:VEVENT
+BEGIN:VEVENT
+UID:bb34f1beb5b4b53e68e764b71dd9389317b43c97@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Love Actually
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:All we want for Christmas is YOU!\nhttps://nitehawkcinema.com/w
+ illiamsburg/movies/love-actually/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/love-actually/
+END:VEVENT
+BEGIN:VEVENT
+UID:ec74f1413abdfc4a1a3777ee421f74af7cc030cd@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T161500Z
+DTEND:20261212T181500Z
+SUMMARY:101 Dalmatians
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:So many dogs\, so little time\nhttps://nitehawkcinema.com/willi
+ amsburg/movies/101-dalmatians/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/101-dalmatians/
+END:VEVENT
+BEGIN:VEVENT
+UID:a2eeb4bcb9e8c46e13241b86e0f50cde5c4e15ad@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+SUMMARY:Love Actually
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:All we want for Christmas is YOU!\nhttps://nitehawkcinema.com/w
+ illiamsburg/movies/love-actually/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/love-actually/
+END:VEVENT
+BEGIN:VEVENT
+UID:1cc67d2aa379db0264f629fadf90496ff97b7c2f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261213T161500Z
+DTEND:20261213T181500Z
+SUMMARY:101 Dalmatians
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:So many dogs\, so little time\nhttps://nitehawkcinema.com/willi
+ amsburg/movies/101-dalmatians/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/101-dalmatians/
+END:VEVENT
+BEGIN:VEVENT
+UID:e08e164a77c2ab189fd1b1b04ae00e57c9a7327e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261215T021500Z
+DTEND:20261215T041500Z
+SUMMARY:Black Christmas (2006)
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:This holiday season\, the slay ride begins\nhttps://nitehawkcin
+ ema.com/williamsburg/movies/black-christmas-2006/\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/black-christmas-2006/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ac9abc617031ef271cbb289def502335c8cfb8e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261216T023000Z
+DTEND:20261216T043000Z
+SUMMARY:Glitter
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:In music she found her dream\, her love\, herself\nhttps://nite
+ hawkcinema.com/williamsburg/movies/glitter/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/glitter/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbe18240cdfe2eeabbb88cf6717cca86193c4d67@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261217T000000Z
+DTEND:20261217T020000Z
+SUMMARY:The Most Wonderful Time shorts program
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Festival of short films for dysfunctional families\nhttps://nit
+ ehawkcinema.com/williamsburg/movies/the-most-wonderful-time-shorts-program
+ /\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-most-wonderful-time-
+ shorts-program/
+END:VEVENT
+BEGIN:VEVENT
+UID:2dbaf21cb4f8daf0e43911d22d9d4ba93d9720a2@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261217T230000Z
+DTEND:20261218T010000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 6pm\, 9:15pm\nNow a ruthless Emperor\, Paul must face th
+ e consequences of his reign\nhttps://nitehawkcinema.com/williamsburg/movie
+ s/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:25f243419e1b56999d16fd4b049df2d3d0315afe@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T023000Z
+DTEND:20261218T043000Z
+SUMMARY:Feeders 2: Slay Bells
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Close encounters of the worst kind\nhttps://nitehawkcinema.com/
+ williamsburg/movies/feeders-2-slay-bells/\nFrom Pushpin NYC: https://pushp
+ in.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/feeders-2-slay-bells/
+END:VEVENT
+BEGIN:VEVENT
+UID:8ef0652a2131c75c070116f92e8620e8c35006ee@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261218T230000Z
+DTEND:20261219T010000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 6pm\, 9:15pm\nNow a ruthless Emperor\, Paul must face th
+ e consequences of his reign\nhttps://nitehawkcinema.com/williamsburg/movie
+ s/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:14478a3bb4d7c57afc42c8f46b3200f6ca793c9c@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261219T163000Z
+DTEND:20261219T183000Z
+SUMMARY:The Preacher's Wife
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:They needed help\; what they got was a miracle\nhttps://nitehaw
+ kcinema.com/williamsburg/movies/the-preachers-wife/\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-preachers-wife/
+END:VEVENT
+BEGIN:VEVENT
+UID:b104bd6e8aa6ea0a590b8f8eb59af02494a05836@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261219T191500Z
+DTEND:20261219T211500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 2:15pm\, 5:35pm\, 8:55pm\nNow a ruthless Emperor\, Paul 
+ must face the consequences of his reign\nhttps://nitehawkcinema.com/willia
+ msburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:b9c714ed0e1faf082064e41afccde51d86c863b8@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:The Preacher's Wife
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:They needed help\; what they got was a miracle\nhttps://nitehaw
+ kcinema.com/williamsburg/movies/the-preachers-wife/\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-preachers-wife/
+END:VEVENT
+BEGIN:VEVENT
+UID:9c915acb115ee8211049638ef97837cec98e3d09@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261220T191500Z
+DTEND:20261220T211500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 2:15pm\, 5:35pm\, 8:55pm\nNow a ruthless Emperor\, Paul 
+ must face the consequences of his reign\nhttps://nitehawkcinema.com/willia
+ msburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:8a787729347a9f71b00f21b3a568a8cb2224c9a0@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261221T230000Z
+DTEND:20261222T010000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 6pm\, 9:15pm\nNow a ruthless Emperor\, Paul must face th
+ e consequences of his reign\nhttps://nitehawkcinema.com/williamsburg/movie
+ s/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:b978fbe0331437ec4a4d5351f042c6fcd094c579@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261222T230000Z
+DTEND:20261223T010000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 6pm\, 9:15pm\nNow a ruthless Emperor\, Paul must face th
+ e consequences of his reign\nhttps://nitehawkcinema.com/williamsburg/movie
+ s/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:62c27d78a6766424f83c18753e13b37ce5f39a34@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261223T230000Z
+DTEND:20261224T010000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 6pm\, 9:15pm\nNow a ruthless Emperor\, Paul must face th
+ e consequences of his reign\nhttps://nitehawkcinema.com/williamsburg/movie
+ s/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ebb4d85dc4e0696c3a868040d52b5376ec55b4@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Every time a bell rings\, an angel gets its wings\nhttps://nite
+ hawkcinema.com/williamsburg/movies/its-a-wonderful-life/\nFrom Pushpin NYC
+ : https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:cfad4015b02f62357691a43a7613216c55ed8120@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261226T161500Z
+DTEND:20261226T181500Z
+SUMMARY:Jingle All the Way
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two Dads\, One Toy\, No Prisoners\nhttps://nitehawkcinema.com/w
+ illiamsburg/movies/jingle-all-the-way/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/jingle-all-the-way/
+END:VEVENT
+BEGIN:VEVENT
+UID:66f4ec70bb273b00cc0fe56b57f4e7cbb8f51d27@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261227T160000Z
+DTEND:20261227T180000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Every time a bell rings\, an angel gets its wings\nhttps://nite
+ hawkcinema.com/williamsburg/movies/its-a-wonderful-life/\nFrom Pushpin NYC
+ : https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb96b1ec244c2d21462e5e174b00c6e18ec599a@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261227T161500Z
+DTEND:20261227T181500Z
+SUMMARY:Jingle All the Way
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two Dads\, One Toy\, No Prisoners\nhttps://nitehawkcinema.com/w
+ illiamsburg/movies/jingle-all-the-way/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/jingle-all-the-way/
+END:VEVENT
+BEGIN:VEVENT
+UID:03dd470976c2b1b8d45dc9767cf6aed995834b89@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:Home Alone 2: Lost in New York
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:First\, he was home alone\, now he’s lost in New York\nhttps:
+ //nitehawkcinema.com/williamsburg/movies/home-alone-2-lost-in-new-york/\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/home-alone-2-lost-in-new
+ -york/
+END:VEVENT
+END:VCALENDAR

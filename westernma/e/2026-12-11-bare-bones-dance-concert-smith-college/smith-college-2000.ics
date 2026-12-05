@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:75d0c1abf94b403ef308b56c120b3b26b52cb280@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Bare Bones Dance Concert
+LOCATION:Smith College\, 10 Elm St\, Northampton\, MA 01063
+DESCRIPTION:https://www.smith.edu/news-events/events/bare-bones-dance-conce
+ rt-0
+URL:https://www.smith.edu/news-events/events/bare-bones-dance-concert-0
+END:VEVENT
+END:VCALENDAR

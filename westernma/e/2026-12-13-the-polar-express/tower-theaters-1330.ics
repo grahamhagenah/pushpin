@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ac445aff2a6a5ad0a67905ee4af4a1ffb5db3098@pushpin.city
+DTSTAMP:20261213T000000Z
+DTSTART:20261213T183000Z
+DTEND:20261213T203000Z
+SUMMARY:The Polar Express
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:https://www.towertheaters.com/
+URL:https://www.towertheaters.com/
+END:VEVENT
+END:VCALENDAR

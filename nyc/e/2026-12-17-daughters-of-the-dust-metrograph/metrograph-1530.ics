@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ccb4d29b9e23abd4950168a8d7a0cb9e6c377d72@pushpin.city
+DTSTAMP:20261217T000000Z
+DTSTART:20261217T203000Z
+DTEND:20261217T223000Z
+SUMMARY:Daughters of the Dust
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999002729-daughters-of-the-dust/
+URL:https://metrograph.com/film/9999002729-daughters-of-the-dust/
+END:VEVENT
+END:VCALENDAR

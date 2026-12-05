@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:19ca34b1ed8c753da9a93c8aac1ad18d082d8551@pushpin.city
+DTSTAMP:20261206T000000Z
+DTSTART:20261206T153000Z
+DTEND:20261206T173000Z
+SUMMARY:Relaxed Screenings: Won’t You Be My Neighbor?
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/relaxed-screenings-wont-you-be-my-ne
+ ighbor
+URL:https://coolidge.org/films/relaxed-screenings-wont-you-be-my-neighbor
+END:VEVENT
+END:VCALENDAR

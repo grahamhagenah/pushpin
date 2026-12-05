@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8307eecf68cc0237aa7e3f08ee3e2ccb4c6eb4f3@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Anything Goes! Art Sale
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/anything-goes-art-sale
+URL:https://www.nohoarts.org/anything-goes-art-sale
+END:VEVENT
+END:VCALENDAR

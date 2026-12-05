@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Art & talks
+X-WR-CALDESC:Art & talks around Brooklyn\, Manhattan\, and Queens\, from Pu
+ shpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:64aa8ea304e7debcb66a987adafc39e6ef5731aa@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:“HUMAN”
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 2pm\, 7:30pm\nThis puppetry-driven story in the depths o
+ f the ocean explores what it means to be human.\nhttps://www.bam.org/theat
+ er/2026/human\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/theater/2026/human
+END:VEVENT
+BEGIN:VEVENT
+UID:c6c3da02342c5e4d6b6f976e9174b156f07a3624@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+SUMMARY:Minor Music at the End of the World
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:This multi-disciplinary performance explores Black life at the 
+ end of the world.\nhttps://www.bam.org/theater/2026/minor-music\nFrom Push
+ pin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/theater/2026/minor-music
+END:VEVENT
+BEGIN:VEVENT
+UID:c12483ed93c36e6fa37ad45442b4702a5a547156@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:American Sign Language (ASL) Tour of There's no me without you
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:Doors 12pm\nhttps://pioneerworks.org/programs/ASL-tour-of-there
+ -s-no-me-without-you\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/ASL-tour-of-there-s-no-me-without-you
+END:VEVENT
+BEGIN:VEVENT
+UID:ae8863e16805060b4fb44fc773533e8cdd38a349@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Minor Music at the End of the World
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:This multi-disciplinary performance explores Black life at the 
+ end of the world.\nhttps://www.bam.org/theater/2026/minor-music\nFrom Push
+ pin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/theater/2026/minor-music
+END:VEVENT
+BEGIN:VEVENT
+UID:de86931accfe72dc1f42d779c114d6855bc98e3b@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261209T003000Z
+DTEND:20261209T023000Z
+SUMMARY:Somi in conversation with Claudia Rankine and Helga Davis
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Grammy-nominated vocalist Somi joins Helga Davis and Claudia Ra
+ nkine in conversation.\nhttps://www.bam.org/music/2026/unworlding-somi\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/music/2026/unworlding-somi
+END:VEVENT
+BEGIN:VEVENT
+UID:ecb23cdae77f10561c588b7504dca97e548e3111@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:I’mPossible Holiday Wonders
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Behold an extraordinary group of multi-abled artists in this jo
+ yous circus extravaganza.\nhttps://www.bam.org/holiday/2026/impossible\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/holiday/2026/impossible
+END:VEVENT
+BEGIN:VEVENT
+UID:6c00968a4f2f0d8d0144acb140711ff19e32e82f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Press Play 2026
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/press-play-2026\nFrom Pushpin
+  NYC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/press-play-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:9b4d81d58d28ba937bfa86c4ab6b0078fca51477@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:I’mPossible Holiday Wonders
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 2pm\, 7pm\nBehold an extraordinary group of multi-abled 
+ artists in this joyous circus extravaganza.\nhttps://www.bam.org/holiday/2
+ 026/impossible\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/holiday/2026/impossible
+END:VEVENT
+BEGIN:VEVENT
+UID:1643ce6e21d33aeff1a7749f77b514850dd7f1ed@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:I’mPossible Holiday Wonders
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Behold an extraordinary group of multi-abled artists in this jo
+ yous circus extravaganza.\nhttps://www.bam.org/holiday/2026/impossible\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/holiday/2026/impossible
+END:VEVENT
+BEGIN:VEVENT
+UID:385c69822ff0ca64677991b85e90deb5e8e46d88@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261216T230000Z
+DTEND:20261217T010000Z
+SUMMARY:Supper Club with Chama Mama
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/supper-club-with-chama-mama\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/supper-club-with-chama-mama
+END:VEVENT
+BEGIN:VEVENT
+UID:f089cb2f83ecc187db0a52af71c57584413b1a9e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:3ETV
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/3etv\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/3etv
+END:VEVENT
+BEGIN:VEVENT
+UID:88874cbe07c7466d15857ab10ea89b0ef9c1b904@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Prayer Circle
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/prayer-circle\nFrom Pushpin N
+ YC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/prayer-circle
+END:VEVENT
+BEGIN:VEVENT
+UID:7386d18111f2f6155e5b5ae7a163b597805c0c94@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+SUMMARY:2666 in 6 (Months): SESSION IV
+LOCATION:McNally Jackson\, 4 Fulton Street\, New York\, NY 10038
+DESCRIPTION:Seaport\n2666 in 6 (months). Join us for a monthly discussion o
+ f Bolaño's masterpiece\, 2666. We will read the novel together\, ~150 pag
+ es a month over six months. For our fourth meeting\, please arrive havin..
+ .\nhttps://mcnallyjackson.com/event/2027-01-07/2666-6-months-session-iv\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://mcnallyjackson.com/event/2027-01-07/2666-6-months-session-iv
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca218584dd48b2d95443b12952fd09721e5ae22@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270115T003000Z
+DTEND:20270115T023000Z
+SUMMARY:THIS IS RISK
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:The boundless dance troupe Urban Bush Women return to BAM for t
+ he first time in over a decade.\nhttps://www.bam.org/urban-bush-women\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/urban-bush-women
+END:VEVENT
+BEGIN:VEVENT
+UID:887e7f0a1cdf26b4fbbc0a133e67d6fa8e8aaa30@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+SUMMARY:THIS IS RISK
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:The boundless dance troupe Urban Bush Women return to BAM for t
+ he first time in over a decade.\nhttps://www.bam.org/urban-bush-women\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/urban-bush-women
+END:VEVENT
+BEGIN:VEVENT
+UID:de43e6d8b30c4f1b5c8cc29e280502c92f317662@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:THIS IS RISK
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 2pm\, 7:30pm\nThe boundless dance troupe Urban Bush Wome
+ n return to BAM for the first time in over a decade.\nhttps://www.bam.org/
+ urban-bush-women\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/urban-bush-women
+END:VEVENT
+BEGIN:VEVENT
+UID:ca36f8b994eb1e83a429185cf6efd3e040d3a92f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270118T153000Z
+DTEND:20270118T173000Z
+SUMMARY:The 41st Annual Tribute to Dr. Martin Luther King\, Jr.
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Join BAM for the largest and longest running public celebration
+  of Dr. King in New York City.\nhttps://www.bam.org/mlk\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://www.bam.org/mlk
+END:VEVENT
+BEGIN:VEVENT
+UID:b8caf9980c002027ef14c59f5332124b6e0e5388@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270118T190000Z
+DTEND:20270118T210000Z
+SUMMARY:THIS IS RISK
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:The boundless dance troupe Urban Bush Women return to BAM for t
+ he first time in over a decade.\nhttps://www.bam.org/urban-bush-women\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/urban-bush-women
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd310b35cb52fc99080cef01d31f039d3e1b19c@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+SUMMARY:Hannah Gold & Elena Saavedra Buckley
+LOCATION:McNally Jackson\, 4 Fulton Street\, New York\, NY 10038
+DESCRIPTION:Seaport\n“A brilliant\, unexpected writer... Hannah Gold is g
+ iving the NYC creative class a treatment both brutal and tender in Why Tre
+ es\, her genre-bending\, almost irritatingly funny first collect...\nhttps
+ ://mcnallyjackson.com/event/2027-01-21/hannah-gold-elena-saavedra-buckley\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://mcnallyjackson.com/event/2027-01-21/hannah-gold-elena-saavedra-
+ buckley
+END:VEVENT
+BEGIN:VEVENT
+UID:0729ea8cfef9e99b756d6aa0830ed495a7756612@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+SUMMARY:Tara Clerkin Trio
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:Doors 7pm\nhttps://pioneerworks.org/programs/tara-clerkin-trio\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/tara-clerkin-trio
+END:VEVENT
+BEGIN:VEVENT
+UID:dc91b89e1b6b0372ff14954c5af243b6da7a6a5e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270305T010000Z
+DTEND:20270305T030000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:e77e9a4429843d21f69f61d829ff29d32412d0ca@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270306T003000Z
+DTEND:20270306T023000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+END:VCALENDAR

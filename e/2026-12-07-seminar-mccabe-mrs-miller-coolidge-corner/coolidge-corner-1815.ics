@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e70cca8f1bf6b8af83a3cb69445721739cf2349f@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T231500Z
+DTEND:20261208T011500Z
+SUMMARY:Seminar: McCabe & Mrs. Miller
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/events/seminar-mccabe-mrs-miller
+URL:https://coolidge.org/events/seminar-mccabe-mrs-miller
+END:VEVENT
+END:VCALENDAR

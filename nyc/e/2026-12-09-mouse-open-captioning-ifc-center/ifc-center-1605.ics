@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9c29f73d5efe3bbe4b4dacff81b5fe4198a4fb8b@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART:20261209T210500Z
+DTEND:20261209T230500Z
+SUMMARY:Mouse (Open Captioning)
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/mouse-open-captioning/
+URL:https://www.ifccenter.com/films/mouse-open-captioning/
+END:VEVENT
+END:VCALENDAR

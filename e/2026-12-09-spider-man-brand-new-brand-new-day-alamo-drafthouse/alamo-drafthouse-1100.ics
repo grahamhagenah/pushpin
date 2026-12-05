@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0252c81fa437dfdb97ba9e3ed8903c7d3f402837@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART:20261209T160000Z
+DTEND:20261209T180000Z
+SUMMARY:Spider-Man "Brand New" Brand New Day
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/spider-man-brand-new-brand-n
+ ew-day
+URL:https://drafthouse.com/boston/show/spider-man-brand-new-brand-new-day
+END:VEVENT
+END:VCALENDAR

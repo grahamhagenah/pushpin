@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:15f4f3e1b1e6a2b1b35d183b674ee1ad22cd5911@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T203000Z
+DTEND:20261210T223000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/4a5dd458-
+ 957c-5f82-97b4-f0d1698c7682
+URL:https://booking.landmarktheatres.com/launch/ticketing/4a5dd458-957c-5f8
+ 2-97b4-f0d1698c7682
+END:VEVENT
+END:VCALENDAR

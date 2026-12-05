@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:84ba9222b1cee3c2b88bcb2232a18334b3e171d5@pushpin.city
+DTSTAMP:20270206T000000Z
+DTSTART:20270206T221500Z
+DTEND:20270207T001500Z
+SUMMARY:Boston miniFEST
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+DESCRIPTION:https://artsatthearmory.org/events/boston-minifest/
+URL:https://artsatthearmory.org/events/boston-minifest/
+END:VEVENT
+END:VCALENDAR

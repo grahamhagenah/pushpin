@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:606e9d1ef6e4d92589054f196749be2161dc3c0c@pushpin.city
+DTSTAMP:20270302T000000Z
+DTSTART:20270303T003000Z
+DTEND:20270303T023000Z
+SUMMARY:Brit Floyd “Animals So”
+LOCATION:Symphony Hall Springfield\, 34 Court St\, Springfield\, MA 01103
+DESCRIPTION:https://www.symphonyhallspringfield.com/events/detail/brit-floy
+ d-the-moon-the-wall-and-beyond
+URL:https://www.symphonyhallspringfield.com/events/detail/brit-floyd-the-mo
+ on-the-wall-and-beyond
+END:VEVENT
+END:VCALENDAR

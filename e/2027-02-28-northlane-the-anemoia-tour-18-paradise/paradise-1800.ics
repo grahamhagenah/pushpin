@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2bad879581e417422d7182ba814937f8efef5f71@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART:20270228T230000Z
+DTEND:20270301T010000Z
+SUMMARY:Northlane: The Anemoia Tour (18+)
+LOCATION:Paradise\, 967 Commonwealth Ave\, Boston\, MA 02215
+DESCRIPTION:https://www.ticketmaster.com/northlane-the-anemoia-tour-18-bost
+ on-massachusetts-02-28-2027/event/01006530C1FBADBC
+URL:https://www.ticketmaster.com/northlane-the-anemoia-tour-18-boston-massa
+ chusetts-02-28-2027/event/01006530C1FBADBC
+END:VEVENT
+END:VCALENDAR

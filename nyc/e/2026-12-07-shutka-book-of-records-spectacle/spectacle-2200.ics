@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab96f2921e446702062f20b6a7eeb488158cf18e@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T030000Z
+DTEND:20261208T050000Z
+SUMMARY:Shutka Book of Records
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/a-glimpse-of-macedonia/
+URL:https://www.spectacletheater.com/a-glimpse-of-macedonia/
+END:VEVENT
+END:VCALENDAR

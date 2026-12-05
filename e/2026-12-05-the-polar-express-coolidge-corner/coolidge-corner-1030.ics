@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00b6ed946d21c2abff40511a748b5ded69266b9c@pushpin.city
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T153000Z
+DTEND:20261205T173000Z
+SUMMARY:The Polar Express
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/polar-express
+URL:https://coolidge.org/films/polar-express
+END:VEVENT
+END:VCALENDAR

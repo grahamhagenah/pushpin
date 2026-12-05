@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e74ab1f8e0687c1835baabd83fb22fd3a746c944@pushpin.city
+DTSTAMP:20261206T000000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T040000Z
+SUMMARY:Mr. EyesLee's Playground Presents: Field Trip
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/mr-eyeslees-playground-presents
+ -field-middle-east-zuzu-tickets/14709993?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/mr-eyeslees-playground-presents-field-m
+ iddle-east-zuzu-tickets/14709993?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

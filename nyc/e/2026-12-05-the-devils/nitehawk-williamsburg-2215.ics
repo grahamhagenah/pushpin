@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9f1ef2bb383c342a79443d6dc00ccaf60247b4d@pushpin.city
+DTSTAMP:20261205T000000Z
+DTSTART:20261206T031500Z
+DTEND:20261206T051500Z
+SUMMARY:The Devils
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/the-devils/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-devils/
+END:VEVENT
+END:VCALENDAR

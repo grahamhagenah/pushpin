@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8da1d98c412b35276679fa0eb7267211d389c911@pushpin.city
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T233000Z
+DTEND:20261208T013000Z
+SUMMARY:Hundreds of Beavers
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/hundreds-of-beavers/
+URL:https://www.ifccenter.com/films/hundreds-of-beavers/
+END:VEVENT
+END:VCALENDAR

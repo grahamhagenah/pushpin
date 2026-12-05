@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a37b27fd62aaea75c0f1ddc6e11212cf31c73eb6@pushpin.city
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Peni Candra Rini's Jiwa Kala\, with Shahzad Ismaily and Andy McGraw
+  Presented by World Music Institute
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/peni-candra-rinis-jiwa-ka
+ la-with-shahzad-ismaily-and-andy-mcgraw-presented-by-world-music-institute
+URL:https://www.nationalsawdust.org/event/peni-candra-rinis-jiwa-kala-with-
+ shahzad-ismaily-and-andy-mcgraw-presented-by-world-music-institute
+END:VEVENT
+END:VCALENDAR

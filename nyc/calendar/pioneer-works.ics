@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Pioneer Works
+X-WR-CALDESC:What’s coming up at Pioneer Works\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:c12483ed93c36e6fa37ad45442b4702a5a547156@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:American Sign Language (ASL) Tour of There's no me without you
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:Doors 12pm\nhttps://pioneerworks.org/programs/ASL-tour-of-there
+ -s-no-me-without-you\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/ASL-tour-of-there-s-no-me-without-you
+END:VEVENT
+BEGIN:VEVENT
+UID:6c00968a4f2f0d8d0144acb140711ff19e32e82f@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Press Play 2026
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/press-play-2026\nFrom Pushpin
+  NYC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/press-play-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:385c69822ff0ca64677991b85e90deb5e8e46d88@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261216T230000Z
+DTEND:20261217T010000Z
+SUMMARY:Supper Club with Chama Mama
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/supper-club-with-chama-mama\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/supper-club-with-chama-mama
+END:VEVENT
+BEGIN:VEVENT
+UID:f089cb2f83ecc187db0a52af71c57584413b1a9e@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:3ETV
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/3etv\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/3etv
+END:VEVENT
+BEGIN:VEVENT
+UID:88874cbe07c7466d15857ab10ea89b0ef9c1b904@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Prayer Circle
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/prayer-circle\nFrom Pushpin N
+ YC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/prayer-circle
+END:VEVENT
+BEGIN:VEVENT
+UID:0729ea8cfef9e99b756d6aa0830ed495a7756612@pushpin.city
+DTSTAMP:20261205T103022Z
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+SUMMARY:Tara Clerkin Trio
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:Doors 7pm\nhttps://pioneerworks.org/programs/tara-clerkin-trio\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/tara-clerkin-trio
+END:VEVENT
+END:VCALENDAR

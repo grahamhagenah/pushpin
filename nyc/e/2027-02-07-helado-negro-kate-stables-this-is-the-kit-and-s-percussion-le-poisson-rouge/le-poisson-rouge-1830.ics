@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5b0d1519b62377f09cb7bd0d02f0e3adb2df942@pushpin.city
+DTSTAMP:20270207T000000Z
+DTSTART:20270207T233000Z
+DTEND:20270208T013000Z
+SUMMARY:Helado Negro\, Kate Stables (This is the Kit) and Sō Percussion
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/hnsp27nyc/
+URL:https://lpr.com/lpr_events/hnsp27nyc/
+END:VEVENT
+END:VCALENDAR

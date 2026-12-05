@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17673dff93e0ad948eccbdfda1fda08b9d3e3b70@pushpin.city
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T212500Z
+DTEND:20261208T232500Z
+SUMMARY:Anno Uno
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/anno-uno-rossellini-120
+URL:https://filmforum.org/film/anno-uno-rossellini-120
+END:VEVENT
+END:VCALENDAR

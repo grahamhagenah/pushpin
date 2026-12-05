@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c7e8da8e4a9e4d5a6f376acb90b16ead9f83bc6e@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T040000Z
+SUMMARY:hyperlinked v8: a girl edm + hyperpop party
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1724237
+URL:https://www.sinclaircambridge.com/events/detail/1724237
+END:VEVENT
+END:VCALENDAR
