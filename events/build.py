@@ -6351,7 +6351,7 @@ appear on their own, each linking to your page for tickets.</p>
 <h2>The easiest way: a calendar Pushpin can read</h2>
 <ul>
 <li><b>Already using an events platform?</b> There’s a good chance Pushpin can read it as it is: Squarespace or
-Wix events, WordPress with The Events Calendar, Eventbrite, VenuePilot, DICE, Ticketmaster, Tockify and others.
+Wix events, WordPress with The Events Calendar, Eventbrite, VenuePilot, DICE, Ticketmaster and others.
 Just send the address of your events page.</li>
 <li><b>Using Google Calendar?</b> Make the calendar public, then send its
 <b>Public address in iCal format</b>, from the calendar’s settings.</li>
