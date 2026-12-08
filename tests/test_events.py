@@ -2738,11 +2738,16 @@ class Biggest(unittest.TestCase):
 
     def test_the_bar_is_a_share_of_the_citys_own_theaters(self):
         """Three theaters is the week's biggest in a city with seven, and nothing much in one with twelve."""
+        def week(venue):  # Films there most nights: a theater.
+            return [self.showing(f"Nightly at {venue}", venue, days_ahead=day) for day in range(1, 5)]
         film = [self.showing("A Film", f"Theater {n}") for n in range(3)]
-        small = film + [self.showing(f"Other {n}", f"Theater {n + 3}") for n in range(4)]
-        large = film + [self.showing(f"Other {n}", f"Theater {n + 3}") for n in range(9)]
+        small = film + [item for n in range(7) for item in week(f"Theater {n}")]
+        large = film + [item for n in range(12) for item in week(f"Theater {n}")]
         self.assertEqual(self.biggest(small), "A Film")
         self.assertIsNone(self.biggest(large), "twelve theaters want four")
+        # A place that screens a film now and then isn't a theater: nine of them don't raise the bar.
+        occasional = small + [self.showing(f"Once at {n}", f"Hall {n}", days_ahead=n % 3) for n in range(9)]
+        self.assertEqual(self.biggest(occasional), "A Film")
         # Never fewer than the floor, however few theaters a city has: two of five isn't everywhere.
         tiny = [self.showing("A Film", f"Theater {n}") for n in range(2)] + [self.showing("B", f"Theater {n}") for n in (2, 3, 4)]
         self.assertEqual(self.biggest(tiny), "B")

@@ -4579,6 +4579,10 @@ BIGGEST_DAYS = 7  # How far ahead to look for the biggest film.
 # no film reaches it there's no biggest film that week, and none is shown.
 BIGGEST_SHARE = 3
 BIGGEST_FLOOR = 3
+# A theater, for that count, is a place showing films most nights: on at least this many of the coming seven.
+# A barn, a church or a music hall that screens one now and then isn't one, and counting them raised Western
+# Mass's bar to five theaters, more than any film there reached, so it had none.
+BIGGEST_NIGHTS = 4
 FRESH_SHOWN = 3  # How many of the newest announcements are listed.
 # And how many more are in the page, unseen, to take the place of one that's started by the time it's read: the
 # script drops a listing of today's once its last showing has, and with it its line here, whose link would
@@ -4750,7 +4754,12 @@ def biggest_film(events, built_at, before="", days=None):
     them added up. None where no film reaches the city's bar, which is most weeks somewhere small."""
     here = built_at.astimezone(PUBLIC_ZONE).date()
     first, last = days or (here, here + timedelta(days=BIGGEST_DAYS))
-    screens = {item["venue"] for item in events if item["category"] == "film"}
+    # The city's theaters: its places showing films most nights of the coming week, whatever days are asked about.
+    nights = {}
+    for item in events:
+        if item["category"] == "film" and here <= item["date"] < here + timedelta(days=7):
+            nights.setdefault(item["venue"], set()).add(item["date"])
+    screens = [venue for venue, dates in nights.items() if len(dates) >= BIGGEST_NIGHTS]
     least = max(BIGGEST_FLOOR, round(len(screens) / BIGGEST_SHARE))
     days = {}
     for item in events:
