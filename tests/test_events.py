@@ -2939,6 +2939,15 @@ class Fallback(unittest.TestCase):
         events, *_ = build.gather([(self.venue, [], OSError("520"))], self.previous(6, days_ahead=-1), self.built)
         self.assertEqual(events, [])
 
+    def test_venues_page_says_how_and_is_in_the_footer_and_sitemap(self):
+        page = build.render_venues()
+        self.assertIn("<title>For venues · Pushpin</title>", page)
+        self.assertIn('href="/contact/"', page, "where to send it")
+        self.assertIn(".ics", page)
+        self.assertNotIn('name="robots"', page, "for search engines to find")
+        self.assertIn('href="/venues/">For venues</a>', build.public_footer("about/"))
+        self.assertIn(f"{build.PUBLIC_SITE}venues/", build.render_site_sitemap(self.built))
+
     def test_status_page_problems_first_and_out_of_search(self):
         built = self.built.isoformat()
         sources = [dict(source("aeg", "x", name=name), city="boston") for name in ("Roadrunner", "Paradise", "Sinclair", "Brattle")]

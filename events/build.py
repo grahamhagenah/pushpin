@@ -5488,7 +5488,7 @@ def public_footer(path, notes="", venues=0, updated=None):
         ("Browse", [("All events", "")] + [(label, f"{PUBLIC_PAGES[key][0]}/") for key, label in CATEGORIES.items()]
          + [("Just announced", PUBLIC_NEW[0])]),
         ("When", [("Tonight", PUBLIC_TONIGHT[0])] + [(name, weekend_path) for weekend_path, name, *_ in PUBLIC_WEEKENDS]),
-        (PUBLIC_NAME, [("About", "about/"), ("Calendars", "about/#calendars"), ("Contact", "/contact/")]),
+        (PUBLIC_NAME, [("About", "about/"), ("Calendars", "about/#calendars"), ("Contact", "/contact/"), ("For venues", "/venues/")]),
     ]
     # And every city's home page, this one marked, then the site's list of them: the header's menu was the only
     # way from one city to another, a menu a visitor has to open to find there are others.
@@ -6265,7 +6265,8 @@ def sitemap(pages, built_at):
 
 def render_site_sitemap(built_at):
     """The site's own pages: its cities, and the form they share. (sitemap.xml at the root is Boston's.)"""
-    return sitemap([(f"{PUBLIC_SITE}cities/", "weekly", "0.7"), (f"{PUBLIC_SITE}contact/", "yearly", "0.3")], built_at)
+    return sitemap([(f"{PUBLIC_SITE}cities/", "weekly", "0.7"), (f"{PUBLIC_SITE}venues/", "monthly", "0.4"),
+                    (f"{PUBLIC_SITE}contact/", "yearly", "0.3")], built_at)
 
 
 def render_sitemap(built_at):
@@ -6305,6 +6306,70 @@ def render_contact():
 </script>"""
     return site_page("contact/", "Contact · Pushpin", "Suggest a venue for Pushpin, or tell us about a listing that’s wrong.",
                      "A note to Pushpin, for any of its cities.", body)
+
+
+VENUES_CSS = """
+  .prose h2 { margin: 2.2rem 0 .7rem; color: #808080; font-size: .75rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; }
+  .prose ul { margin: 0 0 1em; padding-left: 1.1rem; }
+  .prose li { margin: 0 0 .55em; }
+  .prose li::marker { color: #555; }
+  .prose b { color: #fff; font-weight: 600; }
+  .prose a { color: #fff; text-decoration: underline; text-decoration-color: #555; text-underline-offset: .2em; }
+  .prose a:hover { text-decoration-color: #aaa; }
+  .prose code { padding: .05em .3em; border-radius: 3px; background: #161616; color: #ddd; font-size: .9em; }
+  .prose .ask { margin-top: 2.2rem; }
+"""
+
+
+def render_venues():
+    """pushpin.city/venues/: for a venue that wants its events on Pushpin, or someone asking one to. What Pushpin
+    lists; the easiest way to share a calendar it can read (a calendar feed, or the platform it already uses); what
+    makes its listings come through well (the rules the readers go by: an event a showing, its act's name, no
+    repeating events, which the iCalendar reader takes the first date of); and where to send it."""
+    body = """<div class="prose">
+<p>Pushpin lists concerts, films, and art and talks from venues’ own calendars, gathered every few hours. It’s free,
+there’s no account, and there’s nothing to submit show by show: once Pushpin can read your calendar, new events
+appear on their own, each linking to your page for tickets.</p>
+
+<h2>What Pushpin lists</h2>
+<ul>
+<li><b>Concerts</b> of any kind and size.</li>
+<li><b>Films</b>: repertory screenings, series and new releases.</li>
+<li><b>Art and talks</b>: readings, lectures, dance, performance, and exhibition openings.</li>
+</ul>
+<p>Not comedy, classes and workshops, open mics, markets, or private events.</p>
+
+<h2>The easiest way: a calendar Pushpin can read</h2>
+<ul>
+<li><b>Already using an events platform?</b> There’s a good chance Pushpin can read it as it is: Squarespace or
+Wix events, WordPress with The Events Calendar, Eventbrite, VenuePilot, DICE, Ticketmaster, Tockify and others.
+Just send the address of your events page.</li>
+<li><b>Using Google Calendar?</b> Make the calendar public, then send its
+<b>Public address in iCal format</b>, from the calendar’s settings.</li>
+<li><b>On WordPress, with no calendar yet?</b> The free plugin The Events Calendar gives you an events page and
+a feed Pushpin reads.</li>
+<li><b>Prefer open source?</b> <a href="https://gancio.org/">Gancio</a>, an event calendar made for venues and
+community spaces, and <a href="https://nextcloud.com/">Nextcloud</a>’s calendar can each share a public feed.</li>
+</ul>
+<p>Any public calendar feed (a link ending in <code>.ics</code>, or a <code>webcal://</code> address) works.</p>
+
+<h2>So your events come through well</h2>
+<ul>
+<li><b>One event for each show</b>, with its real start time. Not “all day”.</li>
+<li><b>Name it for who’s on</b>: “Mal Blum, with Gold Dust”, not “Friday Night Music”.</li>
+<li><b>Add a link</b> to tickets or more about it, and put the price and any age limit in the description:
+“$15 · 21+”.</li>
+<li><b>Add each date of a series separately.</b> A repeating event shows only on its first date.</li>
+<li><b>If you host different kinds of events</b>, give each a category (“Music”, “Film”, “Talk”), so they’re
+sorted right.</li>
+</ul>
+
+<p class="ask"><a href="/contact/">Send us</a> your venue’s name, its town, and the address of its calendar or
+events page. And if you’d rather your venue weren’t listed, say so there too.</p>
+</div>
+"""
+    return site_page("venues/", "For venues · Pushpin", "How to get your venue’s concerts, films, and talks listed on Pushpin.",
+                     "Getting your events on Pushpin.", body, VENUES_CSS)
 
 
 INDEX_JS = """
@@ -8531,6 +8596,8 @@ def main():
     (PUBLIC_DIR / "cities" / "index.html").write_text(render_cities(CITIES))
     (PUBLIC_DIR / "contact").mkdir(exist_ok=True)
     (PUBLIC_DIR / "contact" / "index.html").write_text(render_contact())
+    (PUBLIC_DIR / "venues").mkdir(exist_ok=True)
+    (PUBLIC_DIR / "venues" / "index.html").write_text(render_venues())
     (PUBLIC_DIR / "status").mkdir(exist_ok=True)
     (PUBLIC_DIR / "status" / "index.html").write_text(render_status(sources, record, built_at))
     (PUBLIC_DIR / "sitemap-site.xml").write_text(render_site_sitemap(built_at))
@@ -8541,7 +8608,7 @@ def main():
     # robots.txt, which only works at the site's root: each city's sitemap.
     (PUBLIC_DIR / "robots.txt").write_text("User-agent: *\nAllow: /\n\n" + f"Sitemap: {PUBLIC_SITE}sitemap-site.xml\n" + "".join(
         f"Sitemap: {PUBLIC_SITE}{city.path}sitemap.xml\n" for city in CITIES))
-    print(f"Wrote {PUBLIC_DIR.relative_to(ROOT.parent)}: cities/, contact/, status/, sitemap-site.xml, robots.txt and 404.html")
+    print(f"Wrote {PUBLIC_DIR.relative_to(ROOT.parent)}: cities/, contact/, venues/, status/, sitemap-site.xml, robots.txt and 404.html")
     shrunk = minify_pages(PUBLIC_DIR)
     if shrunk:
         print(f"Minified the styles and scripts in {PUBLIC_DIR.relative_to(ROOT.parent)}'s pages, {shrunk // 1024} KB less")
