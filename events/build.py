@@ -4389,26 +4389,24 @@ def clock(moment):
     return f"{hour}{'' if moment.minute == 0 else f':{moment.minute:02d}'}{'am' if moment.hour < 12 else 'pm'}"
 
 
-# Each row's mark for its category, in the category's color: two beamed eighth notes for music, a frame of
-# film with sprocket holes down both sides for film, a speech bubble for art & talks. Drawn once in the page;
-# rows point to the drawing.
+# Each row's mark for its category, in the category's color: two beamed eighth notes for music, a movie camera
+# for film, a speech bubble for art & talks. Film's and art's are solid: drawn in lines, at a row's 13 to 16
+# pixels, they were too faint to make out. Drawn once in the page; rows point to the drawing.
 ICON_DRAWINGS = {
     # A notice's mark: a circle with an exclamation point.
     "notice": '<circle cx="8" cy="8" r="6.25"/><path d="M8 4.75v3.5"/><circle cx="8" cy="11" r=".5" fill="currentColor"/>',
-    # Tabler Icons' "message" (MIT license, version 3.50.0), its paths verbatim: a square speech bubble with two
-    # lines of words in it, for the talks, readings and conversations most of these listings are, and square as
-    # film's frame beside it is. Tabler draws on a 24-unit square at a stroke of 2, so it's scaled into these
-    # 16-unit ones, at the stroke the others here are drawn with. Chosen over a framed picture (read as a
-    # photograph at a row's size), a museum's columns (a bank), a paintbrush and a round bubble.
-    "art": ('<g transform="scale(.6667)" stroke-width="2.25">'
-            '<path d="M8 9h8"/>'
-            '<path d="M8 13h6"/>'
-            '<path d="M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12"/>'
-            '</g>'),
+    # A solid square speech bubble with two lines of words cut out of it, for the talks, readings and
+    # conversations most of these listings are. Chosen over a plain bubble (a chat app's) and a microphone (a
+    # concert's, or an open mic, which Pushpin doesn't list).
+    "art": ('<path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 1.75h8A2.5 2.5 0 0 1 14.5 4.25v5.5'
+            'A2.5 2.5 0 0 1 12 12.25H8.6L5.2 14.6c-.33.23-.7 0-.7-.35v-2H4A2.5 2.5 0 0 1 1.5 9.75v-5.5'
+            'A2.5 2.5 0 0 1 4 1.75z M4.6 5h6.8v1.5H4.6z M4.6 7.75h4.6v1.5H4.6z"/>'),
     "music": '<path d="M5.5 12.5V4l8-2v8.5"/><circle cx="3.75" cy="12.5" r="1.75" fill="currentColor"/>'
              '<circle cx="11.75" cy="10.5" r="1.75" fill="currentColor"/>',
-    "film": '<rect x="2" y="2" width="12" height="12" rx="1.5"/>'
-            '<path d="M5 2v12M11 2v12M2 5.5h3M2 10.5h3M11 5.5h3M11 10.5h3"/>',
+    # A camera: a rounded square body, its lens to the right and joined to it, one shape. Chosen over a movie
+    # camera with reels on top (busier at a row's size) and a clapperboard (whose stripes blur).
+    "film": ('<g fill="currentColor" stroke="none"><rect x=".75" y="3" width="10.5" height="10" rx="2.75"/>'
+             '<path d="M10 6.6l4.65-1.95c.4-.17.85.12.85.55v5.6c0 .43-.45.72-.85.55l-4.65-1.95z"/></g>'),
 }
 ICON_SYMBOLS = shared.icon_symbols(ICON_DRAWINGS)
 
