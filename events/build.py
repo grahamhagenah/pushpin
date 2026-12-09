@@ -8176,7 +8176,9 @@ CSS = """
      on a phone, where the words beside it have less room. */
   .biggest { display: flex; align-items: center; gap: .9rem; color: inherit; }
   .biggest:hover { text-decoration: none; }
-  .biggest-picture { flex: none; width: 153px; height: 122px; border-radius: 4px; object-fit: cover; background: #161616; }
+  /* A faint line round its edge, drawn over the picture's own, so a dark poster doesn't melt into the page. */
+  .biggest-picture { flex: none; width: 153px; height: 122px; border-radius: 4px; object-fit: cover; background: #161616;
+                     outline: 1px solid rgb(255 255 255 / .14); outline-offset: -1px; }
   .biggest.standing .biggest-picture { width: 81px; height: 122px; }
   @media (max-width: 34rem) {
     .biggest:not(.standing) .biggest-picture { width: 132px; height: 106px; }
