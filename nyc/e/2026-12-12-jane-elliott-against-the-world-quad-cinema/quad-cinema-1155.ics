@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:836e21c17c1c192850c35efe6e8c0c7a35db7457@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T165500Z
+DTEND:20261212T185500Z
+SUMMARY:Jane Elliott Against the World
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/jane-elliot-against-the-world/
+URL:https://quadcinema.com/film/jane-elliot-against-the-world/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8cd010ebc534da8f83c5bfe801567de5f6aa3a4@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261213T045500Z
+DTEND:20261213T065500Z
+SUMMARY:Meat Machine
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king
+ -of-filth/
+URL:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king-of-filt
+ h/
+END:VEVENT
+END:VCALENDAR

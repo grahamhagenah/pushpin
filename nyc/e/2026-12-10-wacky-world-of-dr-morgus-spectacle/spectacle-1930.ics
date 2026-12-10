@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea0bbdd24418afe19f100a1c2d433c9fc3a5f33a@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261211T003000Z
+DTEND:20261211T023000Z
+SUMMARY:Wacky World of DR. Morgus
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/
+URL:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/
+END:VEVENT
+END:VCALENDAR

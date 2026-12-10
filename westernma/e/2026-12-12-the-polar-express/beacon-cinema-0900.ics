@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6d7a59b4e2b8ffb8d6bcc3702a0587c77b1dcb0c@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
+SUMMARY:The Polar Express
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/the-polar-express/HO000001
+ 01
+URL:https://www.phoenixmovies.net/movies/the-polar-express/HO00000101
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d3a0ae8ac54d382a868990afb4bfc9cf6339e96f@pushpin.city
+DTSTAMP:20270304T000000Z
+DTSTART:20270305T003000Z
+DTEND:20270305T023000Z
+SUMMARY:Marquis Hill
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/marquis-hill/
+URL:https://www.theplatformkendall.org/productions/marquis-hill/
+END:VEVENT
+END:VCALENDAR

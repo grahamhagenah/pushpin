@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:73b8f794d03828a3e06f6b6cc041f4bd66a09ecf@pushpin.city
+DTSTAMP:20270304T000000Z
+DTSTART:20270305T010000Z
+DTEND:20270305T030000Z
+SUMMARY:Interpretations: Thomas Buckner & Robert Dick // David First
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/thomas-buckner-robert-dick/
+URL:https://roulette.org/event/thomas-buckner-robert-dick/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · MIT
+X-WR-CALDESC:What’s coming up at MIT\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:dcb5f8191963d2182e1bdbb3fd2ed4d8d9423a63@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T230000Z
+DTEND:20261211T010000Z
+SUMMARY:After Dark: The Twilight Zone
+LOCATION:MIT\, 77 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:Ready to meet some seriously weird creatures? Venture into the 
+ ocean's shadowy depths and discover the research happening in our ocean’
+ s Twilight Zone.\nhttps://calendar.mit.edu/event/after-dark-the-twilight-z
+ one\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://calendar.mit.edu/event/after-dark-the-twilight-zone
+END:VEVENT
+BEGIN:VEVENT
+UID:9677c0db64180c2e333cafc939cbf3cf36d74306@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T183000Z
+DTEND:20261212T203000Z
+SUMMARY:The Art of Looking: Netherlandish Paintings at the MIT Museum
+LOCATION:MIT\, 77 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:Did you know the MIT Museum has a remarkable\, but little-known
+  collection of seventeenth-century Netherlandish art?\nhttps://calendar.mi
+ t.edu/event/the-art-of-looking-netherlandish-paintings-at-the-mit-museum\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://calendar.mit.edu/event/the-art-of-looking-netherlandish-paintin
+ gs-at-the-mit-museum
+END:VEVENT
+BEGIN:VEVENT
+UID:bf1b5f1bc594f3e9380d195b09afe11d41a0d526@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261217T150000Z
+DTEND:20261217T170000Z
+SUMMARY:Water Lines: Architecture at the Edge Exhibition Opens
+LOCATION:MIT\, 77 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:Through a selection of MIT student thesis drawings\, Water Line
+ s: Architecture at the Edge explores how aspiring architects have approach
+ ed the unique challenges and opportunities of designing in waterfront zone
+ s\, and how architectural design has responded to shifting social prioriti
+ es and environmental challenges over 150 years.\nhttps://calendar.mit.edu/
+ event/water-lines-architecture-at-the-edge-exhibition-opens\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://calendar.mit.edu/event/water-lines-architecture-at-the-edge-exh
+ ibition-opens
+END:VEVENT
+BEGIN:VEVENT
+UID:201629139a85d2fc75043f2334c0dd3fa7e4f63a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270113T143000Z
+DTEND:20270113T163000Z
+SUMMARY:MIT VMS Boot Camp: Enterprise B2B Sales for Startups IAP 2027
+LOCATION:MIT\, 292 MAIN ST\, Cambridge\, MA 02142
+DESCRIPTION:Enterprise B2B Sales for Startups\nhttps://calendar.mit.edu/eve
+ nt/2027-mit-vms-boot-camp-enterprise-b2b-sales-for-startups\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://calendar.mit.edu/event/2027-mit-vms-boot-camp-enterprise-b2b-sa
+ les-for-startups
+END:VEVENT
+BEGIN:VEVENT
+UID:49305183fd586b985ba561f6d2934857b645a5d6@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270114T143000Z
+DTEND:20270114T163000Z
+SUMMARY:MIT VMS Boot Camp: Enterprise B2B Sales for Startups IAP 2027
+LOCATION:MIT\, 292 MAIN ST\, Cambridge\, MA 02142
+DESCRIPTION:Enterprise B2B Sales for Startups\nhttps://calendar.mit.edu/eve
+ nt/2027-mit-vms-boot-camp-enterprise-b2b-sales-for-startups\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://calendar.mit.edu/event/2027-mit-vms-boot-camp-enterprise-b2b-sa
+ les-for-startups
+END:VEVENT
+END:VCALENDAR

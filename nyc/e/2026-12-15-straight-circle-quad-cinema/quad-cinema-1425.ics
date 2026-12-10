@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4b4a13c42e7ee1f9679074460dbbbbfba50fd26@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T192500Z
+DTEND:20261215T212500Z
+SUMMARY:Straight Circle
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/straight-circle/
+URL:https://quadcinema.com/film/straight-circle/
+END:VEVENT
+END:VCALENDAR

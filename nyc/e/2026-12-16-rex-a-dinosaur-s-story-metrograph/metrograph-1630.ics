@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a3ad2043fd04ab07d032fd15321fda1e94b4baef@pushpin.city
+DTSTAMP:20261216T000000Z
+DTSTART:20261216T213000Z
+DTEND:20261216T233000Z
+SUMMARY:Rex: A Dinosaur's Story
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999005128-rex-a-dinosaurs-story/
+URL:https://metrograph.com/film/9999005128-rex-a-dinosaurs-story/
+END:VEVENT
+END:VCALENDAR

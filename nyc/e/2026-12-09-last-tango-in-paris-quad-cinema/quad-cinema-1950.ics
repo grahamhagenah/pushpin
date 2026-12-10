@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f6753d59bb89afcab89e745c777f71c2e2227f88@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART:20261210T005000Z
+DTEND:20261210T025000Z
+SUMMARY:Last Tango in Paris
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/last-tango-in-paris/
+URL:https://quadcinema.com/film/last-tango-in-paris/
+END:VEVENT
+END:VCALENDAR

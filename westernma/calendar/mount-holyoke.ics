@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Mount Holyoke
+X-WR-CALDESC:What’s coming up at Mount Holyoke\, from Pushpin Western Mas
+ s.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:9ab36a47e4caddf09afa7da63485f86a1d843a84@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270306T003000Z
+DTEND:20270306T023000Z
+SUMMARY:Bitter Cane
+LOCATION:Mount Holyoke\, 1 Lower Lake Road\, South Hadley\, MA
+DESCRIPTION:Rooke Theatre\nA young Chinese laborer follows in the footsteps
+  of his missing father to the sugar cane plantations of 1880s Hawai‘i\, 
+ hoping to redeem his family’s name. Instead\, he finds himself caught in
+  the same world of exploitation—and the same destructive obsession—tha
+ t consumed his father before him.\nhttps://events.mtholyoke.edu/event/bitt
+ er-cane\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://events.mtholyoke.edu/event/bitter-cane
+END:VEVENT
+BEGIN:VEVENT
+UID:ea4280284842b4e59762fbc5aa7dc87bc53349f4@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270307T003000Z
+DTEND:20270307T023000Z
+SUMMARY:Bitter Cane
+LOCATION:Mount Holyoke\, 1 Lower Lake Road\, South Hadley\, MA
+DESCRIPTION:Rooke Theatre\nA young Chinese laborer follows in the footsteps
+  of his missing father to the sugar cane plantations of 1880s Hawai‘i\, 
+ hoping to redeem his family’s name. Instead\, he finds himself caught in
+  the same world of exploitation—and the same destructive obsession—tha
+ t consumed his father before him.\nhttps://events.mtholyoke.edu/event/bitt
+ er-cane\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://events.mtholyoke.edu/event/bitter-cane
+END:VEVENT
+BEGIN:VEVENT
+UID:2a120590687e2de92a7ce0f723215d19f488d03a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270307T193000Z
+DTEND:20270307T213000Z
+SUMMARY:Bitter Cane
+LOCATION:Mount Holyoke\, 1 Lower Lake Road\, South Hadley\, MA
+DESCRIPTION:Rooke Theatre\nA young Chinese laborer follows in the footsteps
+  of his missing father to the sugar cane plantations of 1880s Hawai‘i\, 
+ hoping to redeem his family’s name. Instead\, he finds himself caught in
+  the same world of exploitation—and the same destructive obsession—tha
+ t consumed his father before him.\nhttps://events.mtholyoke.edu/event/bitt
+ er-cane\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://events.mtholyoke.edu/event/bitter-cane
+END:VEVENT
+END:VCALENDAR

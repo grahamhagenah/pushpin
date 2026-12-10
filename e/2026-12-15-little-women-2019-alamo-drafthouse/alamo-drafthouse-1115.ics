@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e999ac9ab66299981e81fa7582120068d3123c31@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T161500Z
+DTEND:20261215T181500Z
+SUMMARY:Little Women (2019)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/sad-girl-cinema-club-little-
+ women-2019
+URL:https://drafthouse.com/boston/show/sad-girl-cinema-club-little-women-20
+ 19
+END:VEVENT
+END:VCALENDAR

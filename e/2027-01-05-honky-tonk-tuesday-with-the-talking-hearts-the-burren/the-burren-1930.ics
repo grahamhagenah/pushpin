@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f7061802ce5d119a514da9bc90e727ae6b3b3604@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270106T003000Z
+DTEND:20270106T023000Z
+SUMMARY:Honky Tonk Tuesday with the Talking Hearts
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1586
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1586
+END:VEVENT
+END:VCALENDAR

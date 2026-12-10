@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e5b96a4c9bdfb3012a099b9c0ff7d68f979754d@pushpin.city
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T204500Z
+DTEND:20261218T224500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Capitol Theatre\, 204 Massachusetts Ave\, Arlington\, MA 02474
+DESCRIPTION:https://www.capitoltheatreusa.com/movie/avengers-doomsday/
+URL:https://www.capitoltheatreusa.com/movie/avengers-doomsday/
+END:VEVENT
+END:VCALENDAR

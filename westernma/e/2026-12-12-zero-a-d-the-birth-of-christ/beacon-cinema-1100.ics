@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:19d0db8e447ea8feee76ec5d9efee1a05e3c6cc0@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:ZERO A.D.: The Birth of Christ
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/zero-a.d.:-the-birth-of-ch
+ rist/HO00001819
+URL:https://www.phoenixmovies.net/movies/zero-a.d.:-the-birth-of-christ/HO0
+ 0001819
+END:VEVENT
+END:VCALENDAR

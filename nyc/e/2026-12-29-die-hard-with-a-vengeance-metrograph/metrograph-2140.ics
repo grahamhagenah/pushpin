@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ec9a6a6f1dba1ed9f69f63d36359e4a060e9c7af@pushpin.city
+DTSTAMP:20261229T000000Z
+DTSTART:20261230T024000Z
+DTEND:20261230T044000Z
+SUMMARY:Die Hard With A Vengeance
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999000254-die-hard-with-a-vengeanc
+ e/
+URL:https://metrograph.com/film/9999000254-die-hard-with-a-vengeance/
+END:VEVENT
+END:VCALENDAR

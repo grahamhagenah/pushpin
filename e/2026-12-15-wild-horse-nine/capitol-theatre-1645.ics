@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f6ae96f5db4914d21981116829f6d7ad2a721e1@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T214500Z
+DTEND:20261215T234500Z
+SUMMARY:Wild Horse Nine
+LOCATION:Capitol Theatre\, 204 Massachusetts Ave\, Arlington\, MA 02474
+DESCRIPTION:https://www.capitoltheatreusa.com/movie/wild-horse-nine/
+URL:https://www.capitoltheatreusa.com/movie/wild-horse-nine/
+END:VEVENT
+END:VCALENDAR

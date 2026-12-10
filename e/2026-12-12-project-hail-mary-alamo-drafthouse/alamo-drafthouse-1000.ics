@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b21ebee4c15aea52976ae362adfdcae776929d5@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:Project Hail Mary
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/project-hail-mary
+URL:https://drafthouse.com/boston/show/project-hail-mary
+END:VEVENT
+END:VCALENDAR

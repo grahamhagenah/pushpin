@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f6e5d6adb739fd60d9cf54421a7f92ec7b8d759b@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T212500Z
+DTEND:20261231T232500Z
+SUMMARY:From Russia with Love
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999003312-from-russia-with-love/
+URL:https://metrograph.com/film/9999003312-from-russia-with-love/
+END:VEVENT
+END:VCALENDAR

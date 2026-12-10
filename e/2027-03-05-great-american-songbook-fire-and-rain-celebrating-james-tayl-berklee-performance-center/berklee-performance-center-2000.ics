@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecb434844c92359454371c991d16bd662c376f3c@pushpin.city
+DTSTAMP:20270305T000000Z
+DTSTART:20270306T010000Z
+DTEND:20270306T030000Z
+SUMMARY:Great American Songbook: Fire and Rain—Celebrating James Taylor
+LOCATION:Berklee Performance Center\, 136 Massachusetts Ave\, Boston\, MA 0
+ 2115
+DESCRIPTION:https://www.berklee.edu/BPC/events/great-american-songbook-fire
+ -and-rain-celebrating-james-taylor
+URL:https://www.berklee.edu/BPC/events/great-american-songbook-fire-and-rai
+ n-celebrating-james-taylor
+END:VEVENT
+END:VCALENDAR

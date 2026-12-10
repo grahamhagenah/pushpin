@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:445888583e8499b412dc6778c124097c48a4430a@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:Emily Dickinson’s 196th Birthday Open House
+LOCATION:Amherst College\, 220 South Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.amherst.edu/news/events/calendar/node/950249
+URL:https://www.amherst.edu/news/events/calendar/node/950249
+END:VEVENT
+END:VCALENDAR

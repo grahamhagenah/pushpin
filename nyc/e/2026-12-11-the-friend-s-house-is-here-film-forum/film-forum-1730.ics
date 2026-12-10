@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed4be15423e42e94a420203f9725741bb719e31f@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T223000Z
+DTEND:20261212T003000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/the-friends-house-is-here
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+END:VCALENDAR

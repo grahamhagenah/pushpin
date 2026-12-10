@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:614170e7fb948ef87900e398cff3035c7839e02a@pushpin.city
+DTSTAMP:20261217T000000Z
+DTSTART:20261218T003000Z
+DTEND:20261218T023000Z
+SUMMARY:Josephine
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/josephine
+URL:https://www.westnewtoncinema.com/movie/josephine
+END:VEVENT
+END:VCALENDAR

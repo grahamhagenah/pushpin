@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:22a34f8fcddd2c6427ab6a1f29fbb1c0ec636a75@pushpin.city
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T150000Z
+DTEND:20261222T170000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:https://www.towertheaters.com/
+URL:https://www.towertheaters.com/
+END:VEVENT
+END:VCALENDAR

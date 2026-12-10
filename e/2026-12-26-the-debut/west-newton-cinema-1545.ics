@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a0e1e736ff319b00f3c83f323dc86934e5097539@pushpin.city
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T204500Z
+DTEND:20261226T224500Z
+SUMMARY:The Debut
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/the-debut
+URL:https://www.westnewtoncinema.com/movie/the-debut
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:916defd29d45e6ae1b41ba4d160b16b697c14c64@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART:20261209T224500Z
+DTEND:20261210T004500Z
+SUMMARY:Let's Keep This Conversation to a Minimum
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/lets-keep-this-conversation-to-
+ a-minimum/
+URL:https://www.ifccenter.com/films/lets-keep-this-conversation-to-a-minimu
+ m/
+END:VEVENT
+END:VCALENDAR

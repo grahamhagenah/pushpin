@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6cf49e9a08b742802aaee5249d05fa1211865928@pushpin.city
+DTSTAMP:20270210T000000Z
+DTSTART:20270211T000000Z
+DTEND:20270211T020000Z
+SUMMARY:Butch Morris’ EmYouEsEyeSee
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:https://issueprojectroom.org/event/butch-morris-emyoueseyesee
+URL:https://issueprojectroom.org/event/butch-morris-emyoueseyesee
+END:VEVENT
+END:VCALENDAR

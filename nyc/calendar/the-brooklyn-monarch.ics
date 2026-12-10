@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · The Brooklyn Monarch
+X-WR-CALDESC:What’s coming up at The Brooklyn Monarch\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2e493e4dbfd4d8fa6bcc242436ecc981c0b155b9@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270110T040000Z
+DTEND:20270110T060000Z
+SUMMARY:Reggaeton Warehouse [21+]
+LOCATION:The Brooklyn Monarch\, 23 Meadow St\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b0198c6f8420a0001e87649\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0198c6f8420a0001e87649
+END:VEVENT
+BEGIN:VEVENT
+UID:fdf20be63d542309da3b71f522b3972adc0b8c68@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270214T040000Z
+DTEND:20270214T060000Z
+SUMMARY:Reggaeton Rave | Brooklyn\, NY [21+]
+LOCATION:The Brooklyn Monarch\, 23 Meadow St\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b171cc82015e700019c9f8d\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b171cc82015e700019c9f8d
+END:VEVENT
+END:VCALENDAR

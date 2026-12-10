@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a50cd33f8798a589e88b1adefcdab220ed1c9f7e@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T233000Z
+DTEND:20261216T013000Z
+SUMMARY:NOM Multimedia Arts Grants Live Pitch Event
+LOCATION:Bombyx\, 130 Pine St\, Florence\, MA 01062
+DESCRIPTION:https://bombyx.live/events/nom-multimedia-arts-grants-live-pitc
+ h-event/
+URL:https://bombyx.live/events/nom-multimedia-arts-grants-live-pitch-event/
+END:VEVENT
+END:VCALENDAR

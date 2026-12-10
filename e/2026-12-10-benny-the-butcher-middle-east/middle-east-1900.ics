@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6fd166eabc02e2a9518aed7196d1682fbc586a8b@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261211T000000Z
+DTEND:20261211T020000Z
+SUMMARY:Benny The Butcher
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/benny-the-butcher-middle-east-d
+ ownstairs-tickets/14403274?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/benny-the-butcher-middle-east-downstair
+ s-tickets/14403274?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

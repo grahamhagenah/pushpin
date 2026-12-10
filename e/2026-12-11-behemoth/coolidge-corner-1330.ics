@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:29f09d20adedcb6aacbdf20e02cda0b58b745fa5@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T183000Z
+DTEND:20261211T203000Z
+SUMMARY:Behemoth!
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/behemoth
+URL:https://coolidge.org/films/behemoth
+END:VEVENT
+END:VCALENDAR

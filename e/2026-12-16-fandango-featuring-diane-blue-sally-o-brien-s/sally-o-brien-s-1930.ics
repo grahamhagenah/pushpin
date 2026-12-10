@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebacae32688fa7748d43b314085210d7f1f954d1@pushpin.city
+DTSTAMP:20261216T000000Z
+DTSTART:20261217T003000Z
+DTEND:20261217T023000Z
+SUMMARY:Fandango featuring Diane Blue
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94adeb03a2d72a14d627a51af0138317d06d4e65@pushpin.city
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:BLOTCHY WINTER WONDERLAND VARIETY SHOW
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:https://marigold.org/blotchy-winter-wonderland-variety-show/
+URL:https://marigold.org/blotchy-winter-wonderland-variety-show/
+END:VEVENT
+END:VCALENDAR

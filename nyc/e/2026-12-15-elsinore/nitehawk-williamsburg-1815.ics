@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1be49249fe66d190c7ab7be1a278f713992de01e@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T231500Z
+DTEND:20261216T011500Z
+SUMMARY:Elsinore
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/elsinore/
+URL:https://nitehawkcinema.com/williamsburg/movies/elsinore/
+END:VEVENT
+END:VCALENDAR

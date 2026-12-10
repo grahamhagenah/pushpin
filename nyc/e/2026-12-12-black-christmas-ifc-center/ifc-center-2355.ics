@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acf1ce7437cac13c7b4fb0a9685d77896e44f249@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261213T045500Z
+DTEND:20261213T065500Z
+SUMMARY:Black Christmas
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/black-christmas/
+URL:https://www.ifccenter.com/films/black-christmas/
+END:VEVENT
+END:VCALENDAR

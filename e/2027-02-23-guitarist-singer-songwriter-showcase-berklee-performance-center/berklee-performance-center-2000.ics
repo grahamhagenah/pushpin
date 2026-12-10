@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ec246c6c8285003d8d81da85607a8a285e9a213@pushpin.city
+DTSTAMP:20270223T000000Z
+DTSTART:20270224T010000Z
+DTEND:20270224T030000Z
+SUMMARY:Guitarist Singer-Songwriter Showcase
+LOCATION:Berklee Performance Center\, 136 Massachusetts Ave\, Boston\, MA 0
+ 2115
+DESCRIPTION:https://www.berklee.edu/BPC/events/a-guitarist-singer-songwrite
+ r-showcase-2
+URL:https://www.berklee.edu/BPC/events/a-guitarist-singer-songwriter-showca
+ se-2
+END:VEVENT
+END:VCALENDAR

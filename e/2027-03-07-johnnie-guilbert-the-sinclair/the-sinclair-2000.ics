@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c131fcfe7dc2c80345717832e41eded6759d979@pushpin.city
+DTSTAMP:20270307T000000Z
+DTSTART:20270308T010000Z
+DTEND:20270308T030000Z
+SUMMARY:Johnnie Guilbert
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1700569
+URL:https://www.sinclaircambridge.com/events/detail/1700569
+END:VEVENT
+END:VCALENDAR

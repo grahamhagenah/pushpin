@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd14686a9fae04bcb149417b5fc506b63ce0ad47@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART:20261209T192500Z
+DTEND:20261209T212500Z
+SUMMARY:Viva Italia!
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/viva-italia-rossellini-120-rossellin
+ i-120
+URL:https://filmforum.org/film/viva-italia-rossellini-120-rossellini-120
+END:VEVENT
+END:VCALENDAR

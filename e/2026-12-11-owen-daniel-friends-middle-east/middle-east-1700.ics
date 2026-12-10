@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e8314dd748d5b9020905658f82304eec1a6dc63@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T220000Z
+DTEND:20261212T000000Z
+SUMMARY:Owen Daniel & Friends
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/owen-daniel-friends-middle-east
+ -cornerbakery-tickets/14291374?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/owen-daniel-friends-middle-east-cornerb
+ akery-tickets/14291374?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

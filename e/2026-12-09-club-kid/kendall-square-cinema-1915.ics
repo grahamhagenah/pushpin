@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4ac32173b0fda939b90ed87da07a52b8b0fcf5bc@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART:20261210T001500Z
+DTEND:20261210T021500Z
+SUMMARY:Club Kid
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/4d6f01c2-
+ 308f-5178-8ae9-afb03b0d5931
+URL:https://booking.landmarktheatres.com/launch/ticketing/4d6f01c2-308f-517
+ 8-8ae9-afb03b0d5931
+END:VEVENT
+END:VCALENDAR

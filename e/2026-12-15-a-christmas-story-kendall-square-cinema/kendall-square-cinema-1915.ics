@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1fa10b6f274cbb1ff4810ac4a1541284d1aae017@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261216T001500Z
+DTEND:20261216T021500Z
+SUMMARY:A Christmas Story
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/5425a13b-
+ 3fe0-5829-8d0b-108dc026bcab
+URL:https://booking.landmarktheatres.com/launch/ticketing/5425a13b-3fe0-582
+ 9-8d0b-108dc026bcab
+END:VEVENT
+END:VCALENDAR

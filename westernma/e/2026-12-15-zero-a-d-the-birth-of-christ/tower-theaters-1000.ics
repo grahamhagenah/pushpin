@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fc990be357083077d0fbed09195ad5fc4d6e2be2@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:https://www.towertheaters.com/
+URL:https://www.towertheaters.com/
+END:VEVENT
+END:VCALENDAR

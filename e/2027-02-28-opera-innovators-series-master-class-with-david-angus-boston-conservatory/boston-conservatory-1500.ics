@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:285c5f526cf6ff2e6eddda1b3d1f22de7047a195@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART:20270228T200000Z
+DTEND:20270228T220000Z
+SUMMARY:Opera Innovators Series: Master Class with David Angus
+LOCATION:Boston Conservatory\, 132 Ipswich Street (Richard Ortner Studio Bu
+ ilding)\, Boston\, MA 02115
+DESCRIPTION:https://bostonconservatory.berklee.edu/events/opera-innovators-
+ series-master-class-with-david-angus
+URL:https://bostonconservatory.berklee.edu/events/opera-innovators-series-m
+ aster-class-with-david-angus
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,192 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Boston Public Library
+X-WR-CALDESC:What’s coming up at Boston Public Library\, from Pushpin Bos
+ ton.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:d67796f408543ebf8ea8fa0ea012e7addaadeb34@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Places Known and Remembered: An Art Exhibition by Laura Gatzos
+LOCATION:West Roxbury Library
+DESCRIPTION:through Jan 2\nThis exhibit by Laura Gatzos\, contains depictio
+ ns of familiar and comforting scenes and places we encounter as New Englan
+ ders. From local parks to rural roads\, from museums to comforting scenes 
+ of home\, the paintings in this collection invoke a sense of nostalgia and
+  wonderment and assert that beauty and color are a form of self-care."\nht
+ tps://bpl.bibliocommons.com/events/6af1edbc901b02002cc89066\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6af1edbc901b02002cc89066
+END:VEVENT
+BEGIN:VEVENT
+UID:52116ac9a6bd01b250b92bf8563d08237068fbd0@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:The Art of Everyday Things: Student Exhibit
+LOCATION:Hyde Park Library
+DESCRIPTION:through Dec 31\nHyde Park Branch is proud to present the work o
+ f students from Joseph M. Chéry’s The Art of Everyday Things art class\
+ , held at the branch from October 5 to November 16.\nhttps://bpl.bibliocom
+ mons.com/events/6b1028adc3c08a003368eeda\nFrom Pushpin Boston: https://pus
+ hpin.city/
+URL:https://bpl.bibliocommons.com/events/6b1028adc3c08a003368eeda
+END:VEVENT
+BEGIN:VEVENT
+UID:94635d969f82b8b5c4701bb1b61088676973779e@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T170000Z
+DTEND:20261210T190000Z
+SUMMARY:Author Talk: Cotten Seiler - White Care
+LOCATION:Boston Public Library\, 700 Boylston Street\, Boston\, MA 02116
+DESCRIPTION:Join Dickinson College professor Cotten Seiler for a conversati
+ on about his new book\, White Care: The Impact of Race on American Infrast
+ ructure.\nhttps://bpl.bibliocommons.com/events/6aea33f296ec3a003adf1244\nF
+ rom Pushpin Boston: https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6aea33f296ec3a003adf1244
+END:VEVENT
+BEGIN:VEVENT
+UID:8ea7d418ff767b63f49a90a11502f2b5c1feda96@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T230000Z
+DTEND:20261211T010000Z
+SUMMARY:Book Launch & Author Talk: Michelle A. Gabow & Kate Rushin
+LOCATION:Jamaica Plain Library\, 30 South Street\, Jamaica Plain\, MA 02130
+DESCRIPTION:Michelle A. Gabow (playwright and author) will launch her fourt
+ h novel\, a simple queer incorrigible heartbreaking miraculous life\, an i
+ ntrospective work that exists in the space between fiction\, memoir and pr
+ ose poetry\, exploring aging\, grief\, memory and falling in love at any a
+ ge.\nhttps://bpl.bibliocommons.com/events/6af88e68e14c170074fef264\nFrom P
+ ushpin Boston: https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6af88e68e14c170074fef264
+END:VEVENT
+BEGIN:VEVENT
+UID:8027c95ed69bdfed076962f2304d23f5eac91dc3@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Author Talk: Trelane Clark - THRIVE: Breaking Free from Survival Mo
+ de in Education
+LOCATION:Shaw-Roxbury Library\, 149 Dudley Street\, Roxbury\, MA 02119
+DESCRIPTION:Join author and educator Trelane Clark for a critical discussio
+ n on challenges within education that lead to burnout and ways to move bey
+ ond "getting through another day" in the classroom as she talks about her 
+ book\, THRIVE: Breaking Free from Survival Mode in Education.\nhttps://bpl
+ .bibliocommons.com/events/6b0de770b01657006eaebb70\nFrom Pushpin Boston: h
+ ttps://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6b0de770b01657006eaebb70
+END:VEVENT
+BEGIN:VEVENT
+UID:4da8f5bb8f7135f527484744cf1c6340314d72e1@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T230000Z
+DTEND:20261217T010000Z
+SUMMARY:Great Decisions — Ukraine and the New European Security Order
+LOCATION:Boston Public Library\, 700 Boylston Street\, Boston\, MA 02116
+DESCRIPTION:Join us for this Great Decisions lecture in partnership with Wo
+ rld Boston and the GBH Forum Network and supported by the Lowell Institute
+ .\nhttps://bpl.bibliocommons.com/events/6b0f1d6add9a8c0062773e96\nFrom Pus
+ hpin Boston: https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6b0f1d6add9a8c0062773e96
+END:VEVENT
+BEGIN:VEVENT
+UID:1053abf53045a1bbfc1bc18b3bca43362048a478@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261229T230000Z
+DTEND:20261230T010000Z
+SUMMARY:Author Talk: Carlton Champian - Notes to My Father
+LOCATION:Mattapan Library\, 1350 Blue Hill Ave\, Mattapan\, MA 02126
+DESCRIPTION:What happens when a father’s absence becomes part of who you 
+ are? Join Boston-area author Carlton Champian for a reading and discussion
+  of his book\, Notes to My Father\, a deeply personal exploration of fathe
+ rhood\, abandonment\, identity\, and the journey of confronting what we in
+ herit.\nhttps://bpl.bibliocommons.com/events/6aea3330035faf0033e12227\nFro
+ m Pushpin Boston: https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6aea3330035faf0033e12227
+END:VEVENT
+BEGIN:VEVENT
+UID:8c14f684ad1aae2d309c8c09279b1037c1c44dfc@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:First Night: Special Collections Open House
+LOCATION:Boston Public Library\, 700 Boylston Street\, Boston\, MA 02116
+DESCRIPTION:Join us for a New Year's Eve open house featuring historic maps
+  and photos of Back Bay and the Central Library in the McKim Exhibition Ha
+ ll. Co-sponsored by the Boston Public Library Special Collections and Leve
+ nthal Map and Education Center.\nhttps://bpl.bibliocommons.com/events/6adf
+ ab3f035faf0033df24dc\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6adfab3f035faf0033df24dc
+END:VEVENT
+BEGIN:VEVENT
+UID:179bc643474e75696edc824b2ab4901667f4d7fe@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270109T153000Z
+DTEND:20270109T173000Z
+SUMMARY:Author Talk: Susan Eisenberg — Fault Lines Poetry Reading and Dis
+ cussion
+LOCATION:Jamaica Plain Library\, 30 South Street\, Jamaica Plain\, MA 02130
+DESCRIPTION:Join us as Susan Eisenberg launches her sixth poetry collection
+ \, Fault Line (Broadstone). With haunting imagery\, the poems stress test 
+ how the catastrophic destruction in Palestine has altered the political an
+ d moral landscape\, friendships\, and language itself. The book closes wit
+ h “Gardening\,” a poem in English\, translated into Arabic by Amal Eqe
+ iq\, bringing a bit of hope from Jenin. The poetry reading will be followe
+ d by a time to hear audience members’ reflections. And preceded by a sho
+ rt slide show honoring those killed — and artwork created — during the
+  summer 2014 assault on Gaza.\nhttps://bpl.bibliocommons.com/events/6b1718
+ 3bbfa3681fa90e2eaa\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6b17183bbfa3681fa90e2eaa
+END:VEVENT
+BEGIN:VEVENT
+UID:28e9ae7d7d0b74ea03bb5e07ed4c180ba726f050@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270114T230000Z
+DTEND:20270115T010000Z
+SUMMARY:New England Cryptids with Ronny LeBlanc
+LOCATION:Brighton Library\, 40 Academy Hill Rd\, Brighton\, MA 02135
+DESCRIPTION:From Bigfoot reports in the woods of Massachusetts to tales of 
+ the Gloucester Sea Serpent and the mysterious creature known as Champ in L
+ ake Champlain\, New England has its share of strange encounters.\nhttps://
+ bpl.bibliocommons.com/events/6b19bdd5a2cc91003a554c9f\nFrom Pushpin Boston
+ : https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6b19bdd5a2cc91003a554c9f
+END:VEVENT
+BEGIN:VEVENT
+UID:14ae4f4079399b982cac482af061f6ffd54205e4@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270128T230000Z
+DTEND:20270129T010000Z
+SUMMARY:Author Talk and Reading: Rob Quinn
+LOCATION:Hyde Park Library\, 35 Harvard Ave\, Hyde Park\, MA 02136
+DESCRIPTION:On the Other Side of the Street is Rob Quinn’s account of liv
+ ing through HIV\, serious illness\, addiction\, and the loss of a career a
+ nd identity he valued. Through the image of a street crossing\, he explore
+ s recognizing change\, accepting support\, and beginning again. Each chapt
+ er includes reflection questions and a self-care activity. At the reading\
+ , Rob will share passages and invite a community conversation about the cr
+ ossings in our own lives.\nhttps://bpl.bibliocommons.com/events/6abbc1e3eb
+ ad22004541bd03\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6abbc1e3ebad22004541bd03
+END:VEVENT
+BEGIN:VEVENT
+UID:0856e2efc87042cfc86fc08c979a5f931fc16bee@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270216T230000Z
+DTEND:20270217T010000Z
+SUMMARY:Hidden History of Black Boston (with Joel Mackall)
+LOCATION:Fields Corner Library\, 1520 Dorchester Ave\, Dorchester\, MA 0212
+ 2
+DESCRIPTION:Learn Boston's 400-year African-American history with Joel Mack
+ all.\nhttps://bpl.bibliocommons.com/events/6afc7b1ed7e98e002c53665e\nFrom 
+ Pushpin Boston: https://pushpin.city/
+URL:https://bpl.bibliocommons.com/events/6afc7b1ed7e98e002c53665e
+END:VEVENT
+END:VCALENDAR

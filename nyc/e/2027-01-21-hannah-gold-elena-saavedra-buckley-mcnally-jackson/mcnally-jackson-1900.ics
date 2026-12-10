@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:303bc23ce8279cd8b84ff1f57836822f57a8e5f2@pushpin.city
+DTSTAMP:20270121T000000Z
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+SUMMARY:Hannah Gold & Elena Saavedra Buckley
+LOCATION:McNally Jackson\, 4 Fulton Street\, New York\, NY 10038
+DESCRIPTION:https://mcnallyjackson.com/event/2027-01-21/hannah-gold-elena-s
+ aavedra-buckley
+URL:https://mcnallyjackson.com/event/2027-01-21/hannah-gold-elena-saavedra-
+ buckley
+END:VEVENT
+END:VCALENDAR

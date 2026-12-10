@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef4774854756705b6cc3e00e33e9739695191795@pushpin.city
+DTSTAMP:20261214T000000Z
+DTSTART:20261214T213000Z
+DTEND:20261214T233000Z
+SUMMARY:Elsinore
+LOCATION:Capitol Theatre\, 204 Massachusetts Ave\, Arlington\, MA 02474
+DESCRIPTION:https://www.capitoltheatreusa.com/movie/elsinore/
+URL:https://www.capitoltheatreusa.com/movie/elsinore/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a8ec33e44d3d2197d27e6a0903236648e83fca3@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:The Shining
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/the-shining-1980
+ /
+URL:https://nitehawkcinema.com/prospectpark/movies/the-shining-1980/
+END:VEVENT
+END:VCALENDAR

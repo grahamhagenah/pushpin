@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9f978c7555f326aaa642ee10aec175ae5eed2f7c@pushpin.city
+DTSTAMP:20261214T000000Z
+DTSTART:20261215T003000Z
+DTEND:20261215T023000Z
+SUMMARY:Avec L'Amour
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/a-glimpse-of-macedonia/
+URL:https://www.spectacletheater.com/a-glimpse-of-macedonia/
+END:VEVENT
+END:VCALENDAR

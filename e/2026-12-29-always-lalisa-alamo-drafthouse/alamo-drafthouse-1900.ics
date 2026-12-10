@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a80b1d01c5d8820aed60ff9161e23aa8a5aad2ff@pushpin.city
+DTSTAMP:20261229T000000Z
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+SUMMARY:Always Lalisa
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/fan-event-always-lalisa-fan-
+ encore-party-screening
+URL:https://drafthouse.com/boston/show/fan-event-always-lalisa-fan-encore-p
+ arty-screening
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe7d338545e6145c2b226e2790ae1f7a5df95428@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART:20261209T230000Z
+DTEND:20261210T010000Z
+SUMMARY:Light Play Workshop
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/lig
+ ht-play-workshop
+URL:https://www.theheavyculture.coop/event-details-registration/light-play-
+ workshop
+END:VEVENT
+END:VCALENDAR

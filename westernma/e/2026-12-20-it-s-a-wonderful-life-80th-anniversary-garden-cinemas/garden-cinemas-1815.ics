@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c009e9a583235a17c3213dd7a40cb8d9e4df8b67@pushpin.city
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T231500Z
+DTEND:20261221T011500Z
+SUMMARY:It's a Wonderful Life - 80th Anniversary
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:https://www.gardencinemas.net/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+END:VCALENDAR

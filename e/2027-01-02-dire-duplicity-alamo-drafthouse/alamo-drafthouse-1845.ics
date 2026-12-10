@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:213d7c112ca6dfc8f674d7d1fd4d20f4ec674962@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T234500Z
+DTEND:20270103T014500Z
+SUMMARY:DIRE DUPLICITY
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/dire-duplicity
+URL:https://drafthouse.com/boston/show/dire-duplicity
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · New City Brewery
+X-WR-CALDESC:What’s coming up at New City Brewery\, from Pushpin Western 
+ Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f45da06fa5dd713e44b0f76e2938164681fd156a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Stashspot 413 presents: Homeboy Sandman
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:<a href=" class="sqs-block-button-element--medium sqs-button-el
+ ement--primary sqs-block-button-element" data-sqsp-button\nhttps://www.new
+ citybrewery.com/events-1/igw9nws24f79c0mxzxmeay34884ooy\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://www.newcitybrewery.com/events-1/igw9nws24f79c0mxzxmeay34884ooy
+END:VEVENT
+BEGIN:VEVENT
+UID:8c081fe0a0da94fa2a4aa259de06a344677d0128@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:Heavy Punk/Hardcore
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/heavy-punkhardcore\nFro
+ m Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.newcitybrewery.com/events-1/heavy-punkhardcore
+END:VEVENT
+BEGIN:VEVENT
+UID:7262461f0e64ca60b261adea246a54082b2260eb@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Queer Dance Party
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/queer-dance-party-rtmht
+ -tmjfx\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.newcitybrewery.com/events-1/queer-dance-party-rtmht-tmjfx
+END:VEVENT
+BEGIN:VEVENT
+UID:4436fd86cad9fea95b5f2ba44bdf9f6f1071b07a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261227T030000Z
+DTEND:20261227T050000Z
+SUMMARY:Clubhouse Entertainment presents: Black and Brews
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/clubhouse-entertainment
+ -presents-black-and-brews\nFrom Pushpin Western Mass: https://pushpin.city
+ /westernma/
+URL:https://www.newcitybrewery.com/events-1/clubhouse-entertainment-present
+ s-black-and-brews
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c13ad3fdef344e0e8bf6e3e7f2accbf0fcd705af@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:https://www.towertheaters.com/
+URL:https://www.towertheaters.com/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3a0d66d54a4b2aeeb2e93df1c6aaf932cda4333@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T215000Z
+DTEND:20261210T235000Z
+SUMMARY:Stromboli
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/stromboli-rossellini-120
+URL:https://filmforum.org/film/stromboli-rossellini-120
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:98dd0399bb694fd50c2390f5d6bce37d1dd4fa7c@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261213T011500Z
+DTEND:20261213T031500Z
+SUMMARY:The Odyssey
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/the-odyssey/HO00001710
+URL:https://www.phoenixmovies.net/movies/the-odyssey/HO00001710
+END:VEVENT
+END:VCALENDAR

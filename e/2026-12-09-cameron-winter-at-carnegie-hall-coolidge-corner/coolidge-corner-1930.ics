@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0466d9fe739c4e4cb2a214839a74226b2c79818f@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART:20261210T003000Z
+DTEND:20261210T023000Z
+SUMMARY:Cameron Winter at Carnegie Hall
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/cameron-winter-carnegie-hall
+URL:https://coolidge.org/films/cameron-winter-carnegie-hall
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Pioneer Works
+X-WR-CALDESC:What’s coming up at Pioneer Works\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:385c69822ff0ca64677991b85e90deb5e8e46d88@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T230000Z
+DTEND:20261217T010000Z
+SUMMARY:Supper Club with Chama Mama
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/supper-club-with-chama-mama\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/supper-club-with-chama-mama
+END:VEVENT
+BEGIN:VEVENT
+UID:f089cb2f83ecc187db0a52af71c57584413b1a9e@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:3ETV
+LOCATION:Pioneer Works\, 159 Pioneer St\, Brooklyn\, NY 11231
+DESCRIPTION:https://pioneerworks.org/programs/3etv\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://pioneerworks.org/programs/3etv
+END:VEVENT
+END:VCALENDAR

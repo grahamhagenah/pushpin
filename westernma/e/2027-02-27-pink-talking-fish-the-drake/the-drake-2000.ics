@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60fa355deee7e9700cd4c33ee9a5a15a36556520@pushpin.city
+DTSTAMP:20270227T000000Z
+DTSTART:20270228T010000Z
+DTEND:20270228T030000Z
+SUMMARY:Pink Talking Fish
+LOCATION:The Drake\, 44 N Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.thedrakeamherst.org/events/pink-talking-fish-1
+URL:https://www.thedrakeamherst.org/events/pink-talking-fish-1
+END:VEVENT
+END:VCALENDAR

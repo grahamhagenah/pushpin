@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d6e7b886cf03e82ea35f0ffaa4762672cf562426@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T163000Z
+DTEND:20270110T183000Z
+SUMMARY:JamBANDS from Jammin With You
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1557
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1557
+END:VEVENT
+END:VCALENDAR

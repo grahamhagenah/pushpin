@@ -1,0 +1,297 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · C'mon Everybody
+X-WR-CALDESC:What’s coming up at C'mon Everybody\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:45afe07cbf817805cec4a6dd6198f459d6caf790@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T010000Z
+DTEND:20261210T030000Z
+SUMMARY:IMMATERIAL! Christmas Spectacular!
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6afb61923dae300001117257\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afb61923dae300001117257
+END:VEVENT
+BEGIN:VEVENT
+UID:a74d2977de5b6ba93c7e8f411fa1189b97ba1df0@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:A Very Cherry Non-Denominational Christmas Carol!
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b05b52dc08d5e0001c2a52a\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b05b52dc08d5e0001c2a52a
+END:VEVENT
+BEGIN:VEVENT
+UID:c420819ee65fa1e45d1f11bded27c5994142dfa2@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T033000Z
+DTEND:20261212T053000Z
+SUMMARY:SUPERSTRUCTURE: One Year Anniversary
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6af4d18ba2483d00010c4f69\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af4d18ba2483d00010c4f69
+END:VEVENT
+BEGIN:VEVENT
+UID:b55dbd1592ce8ac8af0692781654632206811a64@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:Str8 to DVD with special guest TAYCE
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0b66994270ee0001ae3ac4\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0b66994270ee0001ae3ac4
+END:VEVENT
+BEGIN:VEVENT
+UID:f023c0d48ff9957707f3d4f79a81c834ada94654@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T033000Z
+DTEND:20261213T053000Z
+SUMMARY:WITNESS
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6af644c2900b4a0001eed4df\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af644c2900b4a0001eed4df
+END:VEVENT
+BEGIN:VEVENT
+UID:33e095026863a590c42373b7016b568ccaee9735@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261214T010000Z
+DTEND:20261214T030000Z
+SUMMARY:THEATRICS: TURKEY LURKEY TIME!
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6afb67b8b5ef650001117a93\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afb67b8b5ef650001117a93
+END:VEVENT
+BEGIN:VEVENT
+UID:688aeb64d96e79d87c2b919fe12eae003b4a5cb4@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T010000Z
+DTEND:20261215T030000Z
+SUMMARY:Funny Moms
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b16cb16f75a320001ffd6e7\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b16cb16f75a320001ffd6e7
+END:VEVENT
+BEGIN:VEVENT
+UID:213f4482049d265db2942c34d986625cc729f4f6@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T010000Z
+DTEND:20261216T030000Z
+SUMMARY:FULLSOME
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6afda8c69ec99a0001dd029b\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afda8c69ec99a0001dd029b
+END:VEVENT
+BEGIN:VEVENT
+UID:a57aeed732a7596aaed91539c4904bb801334340@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261217T003000Z
+DTEND:20261217T023000Z
+SUMMARY:GUILTY PLEASURES
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0ef3b5c2b5770001b96181\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0ef3b5c2b5770001b96181
+END:VEVENT
+BEGIN:VEVENT
+UID:75d21074b63cefc2309ed5d4ef76f85baf025e8f@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261217T030000Z
+DTEND:20261217T050000Z
+SUMMARY:Run Away With Me • A Carly Rae Jepsen E·MO·TION  night
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0da1630fb75000015de877\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0da1630fb75000015de877
+END:VEVENT
+BEGIN:VEVENT
+UID:1ac43f88843d55e6a4b7f03b26c1033e590a5984@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261218T003000Z
+DTEND:20261218T023000Z
+SUMMARY:La Banda Chuska's Winter Ball
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6afefebc5a28a200015a6bab\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afefebc5a28a200015a6bab
+END:VEVENT
+BEGIN:VEVENT
+UID:3754acfd56161af05a996f41adca588c61e13707@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261218T030000Z
+DTEND:20261218T050000Z
+SUMMARY:CTRL ALT DLT
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b1426983e29090001373658\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1426983e29090001373658
+END:VEVENT
+BEGIN:VEVENT
+UID:7931792db71437b52721f2e6d25da4ff68f8401a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261219T033000Z
+DTEND:20261219T053000Z
+SUMMARY:DEEPER
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0590925fb8c600017c6386\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0590925fb8c600017c6386
+END:VEVENT
+BEGIN:VEVENT
+UID:1e30c673f1749a33a0a521d47a2994124e9c7b6c@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:WANTED
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b059008457ff80001d318e5\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b059008457ff80001d318e5
+END:VEVENT
+BEGIN:VEVENT
+UID:1d34f9c471ba6f68a9db2e9875d7771519a9b149@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261221T010000Z
+DTEND:20261221T030000Z
+SUMMARY:Dreamgirls The Anniversary Show
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0decc319643d0001181806\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0decc319643d0001181806
+END:VEVENT
+BEGIN:VEVENT
+UID:002cb263472127a6cc16c050931a99212500353f@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261223T010000Z
+DTEND:20261223T030000Z
+SUMMARY:Finger Bang
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6ad78a2db1e67f0001cb6067\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ad78a2db1e67f0001cb6067
+END:VEVENT
+BEGIN:VEVENT
+UID:5c2dc92268da7f54af39c64dd4930653d1e89f28@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261225T003000Z
+DTEND:20261225T023000Z
+SUMMARY:LALAPAJEWZA
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0ded6cb74bde00019c1958\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0ded6cb74bde00019c1958
+END:VEVENT
+BEGIN:VEVENT
+UID:a863c260784d1d2244628a4d6856cd3679657e4b@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261228T010000Z
+DTEND:20261228T030000Z
+SUMMARY:Honey Pluton & special guests
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b05bb97ddf48c0001ac2746\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b05bb97ddf48c0001ac2746
+END:VEVENT
+BEGIN:VEVENT
+UID:ddb1b7183df64f4dbaf6f42482c7347dfb16d68e@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261229T003000Z
+DTEND:20261229T023000Z
+SUMMARY:BLACK SWAN • shadowcast show
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0ef784d69c5f0001a407f9\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0ef784d69c5f0001a407f9
+END:VEVENT
+BEGIN:VEVENT
+UID:d4a6800a40666b2a58ceb0da825b2eb95f124af2@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270101T000000Z
+DTEND:20270101T020000Z
+SUMMARY:Fagnet New Year's Eve
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b199570a979d70001288e3b\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b199570a979d70001288e3b
+END:VEVENT
+BEGIN:VEVENT
+UID:73a10eb543e2636540236ab168f0279c7139434e@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270101T033000Z
+DTEND:20270101T053000Z
+SUMMARY:Poppers (4Ever) New Year’s Eve Party
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b16d002f75a320001a5defd\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b16d002f75a320001a5defd
+END:VEVENT
+BEGIN:VEVENT
+UID:4be83c66cd8beddcac2bd63e95c3903a0695629b@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270104T033000Z
+DTEND:20270104T053000Z
+SUMMARY:FREAK OF THE WEEK
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0f4a79e8b81d0001d4d3fa\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0f4a79e8b81d0001d4d3fa
+END:VEVENT
+BEGIN:VEVENT
+UID:f6d902934fad9fe06e40dae256379b8ba986ddee@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270107T010000Z
+DTEND:20270107T030000Z
+SUMMARY:The Anne Awards
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6ace396285f248000176fcce\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ace396285f248000176fcce
+END:VEVENT
+BEGIN:VEVENT
+UID:78aeed71999fe4c41b9a714263391d06e63a27f3@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270109T033000Z
+DTEND:20270109T053000Z
+SUMMARY:VERY
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0484d2c3b3c00001ee42bc\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0484d2c3b3c00001ee42bc
+END:VEVENT
+BEGIN:VEVENT
+UID:152f6eaf0337e1f7c49c35241f7f4386e994fa37@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270111T033000Z
+DTEND:20270111T053000Z
+SUMMARY:FREAK OF THE WEEK
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0f4a7987935b0001198886\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0f4a7987935b0001198886
+END:VEVENT
+BEGIN:VEVENT
+UID:f88f4728720c88189d6d30e00bb19325df28d314@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270118T033000Z
+DTEND:20270118T053000Z
+SUMMARY:FREAK OF THE WEEK
+LOCATION:C'mon Everybody\, 325 Franklin Ave\, Brooklyn\, NY 11238
+DESCRIPTION:https://dice.fm/event/6b0f4a79f59463000165c645\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0f4a79f59463000165c645
+END:VEVENT
+END:VCALENDAR

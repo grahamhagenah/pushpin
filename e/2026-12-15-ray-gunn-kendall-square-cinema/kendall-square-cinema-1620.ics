@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5182394cadb2a89e73b5c02731a00802e9970b73@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T212000Z
+DTEND:20261215T232000Z
+SUMMARY:Ray Gunn
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/a145fe1e-
+ 427d-573c-8dd2-c715113421c8
+URL:https://booking.landmarktheatres.com/launch/ticketing/a145fe1e-427d-573
+ c-8dd2-c715113421c8
+END:VEVENT
+END:VCALENDAR

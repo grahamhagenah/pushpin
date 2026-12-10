@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e62522b4fcc1ca8f78495a327f9956979419ecef@pushpin.city
+DTSTAMP:20261214T000000Z
+DTSTART:20261215T003000Z
+DTEND:20261215T023000Z
+SUMMARY:Jean-Michel Basquiat (Open Captioning)
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/jean-michel-basquiat-open-capti
+ oning/
+URL:https://www.ifccenter.com/films/jean-michel-basquiat-open-captioning/
+END:VEVENT
+END:VCALENDAR

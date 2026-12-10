@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Epsilon Spires
+X-WR-CALDESC:What’s coming up at Epsilon Spires\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a6170101dc203db17ba6a11f94c2371da5206679@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:HAUSU (1977) + Gift Horse!
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:Japanese Cult Classic HAUSU is an aesthetically adventurous\, s
+ inister yet hilarious\, hypercolored approach to the horror genre! Experie
+ nce mind-altering\, HAUSU-inspired soundscapes of IDM-reminiscent\, sine-w
+ ave psychedelia by Gift Horse before the film!\nhttps://www.epsilonspires.
+ org/event-info/hausu-1977-gift-horse\nFrom Pushpin Western Mass: https://p
+ ushpin.city/westernma/
+URL:https://www.epsilonspires.org/event-info/hausu-1977-gift-horse
+END:VEVENT
+BEGIN:VEVENT
+UID:fe2700c33924775f1b9d1cb6bed2890e65ca95fa@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261219T230000Z
+DTEND:20261220T010000Z
+SUMMARY:ETERNAL RETURNS PRESENTS... REX: A DINOSAUR’S STORY (1993)
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:REX: A DINOSAUR’S STORY\, Haruki Kadokawa’s adorable and un
+ hinged cult Christmas blockbuster was one of the most expensive Japanese f
+ ilms of the era\, All-Ages Appropriate! ART EXHIBITION CLOSING PARTY!\nhtt
+ ps://www.epsilonspires.org/event-info/eternal-returns-presents-rex-a-dinos
+ aurs-story-1993\nFrom Pushpin Western Mass: https://pushpin.city/westernma
+ /
+URL:https://www.epsilonspires.org/event-info/eternal-returns-presents-rex-a
+ -dinosaurs-story-1993
+END:VEVENT
+END:VCALENDAR

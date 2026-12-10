@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6bcef31c5312dd1543c198d5957e7f4125e1fb40@pushpin.city
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Magos Herrera presents Antonio Carlos Jobim Tribute with special gu
+ est Monica Salmaso
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/magos-herrera-presents-an
+ tonio-carlos-jobim-tribute-with-special-guest-monica-salmaso-1-11-2027
+URL:https://www.nationalsawdust.org/event/magos-herrera-presents-antonio-ca
+ rlos-jobim-tribute-with-special-guest-monica-salmaso-1-11-2027
+END:VEVENT
+END:VCALENDAR

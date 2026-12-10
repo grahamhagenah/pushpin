@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7af0154cf26294d319717beb073403a013b037de@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261213T044000Z
+DTEND:20261213T064000Z
+SUMMARY:The Texas Chainsaw Massacre
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-texas-chainsaw-massacre/
+URL:https://www.ifccenter.com/films/the-texas-chainsaw-massacre/
+END:VEVENT
+END:VCALENDAR

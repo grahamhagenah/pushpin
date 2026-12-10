@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Harvard Art Museums
+X-WR-CALDESC:What’s coming up at Harvard Art Museums\, from Pushpin Bosto
+ n.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:7d9284ab05cefeaca55d6914abe18696fd3e13da@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T230000Z
+DTEND:20261210T010000Z
+SUMMARY:The Material Culture of Islamic Calligraphy
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Learn about the tools used in Islamic calligraphy\, from reed p
+ ens and penknives to cutting boards and scissors.\nhttps://harvardartmuseu
+ ms.org/event/4172\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://harvardartmuseums.org/event/4172
+END:VEVENT
+BEGIN:VEVENT
+UID:5d7b1b90ac045c5ba39bc7e189ddc4b4c6b39b16@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T173000Z
+DTEND:20261210T193000Z
+SUMMARY:Gallery Talk: The Gelatin Silver Print
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Join photographs conservator Tatiana Cole for a talk about the 
+ most popular photographic process of the 20th century: the gelatin silver 
+ print.\nhttps://harvardartmuseums.org/event/4190\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://harvardartmuseums.org/event/4190
+END:VEVENT
+BEGIN:VEVENT
+UID:29c78758096403f271cbed84957983782c6f7e2b@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Life Sciences in the Galleries
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 11am\, 2pm\nJoin Harvard grad students and postdocs in l
+ ife sciences for 5-minute lightning talks about art that offers a window i
+ nto their research.\nhttps://harvardartmuseums.org/event/4207\nFrom Pushpi
+ n Boston: https://pushpin.city/
+URL:https://harvardartmuseums.org/event/4207
+END:VEVENT
+BEGIN:VEVENT
+UID:8ab0dbe4d95ba44ca345a0b65bc27df6ed144c08@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
+SUMMARY:Art + Science: Exhibition Preparation
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:In this session\, conservation technician Yi Bin Liang will giv
+ e a demonstration of construction methods used to prepare objects for exhi
+ bition.\nhttps://harvardartmuseums.org/event/4248\nFrom Pushpin Boston: ht
+ tps://pushpin.city/
+URL:https://harvardartmuseums.org/event/4248
+END:VEVENT
+BEGIN:VEVENT
+UID:74f101356224840b008d29b58c9e3119cf2f4d4a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261217T173000Z
+DTEND:20261217T193000Z
+SUMMARY:Gallery Talk: Taking the Stage—Ancient Greek Performers and Their
+  Masks
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Join curatorial intern Sarah Gonzalez to learn about the relati
+ onship between actors and theatrical masks in ancient Mediterranean art.\n
+ https://harvardartmuseums.org/event/4274\nFrom Pushpin Boston: https://pus
+ hpin.city/
+URL:https://harvardartmuseums.org/event/4274
+END:VEVENT
+BEGIN:VEVENT
+UID:9c33c3bbfa93b50ec10b3c4055c4677f80ef6cb5@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270303T173000Z
+DTEND:20270303T193000Z
+SUMMARY:Gallery Talk: Alfonso Ossorio: Line and Lineage
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Explore Alfonso Ossorio’s favored subjects and material proce
+ sses with exhibition curator Ally Cirelli.\nhttps://harvardartmuseums.org/
+ event/4195\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://harvardartmuseums.org/event/4195
+END:VEVENT
+END:VCALENDAR

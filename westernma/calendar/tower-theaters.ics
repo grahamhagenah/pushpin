@@ -1,0 +1,459 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Tower Theaters
+X-WR-CALDESC:What’s coming up at Tower Theaters\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:fd39200daee387f9e65ef97a1f84c5bc2b675f7d@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T163000Z
+DTEND:20261209T183000Z
+SUMMARY:Hexed
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:30am\, 1:45pm\, 4pm\, 6:30pm\n1 hr. 49 mins\nhttps://
+ www.towertheaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:a8d5c2c485b6fb133d830c8508f11b9804b03561@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T173000Z
+DTEND:20261209T193000Z
+SUMMARY:I Play Rocky
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 12:30pm\, 3:15pm\, 6pm\n2 hr. 8 mins\nhttps://www.towert
+ heaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:be02e68385d8bf12e6b253be6284d8d453703bf3@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T163000Z
+DTEND:20261210T183000Z
+SUMMARY:Hexed
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:30am\, 1:45pm\, 4pm\, 6:30pm\n1 hr. 49 mins\nhttps://
+ www.towertheaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e99ec98a4b297494a9436c1dac587dcf268d701@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T173000Z
+DTEND:20261210T193000Z
+SUMMARY:I Play Rocky
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 12:30pm\, 3:15pm\, 6pm\n2 hr. 8 mins\nhttps://www.towert
+ heaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:3591ccf4d34cdacffa956ccb8573914d5ace8bbd@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T163000Z
+DTEND:20261211T183000Z
+SUMMARY:The Polar Express
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:30am\, 4:15pm\n1 hr. 40 mins\nhttps://www.towertheate
+ rs.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:0876c94837f82eb36021bf0fb1c8f1f7387a9df5@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T173000Z
+DTEND:20261211T193000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 12:30pm\, 5pm\n1 hr. 28 mins\nhttps://www.towertheaters.
+ com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:4f7f0fc9eb40f815b28528d8f77ce42efa859381@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T184500Z
+DTEND:20261211T204500Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 1:45pm\, 6:30pm\n1 hr. 55 mins\nhttps://www.towertheater
+ s.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:411b6be6c5d2a530fffcff5e53dad9048c0e314e@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T193000Z
+DTEND:20261211T213000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 2:30pm\, 7pm\n1 hr. 58 mins\nhttps://www.towertheaters.c
+ om/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d040a814d77944cb1154c71bcce63e41c0dd24a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11am\, 3:30pm\n1 hr. 55 mins\nhttps://www.towertheaters.
+ com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:f41dace8b49c24633e74a6e2ef8ed20b704b3f1d@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 1pm\, 5:10pm\n1 hr. 58 mins\nhttps://www.towertheaters.c
+ om/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:f38963fff0cdcc6ed8369094eb76a6875d9ea285@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T181500Z
+DTEND:20261212T201500Z
+SUMMARY:The Polar Express
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 1:15pm\, 6pm\n1 hr. 40 mins\nhttps://www.towertheaters.c
+ om/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:a6feb880c8ee8ad9d12016b32066cfb154e102fc@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T202000Z
+DTEND:20261212T222000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 3:20pm\, 7:30pm\n1 hr. 28 mins\nhttps://www.towertheater
+ s.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a448bbcfd52d57c15e345c312ecc8ee85186d00@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11am\, 6pm\n1 hr. 55 mins\nhttps://www.towertheaters.com
+ /\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:823f25724bb60220d82a93797c7803dcfe40aae5@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 1pm\, 5:10pm\n1 hr. 28 mins\nhttps://www.towertheaters.c
+ om/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:63f99fc63c229b049f44621ca05538c8df5d09cb@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T183000Z
+DTEND:20261213T203000Z
+SUMMARY:The Polar Express
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 1:30pm\, 3:45pm\n1 hr. 40 mins\nhttps://www.towertheater
+ s.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7eac555fcb6944771e7e9cf0c68cc8aa31390f5@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T195000Z
+DTEND:20261213T215000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 2:50pm\, 7pm\n1 hr. 58 mins\nhttps://www.towertheaters.c
+ om/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:21e2fad2bc1e178df0194dcc6252dc62012354ee@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 10am\, 2:30pm\, 7pm\n1 hr. 28 mins\nhttps://www.towerthe
+ aters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ebed754eaf1796b8caa977501d43e0e146ea75d2@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T150000Z
+DTEND:20261215T170000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 10am\, 3:30pm\n1 hr. 55 mins\nhttps://www.towertheaters.
+ com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:52d971c38fa30db7dc0385eb854b29b3681e5d6a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 12pm\, 4:30pm\n1 hr. 58 mins\nhttps://www.towertheaters.
+ com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:637043dddba8ec1f33a7bc7971d1c67c719d3b27@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T181500Z
+DTEND:20261215T201500Z
+SUMMARY:The Polar Express
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 1:15pm\, 6pm\n1 hr. 40 mins\nhttps://www.towertheaters.c
+ om/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:7162db2e651daca81ec6ed77918b29f6c4ec96bb@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T204500Z
+DTEND:20261216T224500Z
+SUMMARY:The Polar Express
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:1 hr. 40 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:739cc13eefb279297e12dba3cee9cabc47bbfbfa@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T210000Z
+DTEND:20261216T230000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:1 hr. 28 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:d5e10774dd2223da4cf0ca5395de86925aebebab@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T230000Z
+DTEND:20261217T010000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:1 hr. 58 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:df75c2c3ab8c135259e8ac8a8d876f953077db67@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T230000Z
+DTEND:20261217T010000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:1 hr. 55 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:725d529fee5fbcc59b4a4df59edd7f007853509a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261217T184500Z
+DTEND:20261217T204500Z
+SUMMARY:The Polar Express
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:1 hr. 40 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:dd31ab9c00efa2cd99d345054dc005632f6f7dcc@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261217T190000Z
+DTEND:20261217T210000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 2pm\, 6pm\n2 hr. 31 mins\nhttps://www.towertheaters.com/
+ \nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:b32bb444d01cd7550fe3d2ac5b0d2415579f92d2@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261217T210000Z
+DTEND:20261217T230000Z
+SUMMARY:Zero A.D.: The Birth of Christ
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:1 hr. 55 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb5864cca7108fc0395d2605e00be53ec52f0b83@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261217T233000Z
+DTEND:20261218T013000Z
+SUMMARY:Avengers: Doomsday in 3D
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:2 hr. 45 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:27ac6a1a243d7528f3d975f6b907e0dc14766288@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261218T164500Z
+DTEND:20261218T184500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:45am\, 12pm\, 3pm\, 6:15pm\, 6:30pm\, 9:30pm\n2 hr. 3
+ 1 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Western Mass: https:/
+ /pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:36748f26db5870b0c6f48712d4c49c6d57a1a13d@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261218T201500Z
+DTEND:20261218T221500Z
+SUMMARY:Avengers: Doomsday in 3D
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 3:15pm\, 9:45pm\n2 hr. 45 mins\nhttps://www.towertheater
+ s.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:b513c70bdeba2e3aee1019a36d049fbd69b69f80@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261219T164500Z
+DTEND:20261219T184500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:45am\, 1:30pm\, 3pm\, 6:15pm\, 6:30pm\, 9:30pm\n2 hr.
+  31 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Western Mass: https
+ ://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:fd266d06fd04d6197b532d7c326a00b2513e56a9@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261220T024500Z
+DTEND:20261220T044500Z
+SUMMARY:Avengers: Doomsday in 3D
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:2 hr. 45 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:02014d27e681f6fab67533f479784431fc90844e@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261220T164500Z
+DTEND:20261220T184500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:45am\, 3pm\, 5:30pm\, 6:15pm\n2 hr. 31 mins\nhttps://
+ www.towertheaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:0e38f62e9b2a60e7ef13b9a1086182d37c9f3ce1@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Avengers: Doomsday in 3D
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:2 hr. 45 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:a92d8167403803d2838106c78a71f41dc68d9103@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261221T164500Z
+DTEND:20261221T184500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:45am\, 3pm\, 5:30pm\, 6:15pm\n2 hr. 31 mins\nhttps://
+ www.towertheaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:88a75d81e7cbe54cb1e7e9eebcbf64da3adb8540@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261221T184500Z
+DTEND:20261221T204500Z
+SUMMARY:Avengers: Doomsday in 3D
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:2 hr. 45 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ac9fbaf8a50183b72941023cacab6aa3d9df2a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261222T150000Z
+DTEND:20261222T170000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 10am\, 12pm\, 1:30pm\, 3:15pm\, 6pm\n2 hr. 31 mins\nhttp
+ s://www.towertheaters.com/\nFrom Pushpin Western Mass: https://pushpin.cit
+ y/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7a36179ade2c711e68bf8443618521600483f12@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261222T233000Z
+DTEND:20261223T013000Z
+SUMMARY:Avengers: Doomsday in 3D
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:2 hr. 45 mins\nhttps://www.towertheaters.com/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cdc04421e3a3f0833aa16052eaff9032dc72e968@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261223T194500Z
+DTEND:20261223T214500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 2:45pm\, 6pm\n2 hr. 31 mins\nhttps://www.towertheaters.c
+ om/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:5433fc3fbe3215d8ac4ddcaa6146f2d91c61b59e@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261223T200000Z
+DTEND:20261223T220000Z
+SUMMARY:Avengers: Doomsday in 3D
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 3pm\, 6:15pm\n2 hr. 45 mins\nhttps://www.towertheaters.c
+ om/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+END:VCALENDAR

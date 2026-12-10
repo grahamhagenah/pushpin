@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37177a312391e0ea968aab9542e4bcedee986595@pushpin.city
+DTSTAMP:20261222T000000Z
+DTSTART:20261223T010000Z
+DTEND:20261223T030000Z
+SUMMARY:Queer Cinema Club: My Beautiful Laundrette
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:https://www.thetriplex.org/movie/queer-cinema-club-my-beautiful
+ -laundrette
+URL:https://www.thetriplex.org/movie/queer-cinema-club-my-beautiful-laundre
+ tte
+END:VEVENT
+END:VCALENDAR

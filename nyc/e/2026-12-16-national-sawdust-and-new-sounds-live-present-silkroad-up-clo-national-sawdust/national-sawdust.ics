@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e8f6cf10e4eec09fa296057608bb2862f0fdab3@pushpin.city
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:National Sawdust and New Sounds Live Present: Silkroad Up-Close fea
+ turing Yacouba Sissoko & Mike Block Duo and Maeve Gilchrist and Seamus Ega
+ n
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/national-sawdust-presents
+ -silkroad-up-close-featuring-yacouba-sissoko-mike-block-duo-and-maeve-gilc
+ hrist-and-seamus-egan
+URL:https://www.nationalsawdust.org/event/national-sawdust-presents-silkroa
+ d-up-close-featuring-yacouba-sissoko-mike-block-duo-and-maeve-gilchrist-an
+ d-seamus-egan
+END:VEVENT
+END:VCALENDAR

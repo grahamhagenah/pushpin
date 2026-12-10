@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:61ff511155053d9ef75d6d62ff62339c6bd4ce1b@pushpin.city
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T031500Z
+DTEND:20270102T051500Z
+SUMMARY:The Warriors
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-warriors
+URL:https://drafthouse.com/boston/show/the-warriors
+END:VEVENT
+END:VCALENDAR

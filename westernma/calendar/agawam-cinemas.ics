@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Agawam Cinemas
+X-WR-CALDESC:What’s coming up at Agawam Cinemas\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:3aac906a5ab997b7da0e354dc42150d7413bb361@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T191500Z
+DTEND:20261209T211500Z
+SUMMARY:Ebenezer
+LOCATION:Agawam Cinemas\, 866 Suffield St\, Agawam\, MA 01001
+DESCRIPTION:Times: 2:15pm\, 4:15pm\, 6:15pm\, 8:15pm\n1 hr. 55 mins\nhttps:
+ //agawamcinemas.org/\nFrom Pushpin Western Mass: https://pushpin.city/west
+ ernma/
+URL:https://agawamcinemas.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:1658b14f9b25b6fb00ed9f2d9f97d85b880a46c9@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T191500Z
+DTEND:20261210T211500Z
+SUMMARY:Ebenezer
+LOCATION:Agawam Cinemas\, 866 Suffield St\, Agawam\, MA 01001
+DESCRIPTION:Times: 2:15pm\, 4:15pm\, 6:15pm\, 8:15pm\n1 hr. 55 mins\nhttps:
+ //agawamcinemas.org/\nFrom Pushpin Western Mass: https://pushpin.city/west
+ ernma/
+URL:https://agawamcinemas.org/
+END:VEVENT
+END:VCALENDAR

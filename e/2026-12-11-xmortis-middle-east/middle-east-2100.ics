@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e4c22f561b8a74d7e750d3728498b07954206a1@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+SUMMARY:Xmortis
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/xmortis-middle-east-downstairs-
+ tickets/14070284?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/xmortis-middle-east-downstairs-tickets/
+ 14070284?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

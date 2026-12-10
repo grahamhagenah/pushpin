@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:48f653d6f2517ec740a739e374f9af31ffa91b8b@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
+SUMMARY:Sold Out! Joel Watson
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:https://issueprojectroom.org/event/sold-out-joel-watson
+URL:https://issueprojectroom.org/event/sold-out-joel-watson
+END:VEVENT
+END:VCALENDAR

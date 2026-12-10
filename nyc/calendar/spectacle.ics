@@ -1,0 +1,240 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Spectacle
+X-WR-CALDESC:What’s coming up at Spectacle\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:e76d3d4ea7504f00a0de5fe0580669845f4e3afc@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T003000Z
+DTEND:20261210T023000Z
+SUMMARY:Howling for God Q and a
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#howling\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#howling
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9bac790ec1af4fad98bb95551ccba66e40aced@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T030000Z
+DTEND:20261210T050000Z
+SUMMARY:Digging
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/a-glimpse-of-macedonia/\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/a-glimpse-of-macedonia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2f290421a08e286d0645e8e7ed25461f85777952@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T003000Z
+DTEND:20261211T023000Z
+SUMMARY:Wacky World of DR. Morgus
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/the-wacky-world-of-dr-morgus/
+END:VEVENT
+BEGIN:VEVENT
+UID:a12af135251e4e0fecbba65877bd54a6c4e33883@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T030000Z
+DTEND:20261211T050000Z
+SUMMARY:Bubblegum
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.google.com/url?q=https://www.spectacletheater.com/j
+ effrey-garcia-san-marcos-king-of-filth/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.google.com/url?q=https://www.spectacletheater.com/jeffrey-g
+ arcia-san-marcos-king-of-filth/
+END:VEVENT
+BEGIN:VEVENT
+UID:875a7c7f2829a3b579f119ce2195dc22cae9609a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T220000Z
+DTEND:20261212T000000Z
+SUMMARY:Holiday Traditions
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/szots/\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/szots/
+END:VEVENT
+BEGIN:VEVENT
+UID:0470ec3647a45a7466ece27e87f1fbb8d9f7af1c@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:Marjoe (w/Q&A)
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#marjoe\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#marjoe
+END:VEVENT
+BEGIN:VEVENT
+UID:23fd36e7c0ea3e1816eee10da3a5e660cb672e60@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T030000Z
+DTEND:20261212T050000Z
+SUMMARY:Faith of the Abomination
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#faith\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#faith
+END:VEVENT
+BEGIN:VEVENT
+UID:7c206f12ef7b2688ccb3777cfb4473ca6a628ebf@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T045500Z
+DTEND:20261212T065500Z
+SUMMARY:Psychovision
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/psychotic-holidays-two-more-fr
+ om-passeri/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/psychotic-holidays-two-more-from-passe
+ ri/
+END:VEVENT
+BEGIN:VEVENT
+UID:4c594b8bce9143d60795fefef277598521e8ae8e@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Anime No Gogo
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/anime-no-gogo/\nFrom Pushpin N
+ YC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/anime-no-gogo/
+END:VEVENT
+BEGIN:VEVENT
+UID:cc618c10d9d30ac8bb85c1b249f26e90e87eda7d@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+SUMMARY:Howling for God
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#howling\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#howling
+END:VEVENT
+BEGIN:VEVENT
+UID:9c2810feb5a7b6cee029add44a36fb9a22fe3fb3@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:Shutka Book of Records
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/a-glimpse-of-macedonia/\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/a-glimpse-of-macedonia/
+END:VEVENT
+BEGIN:VEVENT
+UID:36e97eae9b2392940abdf1b7ccfba21552cf92e1@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T030000Z
+DTEND:20261213T050000Z
+SUMMARY:Garcia Shorts
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.google.com/url?q=https://www.spectacletheater.com/j
+ effrey-garcia-san-marcos-king-of-filth/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.google.com/url?q=https://www.spectacletheater.com/jeffrey-g
+ arcia-san-marcos-king-of-filth/
+END:VEVENT
+BEGIN:VEVENT
+UID:ad85e16b39a2aa52fc8245433a7d28765f5e13e1@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T045500Z
+DTEND:20261213T065500Z
+SUMMARY:Meat Machine
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king
+ -of-filth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king-of-filt
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:dfffbcab8468a8becc7f9d021bc2f9aa420f1a15@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Blood Brunch
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/blood-brunch-2/\nFrom Pushpin 
+ NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/blood-brunch-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:7aa3c764e6413f678e2d1feb075548754ea2d482@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Village Life\, Village Death
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/szots/\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/szots/
+END:VEVENT
+BEGIN:VEVENT
+UID:509ffa5fb7c1d9b46f4eda3c6d6a2eff43a84f9c@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261214T003000Z
+DTEND:20261214T023000Z
+SUMMARY:Fantastic Games
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/psychotic-holidays-two-more-fr
+ om-passeri/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/psychotic-holidays-two-more-from-passe
+ ri/
+END:VEVENT
+BEGIN:VEVENT
+UID:870d2a48ee96f12ebc18a129d1bf72534848fbde@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T003000Z
+DTEND:20261215T023000Z
+SUMMARY:Avec L'Amour
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/a-glimpse-of-macedonia/\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/a-glimpse-of-macedonia/
+END:VEVENT
+BEGIN:VEVENT
+UID:f54a75faf802547a4fe2617a49bae84489b24694@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T030000Z
+DTEND:20261215T050000Z
+SUMMARY:Meat Machine
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king
+ -of-filth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king-of-filt
+ h/
+END:VEVENT
+BEGIN:VEVENT
+UID:78d01ee8d1fc7e82dcdc0ac18118ae98d66e4023@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T003000Z
+DTEND:20261216T023000Z
+SUMMARY:Marjoe
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/divine-creations/#marjoe\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/divine-creations/#marjoe
+END:VEVENT
+BEGIN:VEVENT
+UID:62a5b2ffb23c052d53e9fab680186fc7f5cd13af@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T030000Z
+DTEND:20261216T050000Z
+SUMMARY:Psychovision
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/psychotic-holidays-two-more-fr
+ om-passeri/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/psychotic-holidays-two-more-from-passe
+ ri/
+END:VEVENT
+END:VCALENDAR

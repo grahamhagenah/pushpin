@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:49569c05699f933df2326904cbc922e45f15242a@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T200000Z
+DTEND:20270110T220000Z
+SUMMARY:Jake Leckie Quintet
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet
+URL:https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d08c589d532177d859554ac20c5bea48faf45050@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261216T011500Z
+DTEND:20261216T031500Z
+SUMMARY:In the Realm of the Senses
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/in-the-realm-of-the-senses/
+URL:https://quadcinema.com/film/in-the-realm-of-the-senses/
+END:VEVENT
+END:VCALENDAR

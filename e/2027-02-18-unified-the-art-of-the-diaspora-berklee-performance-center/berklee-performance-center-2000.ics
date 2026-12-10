@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:886e91a49db443f78a3e0e8b2c48b942bc37c611@pushpin.city
+DTSTAMP:20270218T000000Z
+DTSTART:20270219T010000Z
+DTEND:20270219T030000Z
+SUMMARY:Unified: The Art of the Diaspora
+LOCATION:Berklee Performance Center\, 136 Massachusetts Ave\, Boston\, MA 0
+ 2115
+DESCRIPTION:https://www.berklee.edu/BPC/events/unified-the-art-of-the-diasp
+ ora-2
+URL:https://www.berklee.edu/BPC/events/unified-the-art-of-the-diaspora-2
+END:VEVENT
+END:VCALENDAR

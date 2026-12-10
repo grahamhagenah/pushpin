@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c538e072bd0c86dba7cf7752f87616ba38c79af6@pushpin.city
+DTSTAMP:20261216T000000Z
+DTSTART:20261217T024000Z
+DTEND:20261217T044000Z
+SUMMARY:Michael Mann's Manhunter: The Final Cut
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999005116-michael-manns-manhunter-
+ the-final-cut/
+URL:https://metrograph.com/film/9999005116-michael-manns-manhunter-the-fina
+ l-cut/
+END:VEVENT
+END:VCALENDAR

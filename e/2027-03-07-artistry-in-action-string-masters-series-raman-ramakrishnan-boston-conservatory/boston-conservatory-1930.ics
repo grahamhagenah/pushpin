@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:143c6a435e1a70302a57343ec214484db40e95d8@pushpin.city
+DTSTAMP:20270307T000000Z
+DTSTART:20270308T003000Z
+DTEND:20270308T023000Z
+SUMMARY:Artistry in Action: String Masters Series—Raman Ramakrishnan\, Ce
+ llo\, and Max Levinson\, Piano
+LOCATION:Boston Conservatory\, 8 Fenway\, Boston\, MA 02215
+DESCRIPTION:https://bostonconservatory.berklee.edu/events/artistry-in-actio
+ n-string-masters-series-raman-ramakrishnan-cello-and-max-levinson-piano
+URL:https://bostonconservatory.berklee.edu/events/artistry-in-action-string
+ -masters-series-raman-ramakrishnan-cello-and-max-levinson-piano
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9f975b43056ec649e356e080e1fb2a41572d48f6@pushpin.city
+DTSTAMP:20261213T000000Z
+DTSTART:20261214T003000Z
+DTEND:20261214T023000Z
+SUMMARY:Fantastic Games
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/psychotic-holidays-two-more-fr
+ om-passeri/
+URL:https://www.spectacletheater.com/psychotic-holidays-two-more-from-passe
+ ri/
+END:VEVENT
+END:VCALENDAR

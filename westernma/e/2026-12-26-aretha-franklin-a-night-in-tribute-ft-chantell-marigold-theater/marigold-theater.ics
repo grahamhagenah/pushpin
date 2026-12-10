@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d65f8089c3e58228e40ce614a286fbdf9b1d3344@pushpin.city
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Aretha Franklin – A Night in Tribute Ft. Chantell
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:https://marigold.org/aretha-franklin-a-night-in-tribute-ft-chan
+ tell/
+URL:https://marigold.org/aretha-franklin-a-night-in-tribute-ft-chantell/
+END:VEVENT
+END:VCALENDAR

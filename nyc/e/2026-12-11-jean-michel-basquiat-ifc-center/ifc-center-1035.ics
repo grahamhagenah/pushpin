@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a2be838fe59c8d2c2eb5821065087fabf3611420@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T153500Z
+DTEND:20261211T173500Z
+SUMMARY:Jean-Michel Basquiat
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/jean-michel-basquiat/
+URL:https://www.ifccenter.com/films/jean-michel-basquiat/
+END:VEVENT
+END:VCALENDAR

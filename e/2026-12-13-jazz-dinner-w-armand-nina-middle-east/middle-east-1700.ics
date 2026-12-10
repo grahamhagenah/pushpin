@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6471f1280f45c6fc02bc4b1950eb99d5f6574c7c@pushpin.city
+DTSTAMP:20261213T000000Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Jazz Dinner w/ Armand & Nina
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/jazz-dinner-w-armand-middle-eas
+ t-cornerbakery-tickets/14345514?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/jazz-dinner-w-armand-middle-east-corner
+ bakery-tickets/14345514?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

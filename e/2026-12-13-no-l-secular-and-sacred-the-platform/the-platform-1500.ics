@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4a639a4cbdc5f8a2a3ae657f4587ac78c21f2f3d@pushpin.city
+DTSTAMP:20261213T000000Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Noël\, Secular and Sacred!
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/noel-secular-and
+ -sacred/
+URL:https://www.theplatformkendall.org/productions/noel-secular-and-sacred/
+END:VEVENT
+END:VCALENDAR

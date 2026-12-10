@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Latchis Theatre
+X-WR-CALDESC:What’s coming up at Latchis Theatre\, from Pushpin Western M
+ ass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a402ccde4ed42ac559d1aa7ccb5a221195b75eb2@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T000000Z
+DTEND:20261215T020000Z
+SUMMARY:Windham Philharmonic: Beethoven with Holiday Treats – Dec. 14
+LOCATION:Latchis Theatre\, 50 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:The Windham Philharmonic keeps its December custom with Beethov
+ en\, three days before the anniversary of his baptism in Bonn. Music Direc
+ tor Hugh Keelan conducts Beethoven’s Symphony No. 4\, Liszt’s Hungaria
+ n Rhapsody No. 2\, and other traditional Holiday treats\, at the Latchis T
+ heatre on Monday\, Dec. 14\, at 7:00pm.\nhttps://latchis.com/event/windham
+ -philharmonic-beethoven-with-holiday-treats-dec-14/\nFrom Pushpin Western 
+ Mass: https://pushpin.city/westernma/
+URL:https://latchis.com/event/windham-philharmonic-beethoven-with-holiday-t
+ reats-dec-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ff60d083ac0cb6482db70affd737b860f5ff7f@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261216T210000Z
+DTEND:20261216T230000Z
+SUMMARY:Aging in America: Film screening and panel discussion – Dec. 16
+LOCATION:Latchis Theatre\, 50 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:Windham Aging is sponsoring a community screening of the PBS do
+ cumentary Aging in America: Survive or Thrive\, narrated by Martin Sheen o
+ n Wednesday\, Dec. 16 at 4:00pm.\nhttps://latchis.com/event/aging-in-ameri
+ ca-film-screening-and-panel-discussion-dec-16/\nFrom Pushpin Western Mass:
+  https://pushpin.city/westernma/
+URL:https://latchis.com/event/aging-in-america-film-screening-and-panel-dis
+ cussion-dec-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:c3f66d21d982cc00ef735df7dce50eeb73a58726@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+SUMMARY:Upper Valley Baroque: Multi-Faceted Mozart – Jan. 22
+LOCATION:Latchis Theatre\, 50 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:The Latchis welcomes Upper Valley Baroque for an orchestra conc
+ ert titled MULTI-FACETED MOZART on Friday\, Jan. 22\, at 7:00pm.\nhttps://
+ latchis.com/event/upper-valley-baroque-multi-faceted-mozart-jan-22/\nFrom 
+ Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://latchis.com/event/upper-valley-baroque-multi-faceted-mozart-jan
+ -22/
+END:VEVENT
+BEGIN:VEVENT
+UID:0289b00aae60e3dbfa748998b2b719b2b9cbfba6@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270307T190000Z
+DTEND:20270307T210000Z
+SUMMARY:The World Famous Glenn Miller Orchestra – March 7
+LOCATION:Latchis Theatre\, 50 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:Step back in time and experience the timeless magic of big band
+  swing with The World Famous Glenn Miller Orchestra live at the Latchis Th
+ eatre on Sunday\, March 7\, at 2:00pm. Enjoy an unforgettable concert fill
+ ed with the legendary sounds and beloved melodies that have captivated aud
+ iences for generations.\nhttps://latchis.com/event/the-world-famous-glenn-
+ miller-orchestra-march-7/\nFrom Pushpin Western Mass: https://pushpin.city
+ /westernma/
+URL:https://latchis.com/event/the-world-famous-glenn-miller-orchestra-march
+ -7/
+END:VEVENT
+END:VCALENDAR

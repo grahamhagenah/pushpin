@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6afb0ca046dba353705facd6f492eaab5273dcf7@pushpin.city
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:THCC 1 Year Anniversary & Holiday Party
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/thc
+ c-1-year-anniversary-holiday-party
+URL:https://www.theheavyculture.coop/event-details-registration/thcc-1-year
+ -anniversary-holiday-party
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:58dea42fa2b91e38d391346d20660425401111bc@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261211T030000Z
+DTEND:20261211T050000Z
+SUMMARY:Consumer Noise
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/consumer-noise-middle-east-zuzu
+ -tickets/15100603?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/consumer-noise-middle-east-zuzu-tickets
+ /15100603?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

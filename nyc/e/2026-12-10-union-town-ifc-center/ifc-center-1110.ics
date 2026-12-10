@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ccddec18a5cbddc86794491fe2e1ffe66d11af0d@pushpin.city
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T161000Z
+DTEND:20261210T181000Z
+SUMMARY:Union Town
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/union-town/
+URL:https://www.ifccenter.com/films/union-town/
+END:VEVENT
+END:VCALENDAR

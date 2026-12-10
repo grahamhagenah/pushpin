@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47e864f97b8fa2dbc472cbcdf5df711030f27240@pushpin.city
+DTSTAMP:20270306T000000Z
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:Simon Shaheen Ensemble: Music of the Arab World (RBA)
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/simon-shaheen-music-the-arab-world-r
+ ba/
+URL:https://roulette.org/event/simon-shaheen-music-the-arab-world-rba/
+END:VEVENT
+END:VCALENDAR

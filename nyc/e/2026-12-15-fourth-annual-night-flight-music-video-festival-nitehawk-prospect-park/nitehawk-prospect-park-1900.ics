@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab6828103801fc0efac2b1f8e95fd793fdb1ce79@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261216T000000Z
+DTEND:20261216T020000Z
+SUMMARY:Fourth Annual Night Flight Music Video Festival
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/night-flight-mus
+ ic-video-fest-2026/
+URL:https://nitehawkcinema.com/prospectpark/movies/night-flight-music-video
+ -fest-2026/
+END:VEVENT
+END:VCALENDAR

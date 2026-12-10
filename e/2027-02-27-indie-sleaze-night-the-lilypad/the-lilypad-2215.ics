@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f96bf1678369d8808c7a3a55c25c8ad5eb858fe5@pushpin.city
+DTSTAMP:20270227T000000Z
+DTSTART:20270228T031500Z
+DTEND:20270228T051500Z
+SUMMARY:Indie Sleaze Night
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/2/27/indie-sleaze-night
+URL:https://www.lilypadinman.com/home/2027/2/27/indie-sleaze-night
+END:VEVENT
+END:VCALENDAR

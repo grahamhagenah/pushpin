@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e137224f7eb96ee57d459a73c532eb19fdb6c06@pushpin.city
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Places Known and Remembered: An Art Exhibition by Laura Gatzos
+LOCATION:West Roxbury Library
+DESCRIPTION:https://bpl.bibliocommons.com/events/6af1edbc901b02002cc89066
+URL:https://bpl.bibliocommons.com/events/6af1edbc901b02002cc89066
+END:VEVENT
+END:VCALENDAR

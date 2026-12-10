@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:58995bb1f4cf91dfc8c3c3c12e07bd1026d172bc@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Gallery Talk: Jeffrey De Blois on Jennifer Tee: Wayfinding
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:https://www.icaboston.org/events/gallery-talk-jeffrey-de-blois-
+ on-jennifer-tee-wayfinding/
+URL:https://www.icaboston.org/events/gallery-talk-jeffrey-de-blois-on-jenni
+ fer-tee-wayfinding/
+END:VEVENT
+END:VCALENDAR

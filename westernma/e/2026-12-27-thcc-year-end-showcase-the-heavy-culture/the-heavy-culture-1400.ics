@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b0714fb5295efb80e8b671c2718d0ad028168f66@pushpin.city
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:THCC Year-End Showcase
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/thc
+ c-year-end-showcase
+URL:https://www.theheavyculture.coop/event-details-registration/thcc-year-e
+ nd-showcase
+END:VEVENT
+END:VCALENDAR

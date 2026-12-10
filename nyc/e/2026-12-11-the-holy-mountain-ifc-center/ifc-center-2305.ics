@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:acfcaf38fe246283747a356e95d4e6a480c774c6@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T040500Z
+DTEND:20261212T060500Z
+SUMMARY:The Holy Mountain
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-holy-mountain/
+URL:https://www.ifccenter.com/films/the-holy-mountain/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6e016ad3ebd01a06ce899a09c7ef21e950d6f7c9@pushpin.city
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T230000Z
+DTEND:20261216T010000Z
+SUMMARY:The Young Film Forum (Yff) Archive Dive: Toni Erdmann
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/toni-erdmann-yff-archive-dive
+URL:https://filmforum.org/film/toni-erdmann-yff-archive-dive
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · ISSUE Project Room
+X-WR-CALDESC:What’s coming up at ISSUE Project Room\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2f5fb57e83b5de0ffab72b2b283d51666568d3a8@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
+SUMMARY:Sold Out! Joel Watson
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:2026 Suzanne Fiol Curatorial Fellow Isabella Thorpe-Woods prese
+ nts her culminating commission featuring artist Joel Watson. "Valediction\
+ ," an expression used to say farewell at the end of a correspondence\, bri
+ ngs her yearlong exploration of letters as a curatorial prompt to a close.
+ \nhttps://issueprojectroom.org/event/sold-out-joel-watson\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://issueprojectroom.org/event/sold-out-joel-watson
+END:VEVENT
+BEGIN:VEVENT
+UID:d8e7f653f624eb2068c7448cd172ae53047579a7@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Leila Bordreuil: Numinosum
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:"Numinosum" closes ISSUE’s 2026 season and its celebration of
+  the AIR program. Led by French cellist and composer Leila Bordreuil (2016
+  AIR)\, the work treats resonance itself as the primary instrument.\nhttps
+ ://issueprojectroom.org/event/leila-bordreuil-numinosum\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://issueprojectroom.org/event/leila-bordreuil-numinosum
+END:VEVENT
+BEGIN:VEVENT
+UID:794b96f1fef9be0bcfdbceeb0a18d5ca6e2cd1b4@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270130T010000Z
+DTEND:20270130T030000Z
+SUMMARY:L'Rain / Darian Donovan Thomas
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:ISSUE Project Room opens its 2027 Winter season with solo perfo
+ rmances by two artists who have built singular musical worlds: L'Rain and 
+ Darian Donovan Thomas.\nhttps://issueprojectroom.org/event/lrain-darian-do
+ novan-thomas\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://issueprojectroom.org/event/lrain-darian-donovan-thomas
+END:VEVENT
+BEGIN:VEVENT
+UID:282fe5baa4edb73df80fd092652d5a9e8ec9bacc@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+SUMMARY:Evidence: Stephan Moore & Scott Smallwood
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:Evidence's newest project\, Nanocosmos\, builds intricate textu
+ res from close-up recordings of everyday objects. Seated within an octopho
+ nic speaker array\, the artists and audience listen as sounds move through
+  an ever-shifting lattice of geometric forms.\nhttps://issueprojectroom.or
+ g/event/evidence-stephan-moore-scott-smallwood\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://issueprojectroom.org/event/evidence-stephan-moore-scott-smallwo
+ od
+END:VEVENT
+BEGIN:VEVENT
+UID:2f3625963b3b14b9ec2c8b43e06490241c2b1263@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270211T000000Z
+DTEND:20270211T020000Z
+SUMMARY:Butch Morris’ EmYouEsEyeSee
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:ISSUE Project Room and Ephemera Obscura co-present EmYouEsEyeSe
+ e\, a concert honoring the 80th birthday of composer\, cornetist\, and con
+ ductor Lawrence D. “Butch” Morris (1947–2013). Conducted by Graham H
+ aynes and Tyshawn Sorey\, the concert coincides with the 2027 release of E
+ mYouEsEyeSee on Brooklyn-based record label Infrequent Seams.\nhttps://iss
+ ueprojectroom.org/event/butch-morris-emyoueseyesee\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://issueprojectroom.org/event/butch-morris-emyoueseyesee
+END:VEVENT
+BEGIN:VEVENT
+UID:62a0d506a3a16df0f187e6c75ad11ff287695505@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270220T010000Z
+DTEND:20270220T030000Z
+SUMMARY:Sunken Cheek / Shredded Nerve & Scant / Madeline Stepien
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:Working across distinct underground music traditions\, Sunken C
+ heek (Weston Czerkies)\, Shredded Nerve (Justin Lakes)\, Scant (Matt Boett
+ ke)\, and Madeline Stepien make their first appearances at ISSUE.\nhttps:/
+ /issueprojectroom.org/event/sunken-cheek-shredded-nerve-scant-madeline-ste
+ pien\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://issueprojectroom.org/event/sunken-cheek-shredded-nerve-scant-ma
+ deline-stepien
+END:VEVENT
+BEGIN:VEVENT
+UID:43d6da0f7304d4b9e9dfe1a7bcdb17948e772c98@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20270227T010000Z
+DTEND:20270227T030000Z
+SUMMARY:Living Sound Lab
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:at Brooklyn Music School Playhouse\nISSUE Project Room and Broo
+ klyn Music School co-present Living Sound Lab (LSL)\, the New York-based c
+ ollective founded by Italian percussionist Carlo Costa.\nhttps://issueproj
+ ectroom.org/event/living-sound-lab\nFrom Pushpin NYC: https://pushpin.city
+ /nyc/
+URL:https://issueprojectroom.org/event/living-sound-lab
+END:VEVENT
+END:VCALENDAR

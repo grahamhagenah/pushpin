@@ -1,0 +1,530 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Film Forum
+X-WR-CALDESC:What’s coming up at Film Forum\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:c71a215b81bff3df06acc8579352789916e3c1a6@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T171500Z
+DTEND:20261209T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 2:30pm\, 6:30pm\nhttps://filmforum.org/film/al
+ l-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:5ea5570da45f4ccf0bced426238db4ea77ef8d77@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T171500Z
+DTEND:20261209T191500Z
+SUMMARY:Voyage to Italy
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/voyage-to-italy-rossellini-120-rosse
+ llini-120\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/voyage-to-italy-rossellini-120-rossellini-12
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:7c6c93c7e6af1454dbdc92b87f2b39cc4d5f2456@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T172000Z
+DTEND:20261209T192000Z
+SUMMARY:Once Upon a Time in Harlem
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/once-upon-a-time-in-harlem\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/once-upon-a-time-in-harlem
+END:VEVENT
+BEGIN:VEVENT
+UID:c222250d87a7ead151eaed90e75c7efa57042700@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T180000Z
+DTEND:20261209T200000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:15pm\, 5:30pm\nhttps://filmforum.org/film/the-fr
+ iends-house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:c94ea9c4f7ac400fff265a84a4e14504e4b6c821@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T192500Z
+DTEND:20261209T212500Z
+SUMMARY:Viva Italia!
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/viva-italia-rossellini-120-rossellin
+ i-120\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/viva-italia-rossellini-120-rossellini-120
+END:VEVENT
+BEGIN:VEVENT
+UID:03ec3e2264fd764e9112fc4f2274e68fddca3ce0@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T211000Z
+DTEND:20261209T231000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/fatherland\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:ea8d7e8694213b5e3f6eda0d38f77b5989617bd7@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T214000Z
+DTEND:20261209T234000Z
+SUMMARY:Germany\, Year Zero
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/germany-year-zero-rossellini-120\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/germany-year-zero-rossellini-120
+END:VEVENT
+BEGIN:VEVENT
+UID:3e5656c508f1c5cd7c22b341ce8bb136376dacc7@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261209T232500Z
+DTEND:20261210T012500Z
+SUMMARY:Fear
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/fear-rossellini-120\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fear-rossellini-120
+END:VEVENT
+BEGIN:VEVENT
+UID:56314c4094002cf666640df1e416dc51c2787c82@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T010000Z
+DTEND:20261210T030000Z
+SUMMARY:Dog Star Man
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/dog-star-man\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://filmforum.org/film/dog-star-man
+END:VEVENT
+BEGIN:VEVENT
+UID:72c80d77df67c31d51da12f3b44e80cb1b3a7e4d@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T012000Z
+DTEND:20261210T032000Z
+SUMMARY:Anno Uno
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/anno-uno-rossellini-120\nFrom Pushpi
+ n NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/anno-uno-rossellini-120
+END:VEVENT
+BEGIN:VEVENT
+UID:a30bddbb787b026d34924bd4eb9639274c30bc94@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T171500Z
+DTEND:20261210T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 2:30pm\, 6:30pm\nhttps://filmforum.org/film/al
+ l-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:e5334600f75e01dde74f924f3431c933ee32c6f4@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T171500Z
+DTEND:20261210T191500Z
+SUMMARY:The Flowers of ST. Francis
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/the-flowers-of-st-francis-rossellini
+ -120\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-flowers-of-st-francis-rossellini-120
+END:VEVENT
+BEGIN:VEVENT
+UID:ded1087886533f6f4f539693d9a70cd8023bc77b@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T172000Z
+DTEND:20261210T192000Z
+SUMMARY:Once Upon a Time in Harlem
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 6pm\nhttps://filmforum.org/film/once-upon-a-ti
+ me-in-harlem\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/once-upon-a-time-in-harlem
+END:VEVENT
+BEGIN:VEVENT
+UID:a5fa02f09671e3c351211bf09d2801d4174fa2ae@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T180000Z
+DTEND:20261210T200000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:15pm\, 5:30pm\, 7:45pm\nhttps://filmforum.org/fi
+ lm/the-friends-house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:8f1a7403cda00472aef3e0717c1ffbe9ca6d1ce3@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T191500Z
+DTEND:20261210T211500Z
+SUMMARY:Paisan
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/paisan-rossellini-120\nFrom Pushpin 
+ NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/paisan-rossellini-120
+END:VEVENT
+BEGIN:VEVENT
+UID:e8378cc369d73097b56f9c036935b8e7f3c742b2@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T211000Z
+DTEND:20261210T231000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 4:10pm\, 8:15pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:5736508f92e40411191f88a384bc2bf540728ba8@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261210T215000Z
+DTEND:20261210T235000Z
+SUMMARY:Stromboli
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/stromboli-rossellini-120\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/stromboli-rossellini-120
+END:VEVENT
+BEGIN:VEVENT
+UID:428f37a3bee8a6af6285f464372cc8b6b20065ee@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T001000Z
+DTEND:20261211T021000Z
+SUMMARY:Rome\, Open City
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/rome-open-city-rossellini-120\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/rome-open-city-rossellini-120
+END:VEVENT
+BEGIN:VEVENT
+UID:aadc4d8a2ab8514a143aa5594c024801781ba826@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T022000Z
+DTEND:20261211T042000Z
+SUMMARY:Voyage to Italy
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/voyage-to-italy-rossellini-120-rosse
+ llini-120\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/voyage-to-italy-rossellini-120-rossellini-12
+ 0
+END:VEVENT
+BEGIN:VEVENT
+UID:87c44485662ed27c35a7eb68986fd34bf433c484@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T171500Z
+DTEND:20261211T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 2:30pm\, 6:30pm\nhttps://filmforum.org/film/al
+ l-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:b800de307d6aa9776a578fb80f98c97ed9a3c415@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T172000Z
+DTEND:20261211T192000Z
+SUMMARY:L'Innocente
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 3pm\, 5:40pm\, 8:20pm\nhttps://filmforum.org/f
+ ilm/linnocente\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/linnocente
+END:VEVENT
+BEGIN:VEVENT
+UID:f0b00bf6b9c3d6c963f4eaae7efe7d6466ce9d04@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T172000Z
+DTEND:20261211T192000Z
+SUMMARY:Once Upon a Time in Harlem
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 6pm\nhttps://filmforum.org/film/once-upon-a-ti
+ me-in-harlem\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/once-upon-a-time-in-harlem
+END:VEVENT
+BEGIN:VEVENT
+UID:c0b3e84a777b7386b7742e4808a96e692e7ec3a0@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T180000Z
+DTEND:20261211T200000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:15pm\, 5:30pm\, 7:45pm\nhttps://filmforum.org/fi
+ lm/the-friends-house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:4e7253cb0716fab2239da9275b8c4020054f89ca@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261211T211000Z
+DTEND:20261211T231000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 4:10pm\, 8:15pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:791deb136dd9f4e8c64315e3095e0e44b31f225c@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T171500Z
+DTEND:20261212T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 2:30pm\, 6:30pm\nhttps://filmforum.org/film/al
+ l-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:72dea9507b6e7ca243cfde61e03a2128458cae3c@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T172000Z
+DTEND:20261212T192000Z
+SUMMARY:L'Innocente
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 3pm\, 5:40pm\, 8:20pm\nhttps://filmforum.org/f
+ ilm/linnocente\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/linnocente
+END:VEVENT
+BEGIN:VEVENT
+UID:1c50740735480c0ae07dd29249004d4d97e8f4e7@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T172000Z
+DTEND:20261212T192000Z
+SUMMARY:Once Upon a Time in Harlem
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 6pm\nhttps://filmforum.org/film/once-upon-a-ti
+ me-in-harlem\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/once-upon-a-time-in-harlem
+END:VEVENT
+BEGIN:VEVENT
+UID:948773b718a664ddb5c98da87bfbc33c4aedff88@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:15pm\, 5:30pm\, 7:45pm\nhttps://filmforum.org/fi
+ lm/the-friends-house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:a5955a2aa58cdc88d19bb995229719be9510ac86@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261212T211000Z
+DTEND:20261212T231000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 4:10pm\, 8:15pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:ee8ae08ee8f5d6f046880864b6ef01fdf67f188e@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+SUMMARY:The Parent Trap
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 11am\, 11:05am\nhttps://filmforum.org/film/the-parent-tr
+ ap-ffjr-2026\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-parent-trap-ffjr-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:432e0abacd821fd24e5701ccbc7c3e23769010aa@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T171500Z
+DTEND:20261213T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 2:30pm\, 6:30pm\nhttps://filmforum.org/film/al
+ l-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:1840220c0b31ae34709fca9f1d5b0c6e120442b4@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T172000Z
+DTEND:20261213T192000Z
+SUMMARY:Once Upon a Time in Harlem
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 6pm\nhttps://filmforum.org/film/once-upon-a-ti
+ me-in-harlem\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/once-upon-a-time-in-harlem
+END:VEVENT
+BEGIN:VEVENT
+UID:4f3ff71db1d1a5a7942ba0e477e537e567c86e0c@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T184000Z
+DTEND:20261213T204000Z
+SUMMARY:L'Innocente
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:40pm\, 4:20pm\, 7pm\nhttps://filmforum.org/film/linnoc
+ ente\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/linnocente
+END:VEVENT
+BEGIN:VEVENT
+UID:b019f53a77fad33259918555d5c2817e5947a154@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T184000Z
+DTEND:20261213T204000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:40pm\, 3:50pm\, 6pm\, 8:10pm\nhttps://filmforum.org/fi
+ lm/the-friends-house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:db666058efaa4ccd61b446b447099a5bb2f4de0d@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261213T211000Z
+DTEND:20261213T231000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 4:10pm\, 8:15pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:4275f459e871fc09b14ba963c9bf12699b53679a@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261214T171500Z
+DTEND:20261214T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 2:30pm\, 6:30pm\nhttps://filmforum.org/film/al
+ l-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:18d68dd4e5afc483cc88c15c075aa50c608cc379@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261214T172000Z
+DTEND:20261214T192000Z
+SUMMARY:L'Innocente
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 3pm\, 8:10pm\nhttps://filmforum.org/film/linno
+ cente\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/linnocente
+END:VEVENT
+BEGIN:VEVENT
+UID:c8d489aa8fc4dc516e46465e44bf95c7da43f224@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261214T172000Z
+DTEND:20261214T192000Z
+SUMMARY:Once Upon a Time in Harlem
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 6pm\nhttps://filmforum.org/film/once-upon-a-ti
+ me-in-harlem\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/once-upon-a-time-in-harlem
+END:VEVENT
+BEGIN:VEVENT
+UID:4440d0043c7e9114dfdbfb0af03aaeb22f3870af@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261214T180000Z
+DTEND:20261214T200000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:15pm\, 5:30pm\, 7:45pm\nhttps://filmforum.org/fi
+ lm/the-friends-house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:2154f43c85c441b81c9f16dced505d332040fe94@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261214T211000Z
+DTEND:20261214T231000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 4:10pm\, 8:15pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:8b4407c6a1daf641aa0cf7fa2853695a379f2966@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261214T230000Z
+DTEND:20261215T010000Z
+SUMMARY:The Oyster Princess
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/the-oyster-princess-silent-lubitsch\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-oyster-princess-silent-lubitsch
+END:VEVENT
+BEGIN:VEVENT
+UID:8fae812a3da471eaa60189837cfff48dd978f2bd@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T171500Z
+DTEND:20261215T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 2:30pm\nhttps://filmforum.org/film/all-of-a-su
+ dden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:5ddc4593d91d000ef69e9dd2819001ad7e6cd3f1@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T172000Z
+DTEND:20261215T192000Z
+SUMMARY:L'Innocente
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 3pm\, 5:40pm\, 8:20pm\nhttps://filmforum.org/f
+ ilm/linnocente\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/linnocente
+END:VEVENT
+BEGIN:VEVENT
+UID:b48931bccc9b1a1facc7692ee8771066a889cae0@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T172000Z
+DTEND:20261215T192000Z
+SUMMARY:Once Upon a Time in Harlem
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 6:20pm\nhttps://filmforum.org/film/once-upon-a
+ -time-in-harlem\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/once-upon-a-time-in-harlem
+END:VEVENT
+BEGIN:VEVENT
+UID:e7f59a5aceaa79e979e28005deef206443a7ba37@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T180000Z
+DTEND:20261215T200000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:15pm\, 5:30pm\, 7:45pm\nhttps://filmforum.org/fi
+ lm/the-friends-house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:1277b62931e1e969cddfde7b30cdcdde6a6b90a8@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T210000Z
+DTEND:20261215T230000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 4pm\, 8:30pm\nhttps://filmforum.org/film/fatherland\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:f75e8c8dc722ea563cf75bba44d59c7740bc1400@pushpin.city
+DTSTAMP:20261210T033024Z
+DTSTART:20261215T230000Z
+DTEND:20261216T010000Z
+SUMMARY:The Young Film Forum (Yff) Archive Dive: Toni Erdmann
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/toni-erdmann-yff-archive-dive\nFrom 
+ Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/toni-erdmann-yff-archive-dive
+END:VEVENT
+END:VCALENDAR

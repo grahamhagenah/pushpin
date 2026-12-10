@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:deb81cd6374f01757602446dd6e99957fe1960b8@pushpin.city
+DTSTAMP:20261216T000000Z
+DTSTART:20261216T220000Z
+DTEND:20261217T000000Z
+SUMMARY:Holiday Game Night
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/hol
+ iday-game-night
+URL:https://www.theheavyculture.coop/event-details-registration/holiday-gam
+ e-night
+END:VEVENT
+END:VCALENDAR

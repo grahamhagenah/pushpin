@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8f1cb5df3533c80b577d73a47928f5af6602df8b@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T045500Z
+DTEND:20261212T065500Z
+SUMMARY:Psychovision
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/psychotic-holidays-two-more-fr
+ om-passeri/
+URL:https://www.spectacletheater.com/psychotic-holidays-two-more-from-passe
+ ri/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:962328507f79d0b887d404eff4dc95db5e7ce3cd@pushpin.city
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T171500Z
+DTEND:20261212T191500Z
+SUMMARY:Ink
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/ink
+URL:https://www.westnewtoncinema.com/movie/ink
+END:VEVENT
+END:VCALENDAR

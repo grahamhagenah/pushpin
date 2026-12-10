@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e61ddbf554ec01f644c8f5dd936f7b9d39f1b809@pushpin.city
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T200000Z
+DTEND:20261211T220000Z
+SUMMARY:The Spiral
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-spiral
+URL:https://drafthouse.com/boston/show/the-spiral
+END:VEVENT
+END:VCALENDAR
