@@ -4266,11 +4266,12 @@ FORMAT_NOTE = re.compile(r"\s*\([^)]*\b(digital|4k|35mm|70mm|16mm|imax|3d|dcp|re
 
 def film_key(title):
     """A film's name as theaters' different spellings of it share: "Coyote vs. ACME" and "Coyote vs. Acme",
-    "The Odyssey (Digital)" and "The Odyssey", "Tony (2026)" and "Tony". Only this and next year's dates go,
-    which theaters add to new releases, so an older film of the same name stays apart."""
+    "The Odyssey (Digital)" and "The Odyssey", "Tony (2026)" and "Tony". Only last, this and next year's dates
+    go, which theaters add to new releases, so an older film of the same name stays apart. Last year's too: a
+    December release is still on in January, "(2026)" and all."""
     year = datetime.now(BOSTON).year
     title = FORMAT_NOTE.sub("", title)
-    title = re.sub(rf"\s*\(({year}|{year + 1})\)", "", title)
+    title = re.sub(rf"\s*\(({year - 1}|{year}|{year + 1})\)", "", title)
     return re.sub(r"\W+", " ", title).casefold().strip()
 
 

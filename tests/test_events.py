@@ -650,8 +650,20 @@ class Readers(unittest.TestCase):
         self.assertEqual(build.tapos_day("Thursday September 17", date(2026, 11, 17)), date(2027, 9, 17))
         self.assertIsNone(build.tapos_day("Monday February 30", date(2026, 1, 1)))
 
+    def read_wptheatre(self, url, name="Somewhere"):
+        """A theatre's samples read as of when they were saved, October 8, 2026, as test_tapos_gives_each_day_its_own_times
+        reads its own: the showtimes' headings carry no year, and from two months on an October day reads as next
+        year's, so the Somerville's film with an orchestra, dated October 10, 2026 on its events page, came to be
+        listed twice — failing every build from December 10 on, which published nothing."""
+        class October(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return datetime(2026, 10, 8, 12, tzinfo=tz)
+        with mock.patch.object(build, "datetime", October):
+            return self.read("wptheatre", url, "film", name, sorts_its_own=True)
+
     def test_wptheatre_takes_its_films_names_from_the_theatres_own_site(self):
-        found = self.read("wptheatre", "https://www.somervilletheatre.com/#CSBSOM", "film", sorts_its_own=True)
+        found = self.read_wptheatre("https://www.somervilletheatre.com/#CSBSOM")
         films = {item["title"]: item for item in found if item["category"] == "film"}
         # The ticketing calls it "The Devils"; the theatre's site, which the listing links to, says whose.
         self.assertIn("Ken Russell’s The Devils", films)
@@ -664,7 +676,7 @@ class Readers(unittest.TestCase):
         self.assertNotIn("House", films)
 
     def test_wptheatre_adds_its_live_shows_and_leaves_out_what_is_already_a_showtime(self):
-        found = self.read("wptheatre", "https://www.somervilletheatre.com/#CSBSOM", "film", sorts_its_own=True)
+        found = self.read_wptheatre("https://www.somervilletheatre.com/#CSBSOM")
         music = [item for item in found if item["category"] == "music"]
         self.assertIn("Oteil Burbridge with LaMP – Wish Benefit Tour", [item["title"] for item in music])
         self.assertTrue(all("/production/" in item["link"] for item in music))
@@ -674,8 +686,7 @@ class Readers(unittest.TestCase):
         self.assertEqual(len(phantom), 1)
 
     def test_wptheatre_reads_a_theatre_with_only_films_and_no_events_page(self):
-        found = self.read("wptheatre", "https://www.capitoltheatreusa.com/#CSBARL", "film", "Capitol Theatre",
-                          sorts_its_own=True)
+        found = self.read_wptheatre("https://www.capitoltheatreusa.com/#CSBARL", "Capitol Theatre")
         # The Capitol files its films under "movies" where the Somerville Theatre says "movie"; both are films.
         self.assertEqual({item["category"] for item in found}, {"film"})
         self.assertTrue(all("capitoltheatreusa.com/movie/" in item["link"] for item in found), found[0]["link"])
