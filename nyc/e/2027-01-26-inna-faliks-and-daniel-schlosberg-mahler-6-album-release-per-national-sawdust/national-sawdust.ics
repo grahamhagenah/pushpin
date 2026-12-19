@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8cb135a9aa4a936a5b14dad8a5a911320e6c6b4@pushpin.city
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Inna Faliks and Daniel Schlosberg: Mahler 6 Album Release Performan
+ ce
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/inna-faliks-and-daniel-sc
+ hlosberg-mahler-6-album-release-performance
+URL:https://www.nationalsawdust.org/event/inna-faliks-and-daniel-schlosberg
+ -mahler-6-album-release-performance
+END:VEVENT
+END:VCALENDAR

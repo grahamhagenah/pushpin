@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f840e37e733ef72efbd19366ab869367820f6589@pushpin.city
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T000000Z
+DTEND:20261226T020000Z
+SUMMARY:Werwulf
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/werwulf
+URL:https://www.westnewtoncinema.com/movie/werwulf
+END:VEVENT
+END:VCALENDAR

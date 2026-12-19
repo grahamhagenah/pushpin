@@ -1,0 +1,210 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Purgatory
+X-WR-CALDESC:What’s coming up at Purgatory\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:e68239f6869434cf93b6428bbbb0d1ed71780855@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:diet lemon w/ Tyler Ransom and Leo Lav
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6ad7b3639dbbd9000174a488\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ad7b3639dbbd9000174a488
+END:VEVENT
+BEGIN:VEVENT
+UID:28fdbf91537c68fd5f54a458d200bbb936d2f304@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T010000Z
+DTEND:20261221T030000Z
+SUMMARY:Sunflower Cinema Club: Indie Music Video Night
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b1327d24af55c00010d3c8b\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1327d24af55c00010d3c8b
+END:VEVENT
+BEGIN:VEVENT
+UID:fa8ea0e1cd9bd6b9edb7a053b44a5fef3bba3b8b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+SUMMARY:End Times IV: Hellfire! (A New Year's Eve party for the end of the 
+ world)
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b1305556df7990001171697\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1305556df7990001171697
+END:VEVENT
+BEGIN:VEVENT
+UID:971021d0589360b294e90cf7c8075baafefff46f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270106T000000Z
+DTEND:20270106T020000Z
+SUMMARY:DOWNSTAIRS: Level Up! Video Game Club
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b176488ac4bbd0001c85326\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b176488ac4bbd0001c85326
+END:VEVENT
+BEGIN:VEVENT
+UID:4794ebc93bde0afe58c944458f203ab707b517ec@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+SUMMARY:The Village Hidden in the Beats
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b21bb9e6f49000001de48da\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b21bb9e6f49000001de48da
+END:VEVENT
+BEGIN:VEVENT
+UID:d17a3bb80f513e88174db720467173f8ebea854b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:America's Next Top Puppet
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b172b5d38a3270001ada120\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b172b5d38a3270001ada120
+END:VEVENT
+BEGIN:VEVENT
+UID:bce861a6d3c525c2d11abe61224cf3bbd76501c9@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:DOWNSTAIRS: Level Up! Video Game Club
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b176488bd3fba00016a10d5\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b176488bd3fba00016a10d5
+END:VEVENT
+BEGIN:VEVENT
+UID:cc911734b2faafaa32f21d156ad5330a8aff8ee2@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270115T010000Z
+DTEND:20270115T030000Z
+SUMMARY:STARDISCO: New York
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b00b0bfad89d00001fbef5d\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b00b0bfad89d00001fbef5d
+END:VEVENT
+BEGIN:VEVENT
+UID:67dd1e31a89fc8c2bac3e9ede44113fd428b1777@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Ultra Deluxe\, Cape Crush\, thisdogllhunt\, and Cotillion
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6ae15c94845f100001a405eb\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ae15c94845f100001a405eb
+END:VEVENT
+BEGIN:VEVENT
+UID:4e3febac5708b557d01255bb25d91d3316112eec@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270120T000000Z
+DTEND:20270120T020000Z
+SUMMARY:DOWNSTAIRS: Level Up! Video Game Club
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b1764882015e70001c0d6aa\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1764882015e70001c0d6aa
+END:VEVENT
+BEGIN:VEVENT
+UID:fbae5bacd154b5dfa15ff93a2a03c6f367e5cf5d@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270121T030000Z
+DTEND:20270121T050000Z
+SUMMARY:Re[Visions]
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b1763162d1691000149203e\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1763162d1691000149203e
+END:VEVENT
+BEGIN:VEVENT
+UID:275b0e680b5413e78dfa4fdead00e17dffdab037@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270122T010000Z
+DTEND:20270122T030000Z
+SUMMARY:LOOK
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b21bd686f49000001b86b8d\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b21bd686f49000001b86b8d
+END:VEVENT
+BEGIN:VEVENT
+UID:192b7b9f4a546c512ee1e0f14f78fde0c4b3eeae@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270127T000000Z
+DTEND:20270127T020000Z
+SUMMARY:DOWNSTAIRS: Level Up! Video Game Club
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b176488ac4bbd0001c85328\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b176488ac4bbd0001c85328
+END:VEVENT
+BEGIN:VEVENT
+UID:b22cdc307123a6d1ffd8a7f748271f5000a9933c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270131T040000Z
+DTEND:20270131T060000Z
+SUMMARY:TPARTY
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b1315dabc7c9300014fdde9\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1315dabc7c9300014fdde9
+END:VEVENT
+BEGIN:VEVENT
+UID:80a43e6ef90fc98882d466e925bbf658e8d92bf0@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270203T000000Z
+DTEND:20270203T020000Z
+SUMMARY:DOWNSTAIRS: Level Up! Video Game Club
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b176488ac4bbd0001c85329\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b176488ac4bbd0001c85329
+END:VEVENT
+BEGIN:VEVENT
+UID:388946008d810ed63960e29e06c6208747638505@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270207T000000Z
+DTEND:20270207T020000Z
+SUMMARY:Wikka's Coven of Love
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6af68fdec4992d000152ab56\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af68fdec4992d000152ab56
+END:VEVENT
+BEGIN:VEVENT
+UID:34ad1af363dc3fa984968c47044e13158ebbdb30@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270210T000000Z
+DTEND:20270210T020000Z
+SUMMARY:DOWNSTAIRS: Level Up! Video Game Club
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b1764882015e70001c0d6ac\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1764882015e70001c0d6ac
+END:VEVENT
+BEGIN:VEVENT
+UID:736413968feaa30ce5660625d50f3b9fb3d35d3b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270217T000000Z
+DTEND:20270217T020000Z
+SUMMARY:DOWNSTAIRS: Level Up! Video Game Club
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b1764882015e70001c0d6ab\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1764882015e70001c0d6ab
+END:VEVENT
+END:VCALENDAR

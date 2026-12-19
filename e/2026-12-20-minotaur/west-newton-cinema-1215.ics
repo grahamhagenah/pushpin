@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb9b24a059276ba8e17bf0794febcdc395596f86@pushpin.city
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T171500Z
+DTEND:20261220T191500Z
+SUMMARY:Minotaur
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/minotaur
+URL:https://www.westnewtoncinema.com/movie/minotaur
+END:VEVENT
+END:VCALENDAR

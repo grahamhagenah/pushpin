@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:66c0d09acb0bded76592474fb4aa166fe18dda37@pushpin.city
+DTSTAMP:20270119T000000Z
+DTSTART:20270119T230000Z
+DTEND:20270120T010000Z
+SUMMARY:Marcel Duchamp and Constantin Brancusi: A Tale of Contrasts\, Conne
+ ctions\, and Opposites
+LOCATION:French Library\, 53 Marlborough St\, Boston\, MA 02116
+DESCRIPTION:https://frenchlibrary.org/events/conference-cernuschi-duschamp-
+ brancusi-2027/
+URL:https://frenchlibrary.org/events/conference-cernuschi-duschamp-brancusi
+ -2027/
+END:VEVENT
+END:VCALENDAR

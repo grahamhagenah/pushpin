@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d0c690fa33c47fc0f702b7ebc1cb1699cc7cb38f@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T230000Z
+DTEND:20270118T010000Z
+SUMMARY:Music with Roots in the Aether: Landscape with Philip Glass
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62628
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62628
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cac9435b4595a971cf25cf01f59f05cfb38f03c6@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:The Holiday 20th Anniversary
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-holiday-20th-anniversary
+URL:https://drafthouse.com/boston/show/the-holiday-20th-anniversary
+END:VEVENT
+END:VCALENDAR

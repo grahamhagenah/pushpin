@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b1fd2e2091e3f986c140a04a6d38a7cb92dff2b@pushpin.city
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T003000Z
+DTEND:20270130T023000Z
+SUMMARY:paris_monster
+LOCATION:Parlor Room\, 32 Masonic St\, Northampton\, MA 01060
+DESCRIPTION:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a
+ 0SV500000DJvG1MAL
+URL:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a0SV50000
+ 0DJvG1MAL
+END:VEVENT
+END:VCALENDAR

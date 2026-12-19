@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:679827f801f8e2fd16e2417557a256bbc5710fce@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Sold Out! Leila Bordreuil: Numinosum
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:https://issueprojectroom.org/event/sold-out-leila-bordreuil-num
+ inosum
+URL:https://issueprojectroom.org/event/sold-out-leila-bordreuil-numinosum
+END:VEVENT
+END:VCALENDAR

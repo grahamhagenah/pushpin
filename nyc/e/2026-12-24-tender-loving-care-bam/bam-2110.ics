@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb2d5985ed637a2b5c7a3bcf9387cff55ae5feef@pushpin.city
+DTSTAMP:20261224T000000Z
+DTSTART:20261225T021000Z
+DTEND:20261225T041000Z
+SUMMARY:Tender Loving Care
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://www.bam.org/film/2026/tender-loving-care
+URL:https://www.bam.org/film/2026/tender-loving-care
+END:VEVENT
+END:VCALENDAR

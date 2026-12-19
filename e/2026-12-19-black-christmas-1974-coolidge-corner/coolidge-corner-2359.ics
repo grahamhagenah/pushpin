@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e6946e6365f912c03220ab40e5429bbc5fee0b8@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T045900Z
+DTEND:20261220T065900Z
+SUMMARY:Black Christmas (1974)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/black-christmas-1974
+URL:https://coolidge.org/films/black-christmas-1974
+END:VEVENT
+END:VCALENDAR

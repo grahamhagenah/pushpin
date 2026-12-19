@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ae6c4d7fcb44762ffac25b2d7255d2be96bca57c@pushpin.city
+DTSTAMP:20261222T000000Z
+DTSTART:20261223T000000Z
+DTEND:20261223T020000Z
+SUMMARY:Bruce Gertz Quartet
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/bruce-gertz-quartet-december
+URL:https://www.lilypadinman.com/home/bruce-gertz-quartet-december
+END:VEVENT
+END:VCALENDAR

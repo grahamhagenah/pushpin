@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Rough Trade
+X-WR-CALDESC:What’s coming up at Rough Trade\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:dcaf10eadaf8362c55790539cdc2d223403343a1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270108T230000Z
+DTEND:20270109T010000Z
+SUMMARY:Carissa's Wierd Live + Signing
+LOCATION:Rough Trade\, 30 Rockefeller Plaza\, New York\, NY 10112
+DESCRIPTION:https://dice.fm/event/6b0ddcce19643d0001b7e072\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0ddcce19643d0001b7e072
+END:VEVENT
+BEGIN:VEVENT
+UID:ce04bc06f86ae0fa1a4c2d111c6c93787d6e3f98@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270109T190000Z
+DTEND:20270109T210000Z
+SUMMARY:Celebrating 80 Years of David Bowie
+LOCATION:Rough Trade\, 30 Rockefeller Plaza\, New York\, NY 10112
+DESCRIPTION:https://dice.fm/event/6b22e5287f26bb0001502fd1\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b22e5287f26bb0001502fd1
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f0fe9ddf849ccf49444ef303a339ab851a7604@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270110T190000Z
+DTEND:20270110T210000Z
+SUMMARY:33 1/3: Frank Ocean's Blonde In Conversation
+LOCATION:Rough Trade\, 30 Rockefeller Plaza\, New York\, NY 10112
+DESCRIPTION:https://dice.fm/event/6b007b90cfcd40000138d60d\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b007b90cfcd40000138d60d
+END:VEVENT
+BEGIN:VEVENT
+UID:d4097ade7672c44bb426538681ba6df1a4e5ea98@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270115T230000Z
+DTEND:20270116T010000Z
+SUMMARY:Mei Semones Solo Set + Signing
+LOCATION:Rough Trade\, 30 Rockefeller Plaza\, New York\, NY 10112
+DESCRIPTION:https://dice.fm/event/6b11ea0295448400019b753f\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b11ea0295448400019b753f
+END:VEVENT
+BEGIN:VEVENT
+UID:1c03ea0bfd12a7b88048b63b5748e4d1f2aaa4a6@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270119T230000Z
+DTEND:20270120T010000Z
+SUMMARY:Simon Reynolds 'Still in a Dream' In Conversation
+LOCATION:Rough Trade\, 30 Rockefeller Plaza\, New York\, NY 10112
+DESCRIPTION:https://dice.fm/event/6b1b2249d8697c00012f95d9\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1b2249d8697c00012f95d9
+END:VEVENT
+BEGIN:VEVENT
+UID:28cf32876ead8502afd18f7f3ddc2dc3fc7d493f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+SUMMARY:Elderbrook Live + Signing
+LOCATION:Rough Trade\, 30 Rockefeller Plaza\, New York\, NY 10112
+DESCRIPTION:https://dice.fm/event/6b186a13bb949000018e2188\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b186a13bb949000018e2188
+END:VEVENT
+BEGIN:VEVENT
+UID:641621045ade77ee4a53fffb8f561ac49b241b26@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270125T230000Z
+DTEND:20270126T010000Z
+SUMMARY:TALK Live + Signing
+LOCATION:Rough Trade\, 30 Rockefeller Plaza\, New York\, NY 10112
+DESCRIPTION:https://dice.fm/event/6b202a640458c900012925a1\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b202a640458c900012925a1
+END:VEVENT
+BEGIN:VEVENT
+UID:eb0cfe66e094ac059012699e845c5eb406b3e5c8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270226T230000Z
+DTEND:20270227T010000Z
+SUMMARY:Noga Erez Live + Signing
+LOCATION:Rough Trade\, 30 Rockefeller Plaza\, New York\, NY 10112
+DESCRIPTION:https://dice.fm/event/6af394fa9b05790001fd8dca\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af394fa9b05790001fd8dca
+END:VEVENT
+END:VCALENDAR

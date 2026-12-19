@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · French Library
+X-WR-CALDESC:What’s coming up at French Library\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:582a90068bc74340f09e726c5305db6a682aa22c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270114T230000Z
+DTEND:20270115T010000Z
+SUMMARY:Behind the Curtain : Antigone des supermarchés
+LOCATION:French Library\, 53 Marlborough St\, Boston\, MA 02116
+DESCRIPTION:Fresh from the Festival d'Avignon\, Antigone des supermarchés 
+ comes to Boston this January. The French Library invites you behind the cu
+ rtain to meet Anne Jeanvoine and discover how her funny\, tender one-woman
+  show came to life.\nhttps://frenchlibrary.org/events/antigone-des-superma
+ rches-thater-2027/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://frenchlibrary.org/events/antigone-des-supermarches-thater-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:a5dd09a0dd2a747410c16e35667a1bebdc3dc9c4@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270119T230000Z
+DTEND:20270120T010000Z
+SUMMARY:Marcel Duchamp and Constantin Brancusi: A Tale of Contrasts\, Conne
+ ctions\, and Opposites
+LOCATION:French Library\, 53 Marlborough St\, Boston\, MA 02116
+DESCRIPTION:Presented alongside MoMA's Brancusi: The Artist and His Studio\
+ , this talk looks at the decades-long friendship between two artists who c
+ hanged modern art in opposite ways.\nhttps://frenchlibrary.org/events/conf
+ erence-cernuschi-duschamp-brancusi-2027/\nFrom Pushpin Boston: https://pus
+ hpin.city/
+URL:https://frenchlibrary.org/events/conference-cernuschi-duschamp-brancusi
+ -2027/
+END:VEVENT
+END:VCALENDAR

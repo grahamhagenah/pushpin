@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d9736571f8ef89aa964f0ca5f236ff1377f21248@pushpin.city
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+SUMMARY:Ollie Gullick
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/-ollie-gullick-middle-east-corn
+ erbakery-tickets/14323324?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/-ollie-gullick-middle-east-cornerbakery
+ -tickets/14323324?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

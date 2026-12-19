@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38d6d6688e354fa717ba86513d7c8bebbdfdadf3@pushpin.city
+DTSTAMP:20270305T000000Z
+DTSTART:20270306T000000Z
+DTEND:20270306T020000Z
+SUMMARY:The Criticals
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://therockwell.org/calendar/the-criticals/
+URL:https://therockwell.org/calendar/the-criticals/
+END:VEVENT
+END:VCALENDAR

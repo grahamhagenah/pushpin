@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:100cb778b77feb7834896615dd677d696ff3cc35@pushpin.city
+DTSTAMP:20261221T000000Z
+DTSTART:20261222T025500Z
+DTEND:20261222T045500Z
+SUMMARY:Dune: Part Three in 70mm
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/dune-part-three-70mm
+URL:https://coolidge.org/films/dune-part-three-70mm
+END:VEVENT
+END:VCALENDAR

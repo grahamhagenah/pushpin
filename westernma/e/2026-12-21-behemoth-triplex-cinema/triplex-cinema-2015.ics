@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b00f1834051aefb30250eaec6ff08e7854fc7e10@pushpin.city
+DTSTAMP:20261221T000000Z
+DTSTART:20261222T011500Z
+DTEND:20261222T031500Z
+SUMMARY:Behemoth
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:https://www.thetriplex.org/movie/behemoth
+URL:https://www.thetriplex.org/movie/behemoth
+END:VEVENT
+END:VCALENDAR

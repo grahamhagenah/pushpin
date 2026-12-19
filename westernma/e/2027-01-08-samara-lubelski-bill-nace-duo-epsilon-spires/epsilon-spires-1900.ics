@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eee1be325b5587bab8119c35b3797145107bda72@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+SUMMARY:Samara Lubelski & Bill Nace Duo
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:https://www.epsilonspires.org/event-info/samara-lubelski-bill-n
+ ace-duo
+URL:https://www.epsilonspires.org/event-info/samara-lubelski-bill-nace-duo
+END:VEVENT
+END:VCALENDAR

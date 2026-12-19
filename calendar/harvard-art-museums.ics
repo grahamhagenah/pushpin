@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Harvard Art Museums
+X-WR-CALDESC:What’s coming up at Harvard Art Museums\, from Pushpin Bosto
+ n.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:9c33c3bbfa93b50ec10b3c4055c4677f80ef6cb5@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270303T173000Z
+DTEND:20270303T193000Z
+SUMMARY:Gallery Talk: Alfonso Ossorio: Line and Lineage
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Explore Alfonso Ossorio’s favored subjects and material proce
+ sses with exhibition curator Ally Cirelli.\nhttps://harvardartmuseums.org/
+ event/4195\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://harvardartmuseums.org/event/4195
+END:VEVENT
+BEGIN:VEVENT
+UID:8aa922c68200b4b0a70dc7e7fa03559d3750f926@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270304T230000Z
+DTEND:20270305T010000Z
+SUMMARY:Exhibition Opening Program for Elements of Chinese Art: Materials a
+ nd Making
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Explore the materials and techniques of pre-modern Chinese art 
+ and how contemporary artists respond to these artistic traditions.\nhttps:
+ //harvardartmuseums.org/event/4282\nFrom Pushpin Boston: https://pushpin.c
+ ity/
+URL:https://harvardartmuseums.org/event/4282
+END:VEVENT
+BEGIN:VEVENT
+UID:01863b1d1122397164eedf05fa6b0b1a94a9ccde@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270305T163000Z
+DTEND:20270305T183000Z
+SUMMARY:Gray Area: Art and Law
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Learn how our collections foster conversations about empathy\, 
+ ethics\, power\, and objectivity among law students and practitioners.\nht
+ tps://harvardartmuseums.org/event/4291\nFrom Pushpin Boston: https://pushp
+ in.city/
+URL:https://harvardartmuseums.org/event/4291
+END:VEVENT
+BEGIN:VEVENT
+UID:d9d1da85652f6afa8ac028502aa5a818e7898c13@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270311T053000Z
+DTEND:20270311T073000Z
+SUMMARY:Gallery Talk: Activation of Moholy-Nagy’s Light Prop for an Elect
+ ric Stage
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Join staff as they discuss and activate this experimental devic
+ e from 1930 by Bauhaus pioneer László Moholy-Nagy.\nhttps://harvardartmu
+ seums.org/event/4206\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://harvardartmuseums.org/event/4206
+END:VEVENT
+END:VCALENDAR

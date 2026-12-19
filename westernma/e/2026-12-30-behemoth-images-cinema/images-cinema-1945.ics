@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdaf338d585eafe45fda78190a74ca9e87a4c632@pushpin.city
+DTSTAMP:20261230T000000Z
+DTSTART:20261231T004500Z
+DTEND:20261231T024500Z
+SUMMARY:Behemoth!
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/behemoth
+URL:https://www.imagescinema.org/movie/behemoth
+END:VEVENT
+END:VCALENDAR

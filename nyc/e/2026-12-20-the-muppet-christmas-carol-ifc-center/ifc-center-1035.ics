@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c9dce937306650faf93b38f43be95233e3e2273@pushpin.city
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T153500Z
+DTEND:20261220T173500Z
+SUMMARY:The Muppet Christmas Carol
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-muppet-christmas-carol/
+URL:https://www.ifccenter.com/films/the-muppet-christmas-carol/
+END:VEVENT
+END:VCALENDAR

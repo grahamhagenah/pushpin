@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2459ebc32f81799223beacf776252c4c2f4a10d3@pushpin.city
+DTSTAMP:20270319T000000Z
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+SUMMARY:Love and Pigeons
+LOCATION:Somerville Theatre\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.somervilletheatre.com/production/love-and-pigeons/
+URL:https://www.somervilletheatre.com/production/love-and-pigeons/
+END:VEVENT
+END:VCALENDAR

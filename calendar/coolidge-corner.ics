@@ -1,0 +1,634 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Coolidge Corner
+X-WR-CALDESC:What’s coming up at Coolidge Corner\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:0af7c318effef541199a1712f2734d45e0675467@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T153000Z
+DTEND:20261219T173000Z
+SUMMARY:The Muppet Christmas Carol
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:The classic tale of Ebenezer Scrooge as told by everyone's favo
+ rite band of Muppets!\nhttps://coolidge.org/films/muppet-christmas-carol\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/muppet-christmas-carol
+END:VEVENT
+BEGIN:VEVENT
+UID:ba721ab4ba03f67a4faf5cca266c03abac68d86c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Behemoth!
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11am\, 1:45pm\, 4:15pm\, 7pm\, 9:45pm\nWritten and direc
+ ted by Tony Gilroy\, starring Pedro Pascal.\nhttps://coolidge.org/films/be
+ hemoth\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:30d8ef2318ab39fd3fcfe8930cea8b052e8f29c8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T161000Z
+DTEND:20261219T181000Z
+SUMMARY:Paper Tiger (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:10am\, 4:05pm\, 9:30pm\nJames Gray’s deeply felt an
+ d intense drama\, starring Adam Driver\, Scarlett Johansson\, & Miles Tell
+ er.\nhttps://coolidge.org/films/paper-tiger-2026\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://coolidge.org/films/paper-tiger-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:3921961a83c472b0c92a61c0464ff239a4a4f9c3@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T162000Z
+DTEND:20261219T182000Z
+SUMMARY:Elsinore
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:20am\, 2pm\, 4:30pm\, 7:15pm\, 10pm\nThe deeply emoti
+ onal and inspirational true story of Ian Charleson (Andrew Scott).\nhttps:
+ //coolidge.org/films/elsinore\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:ff8d7e74a97dae8084460ae093e247298b7a0a6f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Minotaur (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 12pm\, 3:15pm\, 6:15pm\, 9:15pm\nThe latest from Oscar n
+ ominated filmmaker Andrey Zvyagintsev (The Return\, Leviathan)\, winner of
+  the Grand Prix at the 2026 Cannes Film Festival.\nhttps://coolidge.org/fi
+ lms/minotaur-2026\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/minotaur-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:75ea74dbb9962e7d7295e197e011b74ab2bdbbe2@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Dune: Part Three in 70mm
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 12:30pm\, 3:30pm\, 6:30pm\, 9:55pm\n2hrs 20mins\nhttps:/
+ /coolidge.org/films/dune-part-three-70mm\nFrom Pushpin Boston: https://pus
+ hpin.city/
+URL:https://coolidge.org/films/dune-part-three-70mm
+END:VEVENT
+BEGIN:VEVENT
+UID:229f6f209cea3ba3185b94378fbf6fd3ccbb44c2@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 1pm\, 4pm\, 6:40pm\nWritten and directed by Martin McDon
+ agh\, starring John Malkovich\, Sam Rockwell\, Steve Buscemi\, & Parker Po
+ sey.\nhttps://coolidge.org/films/wild-horse-nine\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://coolidge.org/films/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:72c12937a54185486eecff148838984539340cb4@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T183000Z
+DTEND:20261219T203000Z
+SUMMARY:Club Kid
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 1:30pm\, 6:45pm\, 9:25pm\nThe feature directorial debut 
+ From writer-actor-director Jordan Firstman.\nhttps://coolidge.org/films/cl
+ ub-kid\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:b11f66290380addb1da8edfde5d488fd0e26794b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T045900Z
+DTEND:20261220T065900Z
+SUMMARY:Black Christmas (1974)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:One part frosty Christmas atmosphere\, one part stalk ‘n’ s
+ lash magnificence\, and all parts awesome.\nhttps://coolidge.org/films/bla
+ ck-christmas-1974\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/black-christmas-1974
+END:VEVENT
+BEGIN:VEVENT
+UID:c07b35374f2e6887c19056871d4313e2204d3220@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+SUMMARY:The Muppet Christmas Carol
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:The classic tale of Ebenezer Scrooge as told by everyone's favo
+ rite band of Muppets!\nhttps://coolidge.org/films/muppet-christmas-carol\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/muppet-christmas-carol
+END:VEVENT
+BEGIN:VEVENT
+UID:a7a4d67e3724415daca197d8f283989c40bd93c1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
+SUMMARY:Behemoth!
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11am\, 1:45pm\, 4:15pm\, 7pm\, 9:45pm\nWritten and direc
+ ted by Tony Gilroy\, starring Pedro Pascal.\nhttps://coolidge.org/films/be
+ hemoth\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:9a47592a4e74c3e30403664539ecc9ea8c9ffbd6@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T161000Z
+DTEND:20261220T181000Z
+SUMMARY:Paper Tiger (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:10am\, 4:05pm\, 9:30pm\nJames Gray’s deeply felt an
+ d intense drama\, starring Adam Driver\, Scarlett Johansson\, & Miles Tell
+ er.\nhttps://coolidge.org/films/paper-tiger-2026\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://coolidge.org/films/paper-tiger-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:35c4a061352bbcf0c8a05f782098f04ef1e39d35@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T162000Z
+DTEND:20261220T182000Z
+SUMMARY:Elsinore
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:20am\, 2pm\, 4:30pm\, 7:15pm\, 10pm\nThe deeply emoti
+ onal and inspirational true story of Ian Charleson (Andrew Scott).\nhttps:
+ //coolidge.org/films/elsinore\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:1bd7ae164edfb78b83b58262794f0c22af525c03@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:Minotaur (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 12pm\, 3:15pm\, 6:15pm\, 9:15pm\nThe latest from Oscar n
+ ominated filmmaker Andrey Zvyagintsev (The Return\, Leviathan)\, winner of
+  the Grand Prix at the 2026 Cannes Film Festival.\nhttps://coolidge.org/fi
+ lms/minotaur-2026\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/minotaur-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:25f2cbbb68bb5d7efd82b254565ba82fac92ddde@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T173000Z
+DTEND:20261220T193000Z
+SUMMARY:Dune: Part Three in 70mm
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 12:30pm\, 3:30pm\, 6:30pm\, 9:55pm\n2hrs 20mins\nhttps:/
+ /coolidge.org/films/dune-part-three-70mm\nFrom Pushpin Boston: https://pus
+ hpin.city/
+URL:https://coolidge.org/films/dune-part-three-70mm
+END:VEVENT
+BEGIN:VEVENT
+UID:d176a2a713a6abd891110305729792e8298913f9@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 1pm\, 4pm\, 6:40pm\nWritten and directed by Martin McDon
+ agh\, starring John Malkovich\, Sam Rockwell\, Steve Buscemi\, & Parker Po
+ sey.\nhttps://coolidge.org/films/wild-horse-nine\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://coolidge.org/films/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:908e0ec35b765702bc9296c09c9cd8951e10d35f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T183000Z
+DTEND:20261220T203000Z
+SUMMARY:Club Kid
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 1:30pm\, 6:45pm\, 9:25pm\nThe feature directorial debut 
+ From writer-actor-director Jordan Firstman.\nhttps://coolidge.org/films/cl
+ ub-kid\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:39335bd151046e3c5f619e3f85446892a95143f1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T200000Z
+DTEND:20261221T220000Z
+SUMMARY:Dune: Part Three in 70mm
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 3pm\, 6:30pm\, 9:55pm\n2hrs 20mins\nhttps://coolidge.org
+ /films/dune-part-three-70mm\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/dune-part-three-70mm
+END:VEVENT
+BEGIN:VEVENT
+UID:fe6e6e08e0773b3e592aef31dfce9d53c86a7ca9@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T201500Z
+DTEND:20261221T221500Z
+SUMMARY:Minotaur (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 3:15pm\, 6:15pm\, 9:15pm\nThe latest from Oscar nominate
+ d filmmaker Andrey Zvyagintsev (The Return\, Leviathan)\, winner of the Gr
+ and Prix at the 2026 Cannes Film Festival.\nhttps://coolidge.org/films/min
+ otaur-2026\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/minotaur-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:7760cf6cc12dab4031e3807918fbb2ef67531bb2@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T204500Z
+DTEND:20261221T224500Z
+SUMMARY:Paper Tiger (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 3:45pm\, 9:30pm\nJames Gray’s deeply felt and intense 
+ drama\, starring Adam Driver\, Scarlett Johansson\, & Miles Teller.\nhttps
+ ://coolidge.org/films/paper-tiger-2026\nFrom Pushpin Boston: https://pushp
+ in.city/
+URL:https://coolidge.org/films/paper-tiger-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:e86f70afbce90449305d0591a934454f957a7237@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T210000Z
+DTEND:20261221T230000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Written and directed by Martin McDonagh\, starring John Malkovi
+ ch\, Sam Rockwell\, Steve Buscemi\, & Parker Posey.\nhttps://coolidge.org/
+ films/wild-horse-nine\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:b1797081e6691224b0e92f57844d0a24a7968562@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T211500Z
+DTEND:20261221T231500Z
+SUMMARY:Behemoth!
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 4:15pm\, 7:15pm\, 9:45pm\nWritten and directed by Tony G
+ ilroy\, starring Pedro Pascal.\nhttps://coolidge.org/films/behemoth\nFrom 
+ Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:11d803afd5d6ea2248070d8194d7b5b0ceb0f13b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T213000Z
+DTEND:20261221T233000Z
+SUMMARY:Elsinore
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 4:30pm\, 6:40pm\, 10pm\nThe deeply emotional and inspira
+ tional true story of Ian Charleson (Andrew Scott).\nhttps://coolidge.org/f
+ ilms/elsinore\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:52ee7f459a6ebf3ab179d14bcb1a4c1db055625e@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T234500Z
+DTEND:20261222T014500Z
+SUMMARY:Club Kid
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 6:45pm\, 9:25pm\nThe feature directorial debut From writ
+ er-actor-director Jordan Firstman.\nhttps://coolidge.org/films/club-kid\nF
+ rom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:dc7eb10cf2c40c7276b5aaae8ffac04661c83812@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T000000Z
+DTEND:20261222T020000Z
+SUMMARY:Christmas in Connecticut
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:THEY'LL BE ROCKIN' THE TOWN! with love\, laughter\, Holly-day j
+ oy!\nhttps://coolidge.org/films/christmas-connecticut\nFrom Pushpin Boston
+ : https://pushpin.city/
+URL:https://coolidge.org/films/christmas-connecticut
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff82533e45980812f3fd342018fa7b62333738a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T200000Z
+DTEND:20261222T220000Z
+SUMMARY:Dune: Part Three in 70mm
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 3pm\, 6:30pm\, 9:55pm\n2hrs 20mins\nhttps://coolidge.org
+ /films/dune-part-three-70mm\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/dune-part-three-70mm
+END:VEVENT
+BEGIN:VEVENT
+UID:b4033bf94b5efdf3dd7c9960ce8062fc98fbe01c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T201500Z
+DTEND:20261222T221500Z
+SUMMARY:Minotaur (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 3:15pm\, 6:15pm\, 9:15pm\nThe latest from Oscar nominate
+ d filmmaker Andrey Zvyagintsev (The Return\, Leviathan)\, winner of the Gr
+ and Prix at the 2026 Cannes Film Festival.\nhttps://coolidge.org/films/min
+ otaur-2026\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/minotaur-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:5c2b132bd1aa73b5a157ad94216020c387e46c45@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T204500Z
+DTEND:20261222T224500Z
+SUMMARY:Paper Tiger (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 3:45pm\, 9:30pm\nJames Gray’s deeply felt and intense 
+ drama\, starring Adam Driver\, Scarlett Johansson\, & Miles Teller.\nhttps
+ ://coolidge.org/films/paper-tiger-2026\nFrom Pushpin Boston: https://pushp
+ in.city/
+URL:https://coolidge.org/films/paper-tiger-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:d4989f989548f9b3a59136d40a75abc9231381a8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T210000Z
+DTEND:20261222T230000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 4pm\, 6:40pm\nWritten and directed by Martin McDonagh\, 
+ starring John Malkovich\, Sam Rockwell\, Steve Buscemi\, & Parker Posey.\n
+ https://coolidge.org/films/wild-horse-nine\nFrom Pushpin Boston: https://p
+ ushpin.city/
+URL:https://coolidge.org/films/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:19ac1cff276ff13d9577838507081b3e0deb4c28@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T211500Z
+DTEND:20261222T231500Z
+SUMMARY:Behemoth!
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 4:15pm\, 7pm\, 9:45pm\nWritten and directed by Tony Gilr
+ oy\, starring Pedro Pascal.\nhttps://coolidge.org/films/behemoth\nFrom Pus
+ hpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:222154c46e2c6a5f250cb083d6918d19fb473643@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T213000Z
+DTEND:20261222T233000Z
+SUMMARY:Elsinore
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 4:30pm\, 7:15pm\, 10pm\nThe deeply emotional and inspira
+ tional true story of Ian Charleson (Andrew Scott).\nhttps://coolidge.org/f
+ ilms/elsinore\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:817bf7c2f40dd78a4c2ce0145f4be2f1730c4450@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T234500Z
+DTEND:20261223T014500Z
+SUMMARY:Club Kid
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 6:45pm\, 9:25pm\nThe feature directorial debut From writ
+ er-actor-director Jordan Firstman.\nhttps://coolidge.org/films/club-kid\nF
+ rom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:08e1ff2d2cf8db0f81d44a2411b10f759ae2aecf@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T160000Z
+DTEND:20261223T180000Z
+SUMMARY:Behemoth!
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11am\, 1:45pm\, 4:15pm\, 7pm\, 9:45pm\nWritten and direc
+ ted by Tony Gilroy\, starring Pedro Pascal.\nhttps://coolidge.org/films/be
+ hemoth\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:4107f9319082aa18c32ccf94c9f5d349962ebe5d@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T161000Z
+DTEND:20261223T181000Z
+SUMMARY:Paper Tiger (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:10am\, 4:05pm\, 9:30pm\nJames Gray’s deeply felt an
+ d intense drama\, starring Adam Driver\, Scarlett Johansson\, & Miles Tell
+ er.\nhttps://coolidge.org/films/paper-tiger-2026\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://coolidge.org/films/paper-tiger-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:ec12aa47a6368b23c9cf796469dcf41bb008365c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T162000Z
+DTEND:20261223T182000Z
+SUMMARY:Elsinore
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:20am\, 2pm\, 4:30pm\, 6:40pm\, 10:10pm\nThe deeply em
+ otional and inspirational true story of Ian Charleson (Andrew Scott).\nhtt
+ ps://coolidge.org/films/elsinore\nFrom Pushpin Boston: https://pushpin.cit
+ y/
+URL:https://coolidge.org/films/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:b3465df691b27a5c5fce7fb8c9ebb78b398b69e2@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T163000Z
+DTEND:20261223T183000Z
+SUMMARY:Dune: Part Three in 70mm
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:30am\, 3pm\, 6:30pm\, 9:55pm\n2hrs 20mins\nhttps://co
+ olidge.org/films/dune-part-three-70mm\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://coolidge.org/films/dune-part-three-70mm
+END:VEVENT
+BEGIN:VEVENT
+UID:b069c038f4090adf8dbce03a4c475f3e1ceb32ee@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T170000Z
+DTEND:20261223T190000Z
+SUMMARY:Minotaur (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 12pm\, 3:15pm\, 6:15pm\, 9:15pm\nThe latest from Oscar n
+ ominated filmmaker Andrey Zvyagintsev (The Return\, Leviathan)\, winner of
+  the Grand Prix at the 2026 Cannes Film Festival.\nhttps://coolidge.org/fi
+ lms/minotaur-2026\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/minotaur-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:38fc64cedd3313e9fd6ec402f8f98da68170f409@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T180000Z
+DTEND:20261223T200000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 1pm\, 4pm\nWritten and directed by Martin McDonagh\, sta
+ rring John Malkovich\, Sam Rockwell\, Steve Buscemi\, & Parker Posey.\nhtt
+ ps://coolidge.org/films/wild-horse-nine\nFrom Pushpin Boston: https://push
+ pin.city/
+URL:https://coolidge.org/films/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:646279d8a55045d0ba0723814206f238906a28d4@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T183000Z
+DTEND:20261223T203000Z
+SUMMARY:Club Kid
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 1:30pm\, 6:45pm\, 9:25pm\nThe feature directorial debut 
+ From writer-actor-director Jordan Firstman.\nhttps://coolidge.org/films/cl
+ ub-kid\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:131a8b6101ce8d1bb3f4ba0f68ad5806137e3a9e@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T160000Z
+DTEND:20261224T180000Z
+SUMMARY:Behemoth!
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11am\, 1:30pm\, 3:45pm\, 7:15pm\nWritten and directed by
+  Tony Gilroy\, starring Pedro Pascal.\nhttps://coolidge.org/films/behemoth
+ \nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:8661ae5f9cc58ec0d87d8f72a2daff6496300988@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T161000Z
+DTEND:20261224T181000Z
+SUMMARY:Elsinore
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:10am\, 7:30pm\nThe deeply emotional and inspirational
+  true story of Ian Charleson (Andrew Scott).\nhttps://coolidge.org/films/e
+ lsinore\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:c789172f47b67058b21f39436fb43bbf42db10de@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T163000Z
+DTEND:20261224T183000Z
+SUMMARY:Dune: Part Three in 70mm
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:30am\, 3pm\, 6:30pm\n2hrs 20mins\nhttps://coolidge.or
+ g/films/dune-part-three-70mm\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/dune-part-three-70mm
+END:VEVENT
+BEGIN:VEVENT
+UID:5ae92d6176ed12c3d07876fe4985457862a74668@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T164500Z
+DTEND:20261224T184500Z
+SUMMARY:Paper Tiger (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:James Gray’s deeply felt and intense drama\, starring Adam Dr
+ iver\, Scarlett Johansson\, & Miles Teller.\nhttps://coolidge.org/films/pa
+ per-tiger-2026\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/paper-tiger-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:608d4cf6ce7d1d04f9a2a74adcda38f1f67178db@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T170000Z
+DTEND:20261224T190000Z
+SUMMARY:Minotaur (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 12pm\, 3:15pm\, 6:15pm\nThe latest from Oscar nominated 
+ filmmaker Andrey Zvyagintsev (The Return\, Leviathan)\, winner of the Gran
+ d Prix at the 2026 Cannes Film Festival.\nhttps://coolidge.org/films/minot
+ aur-2026\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/minotaur-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:0f1f776e54af2309e5bc3aa57522e308207c0d3d@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T181500Z
+DTEND:20261224T201500Z
+SUMMARY:Club Kid
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:The feature directorial debut From writer-actor-director Jordan
+  Firstman.\nhttps://coolidge.org/films/club-kid\nFrom Pushpin Boston: http
+ s://pushpin.city/
+URL:https://coolidge.org/films/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:217d490193b7433c0a946cd99115b044db3b83ab@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T184500Z
+DTEND:20261224T204500Z
+SUMMARY:The Debut (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 1:45pm\, 4:15pm\, 7pm\nFrom writer/director Jesse Eisenb
+ erg (A Real Pain) and starring Julianne Moore and Paul Giamatti.\nhttps://
+ coolidge.org/films/debut-2026\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/debut-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:df37f00f9d5e9db486d254eacc5edbe624039574@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T210000Z
+DTEND:20261224T230000Z
+SUMMARY:Werwulf
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 4pm\, 6:45pm\n2hrs\nhttps://coolidge.org/films/werwulf\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:025fe6133955de87266a6322444dbed1d86d73f0@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T213000Z
+DTEND:20261224T233000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Written and directed by Martin McDonagh\, starring John Malkovi
+ ch\, Sam Rockwell\, Steve Buscemi\, & Parker Posey.\nhttps://coolidge.org/
+ films/wild-horse-nine\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:1ea652b27e764d1f7c66c615f96a9b415a7a41e7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261225T163000Z
+DTEND:20261225T183000Z
+SUMMARY:Dune: Part Three in 70mm
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:Times: 11:30am\, 3pm\, 6:30pm\, 9:55pm\n2hrs 20mins\nhttps://co
+ olidge.org/films/dune-part-three-70mm\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://coolidge.org/films/dune-part-three-70mm
+END:VEVENT
+BEGIN:VEVENT
+UID:1abf6156a142e451f87afd03adfabe0096fc64f5@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261225T234500Z
+DTEND:20261226T014500Z
+SUMMARY:Werwulf
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:2hrs\nhttps://coolidge.org/films/werwulf\nFrom Pushpin Boston: 
+ https://pushpin.city/
+URL:https://coolidge.org/films/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:5de2e1e7ab94dd754a0de1eb43f8badeb84dd01c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261226T000000Z
+DTEND:20261226T020000Z
+SUMMARY:The Debut (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:From writer/director Jesse Eisenberg (A Real Pain) and starring
+  Julianne Moore and Paul Giamatti.\nhttps://coolidge.org/films/debut-2026\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://coolidge.org/films/debut-2026
+END:VEVENT
+END:VCALENDAR

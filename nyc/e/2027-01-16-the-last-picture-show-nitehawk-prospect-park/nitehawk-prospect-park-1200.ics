@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b0563076c32375f7067180d925b589ba24ffe2e@pushpin.city
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
+SUMMARY:The Last Picture Show
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/last-picture-sho
+ w/
+URL:https://nitehawkcinema.com/prospectpark/movies/last-picture-show/
+END:VEVENT
+END:VCALENDAR

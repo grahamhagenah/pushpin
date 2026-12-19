@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:019b5bb8a206c01ed99255d3ad25f355af483fb5@pushpin.city
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T233000Z
+DTEND:20261224T013000Z
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Capitol Theatre\, 204 Massachusetts Ave\, Arlington\, MA 02474
+DESCRIPTION:https://www.internet-ticketing.com/websales/sales/CSBARL/start
+URL:https://www.internet-ticketing.com/websales/sales/CSBARL/start
+END:VEVENT
+END:VCALENDAR

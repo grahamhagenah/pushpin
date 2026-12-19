@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:50bd3328b6e2f6d5b1b09f9bb3ed9fecfdd99952@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270106T013000Z
+DTEND:20270106T033000Z
+SUMMARY:EC: I Was Born\, But…
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62507
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62507
+END:VEVENT
+END:VCALENDAR

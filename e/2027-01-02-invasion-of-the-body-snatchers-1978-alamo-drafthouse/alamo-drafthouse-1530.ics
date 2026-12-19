@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1697439b5c11680fdf611fb231164ecc100a0de3@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T203000Z
+DTEND:20270102T223000Z
+SUMMARY:Invasion of the Body Snatchers (1978)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/guest-selects-invasion-of-th
+ e-body-snatchers-1978
+URL:https://drafthouse.com/boston/show/guest-selects-invasion-of-the-body-s
+ natchers-1978
+END:VEVENT
+END:VCALENDAR

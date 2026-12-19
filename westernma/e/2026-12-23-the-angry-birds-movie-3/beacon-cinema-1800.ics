@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:074e9e7f4121bd831beadb06d0b637de5796412a@pushpin.city
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T230000Z
+DTEND:20261224T010000Z
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/the-angry-birds-movie-3/HO
+ 00001823
+URL:https://www.phoenixmovies.net/movies/the-angry-birds-movie-3/HO00001823
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5d3455e71679b714048ed96a79be3fd1321ea44@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T023500Z
+DTEND:20261220T043500Z
+SUMMARY:Minotaur
+LOCATION:Amherst Cinema\, 28 Amity St\, Amherst\, MA 01002
+DESCRIPTION:https://amherstcinema.org/films-and-events/minotaur
+URL:https://amherstcinema.org/films-and-events/minotaur
+END:VEVENT
+END:VCALENDAR

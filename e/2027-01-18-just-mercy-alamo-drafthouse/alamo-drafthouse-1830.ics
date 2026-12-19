@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abcf2b59590d6edbfa8820600971bf37dcc5fc19@pushpin.city
+DTSTAMP:20270118T000000Z
+DTSTART:20270118T233000Z
+DTEND:20270119T013000Z
+SUMMARY:Just Mercy
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/alamo-drafthouse-movie-book-
+ club-just-mercy
+URL:https://drafthouse.com/boston/show/alamo-drafthouse-movie-book-club-jus
+ t-mercy
+END:VEVENT
+END:VCALENDAR

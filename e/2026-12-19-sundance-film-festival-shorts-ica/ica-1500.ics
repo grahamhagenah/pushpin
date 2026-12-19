@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5066d181f02b9905cba8dd5a53a05633d4995fda@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Sundance Film Festival Shorts
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:https://www.icaboston.org/events/sundance-film-festival-shorts-
+ 2026/
+URL:https://www.icaboston.org/events/sundance-film-festival-shorts-2026/
+END:VEVENT
+END:VCALENDAR

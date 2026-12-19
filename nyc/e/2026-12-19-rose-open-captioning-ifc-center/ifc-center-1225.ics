@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12a15b73b698989a4683efb35515a2d9a00ea466@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T172500Z
+DTEND:20261219T192500Z
+SUMMARY:Rose (Open Captioning)
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/rose-open-captioning/
+URL:https://www.ifccenter.com/films/rose-open-captioning/
+END:VEVENT
+END:VCALENDAR

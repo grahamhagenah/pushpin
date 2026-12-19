@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6636b92fa44e7c1fdc769e02f13f1055b59e4c8@pushpin.city
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T191500Z
+DTEND:20261223T211500Z
+SUMMARY:The Further Mis-Adventures of Cliff Booth
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/33b625ff-
+ ab43-5796-8319-a0debaf1cf51
+URL:https://booking.landmarktheatres.com/launch/ticketing/33b625ff-ab43-579
+ 6-8319-a0debaf1cf51
+END:VEVENT
+END:VCALENDAR

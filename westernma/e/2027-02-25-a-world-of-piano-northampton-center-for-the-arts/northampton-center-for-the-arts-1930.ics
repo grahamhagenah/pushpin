@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:630dbafffb05dfbd880c4975f2a5d84a6a619bb0@pushpin.city
+DTSTAMP:20270225T000000Z
+DTSTART:20270226T003000Z
+DTEND:20270226T023000Z
+SUMMARY:A World of Piano
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/jazz-piano-2027
+URL:https://www.nohoarts.org/jazz-piano-2027
+END:VEVENT
+END:VCALENDAR

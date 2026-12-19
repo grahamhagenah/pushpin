@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c0510887914a65d53254d79948111fec1968a79e@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T230000Z
+DTEND:20270106T010000Z
+SUMMARY:Western Mass Craft Club
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/western-mass-craft-club
+URL:https://www.newcitybrewery.com/events-1/western-mass-craft-club
+END:VEVENT
+END:VCALENDAR

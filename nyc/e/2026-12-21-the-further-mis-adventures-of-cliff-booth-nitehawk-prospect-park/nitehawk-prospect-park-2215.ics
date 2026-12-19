@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e39ab51a2b8bdd2b8c600513f57b44dd6184fc82@pushpin.city
+DTSTAMP:20261221T000000Z
+DTSTART:20261222T031500Z
+DTEND:20261222T051500Z
+SUMMARY:The Further Mis-Adventures of Cliff Booth
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/the-further-mis-
+ adventures-of-cliff-booth/
+URL:https://nitehawkcinema.com/prospectpark/movies/the-further-mis-adventur
+ es-of-cliff-booth/
+END:VEVENT
+END:VCALENDAR

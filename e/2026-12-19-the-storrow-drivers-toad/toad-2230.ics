@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:672b86c4605b8aa0a953750fae15b6c3bb88a32f@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:The Storrow Drivers
+LOCATION:Toad\, 1912 Massachusetts Ave\, Cambridge\, MA 02140
+DESCRIPTION:https://www.mccarthystoad.com/calendar
+URL:https://www.mccarthystoad.com/calendar
+END:VEVENT
+END:VCALENDAR

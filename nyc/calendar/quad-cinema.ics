@@ -1,0 +1,452 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Quad Cinema
+X-WR-CALDESC:What’s coming up at Quad Cinema\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:777fedabd1f78b463d8dfa24a6aa54e6b8ce676d@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T174500Z
+DTEND:20261219T194500Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:45pm\, 2:45pm\, 5pm\, 7pm\, 9:15pm\nhttps://quadcinem
+ a.com/film/magic-hour/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:73405c0c15bd1408371aaf59f04324acdba8e3c8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T175000Z
+DTEND:20261219T195000Z
+SUMMARY:Straight Circle
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/straight-circle/\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/straight-circle/
+END:VEVENT
+BEGIN:VEVENT
+UID:2f221ace81f9f8b4f76a1b438a68f3ed99c172c0@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T175500Z
+DTEND:20261219T195500Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:55pm\, 6:10pm\, 9pm\nhttps://quadcinema.com/film/mino
+ taur/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:19c22e4c52713459faa07d21bfba681c4cfdebee@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T184000Z
+DTEND:20261219T204000Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:40pm\, 5:05pm\, 8:30pm\nhttps://quadcinema.com/film/yo
+ u-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:e70fc3bccda5521ecc279c1364f68ebc7560acd7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T200500Z
+DTEND:20261219T220500Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 3:05pm\, 6pm\nhttps://quadcinema.com/film/fjord/\nFrom P
+ ushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:e5b6b14f482f5882898b5cd4bf13574b2caf2e20@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T204500Z
+DTEND:20261219T224500Z
+SUMMARY:Jane Elliott Against the World
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/jane-elliot-against-the-world/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/jane-elliot-against-the-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:0c7ab0398696a081f342c43f55a2feaa593a0e95@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T024500Z
+DTEND:20261220T044500Z
+SUMMARY:The Rocky Horror Picture Show: Live Shadow Cast
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:The Rocky Horror Picture Show\nhttps://quadcinema.com/film/the-
+ rocky-horror-picture-show-shadowcast/\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://quadcinema.com/film/the-rocky-horror-picture-show-shadowcast/
+END:VEVENT
+BEGIN:VEVENT
+UID:1be0fb5de149a59fa298941104004e19c669be67@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T175500Z
+DTEND:20261220T195500Z
+SUMMARY:Straight Circle
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/straight-circle/\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/straight-circle/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e45ca55b318ea488c2c47ba4144d0b73b8a91c5@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T180500Z
+DTEND:20261220T200500Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:05pm\, 4pm\, 7pm\nhttps://quadcinema.com/film/minotaur
+ /\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:9357086c216c899f4926655e1cf328767ebafc68@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T181500Z
+DTEND:20261220T201500Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:15pm\, 3:30pm\, 5:30pm\, 7:30pm\nhttps://quadcinema.co
+ m/film/magic-hour/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:12ea5e67f192723699c66180eb28f3e2248554de@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T182500Z
+DTEND:20261220T202500Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:25pm\, 6:45pm\nhttps://quadcinema.com/film/fjord/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:380837fdcb3fae42d11e59e39380a4712d6c5a52@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T201000Z
+DTEND:20261220T221000Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 3:10pm\, 6:30pm\nhttps://quadcinema.com/film/you-can-see
+ -everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a2bac2a75dde959937b912546fece02bca4c6ca@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T212000Z
+DTEND:20261220T232000Z
+SUMMARY:Jane Elliott Against the World
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/jane-elliot-against-the-world/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/jane-elliot-against-the-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a6c99ca38555caca428e46bca93e04c60d019c9@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T181000Z
+DTEND:20261221T201000Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:10pm\, 3:10pm\, 5:10pm\, 7:20pm\nhttps://quadcinema.co
+ m/film/magic-hour/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:b99c61548d4265d9ac62538359078fe1bb4ea984@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T182000Z
+DTEND:20261221T202000Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 7pm\nhttps://quadcinema.com/film/minot
+ aur/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:bf26508e9ce17bd18d0408acb58bc32ab686e798@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T183000Z
+DTEND:20261221T203000Z
+SUMMARY:Jane Elliott Against the World
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/jane-elliot-against-the-world/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/jane-elliot-against-the-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:85d4d1716c8d5217251e054dc51a44fa1c177ec0@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T184000Z
+DTEND:20261221T204000Z
+SUMMARY:Straight Circle
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/straight-circle/\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/straight-circle/
+END:VEVENT
+BEGIN:VEVENT
+UID:5e08eb1c7e7886723ed408f01f02503d3da7f8fb@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T203500Z
+DTEND:20261221T223500Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/fjord/\nFrom Pushpin NYC: https://p
+ ushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:5be4ac4529cc44e6fbd27eda3f238d7148c9889a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T205500Z
+DTEND:20261221T225500Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 3:55pm\, 6:30pm\nhttps://quadcinema.com/film/you-can-see
+ -everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:035f622d898636fc7e9df42611baefd28690ab78@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T001000Z
+DTEND:20261222T021000Z
+SUMMARY:A Clockwork Orange
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Merry X-mas\nhttps://quadcinema.com/film/a-clockwork-orange/\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/a-clockwork-orange/
+END:VEVENT
+BEGIN:VEVENT
+UID:47cdbe31b5e366cd86e14abf90a0236b55abaf23@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T181000Z
+DTEND:20261222T201000Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:10pm\, 3:10pm\, 5:10pm\, 7:20pm\nhttps://quadcinema.co
+ m/film/magic-hour/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:3605b72ded6295abac4ab888f470a569dc231fb0@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T182000Z
+DTEND:20261222T202000Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 7pm\nhttps://quadcinema.com/film/minot
+ aur/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:124832d3d3da53fae43c6092d63ab60a31939672@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T183000Z
+DTEND:20261222T203000Z
+SUMMARY:Jane Elliott Against the World
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/jane-elliot-against-the-world/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/jane-elliot-against-the-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:1bc65544df15ecc3389a8e0e3148b45c692c7b81@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T184000Z
+DTEND:20261222T204000Z
+SUMMARY:Straight Circle
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/straight-circle/\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/straight-circle/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c616cf8c400c642c1d64b37bbfd551d945ebd32@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T203500Z
+DTEND:20261222T223500Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/fjord/\nFrom Pushpin NYC: https://p
+ ushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:064336a7cccd85911af6a9851df65e0a72c7b795@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T205500Z
+DTEND:20261222T225500Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 3:55pm\, 6:30pm\nhttps://quadcinema.com/film/you-can-see
+ -everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:7bbbf30039a42942847ac381cfa4fade2dfd0610@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T001000Z
+DTEND:20261223T021000Z
+SUMMARY:A Clockwork Orange
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Merry X-mas\nhttps://quadcinema.com/film/a-clockwork-orange/\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/a-clockwork-orange/
+END:VEVENT
+BEGIN:VEVENT
+UID:1a36bd50d3252f387faa05147eddef67ec89dcb8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T181000Z
+DTEND:20261223T201000Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:10pm\, 3:10pm\, 5:10pm\, 7:20pm\nhttps://quadcinema.co
+ m/film/magic-hour/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:9801a25ccaf1bbf43f30eff802d87ba6cfb5eacd@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T182000Z
+DTEND:20261223T202000Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 7pm\nhttps://quadcinema.com/film/minot
+ aur/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e1fc48a989abdf8cc08be0e4b60dc9d234056bb@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T183000Z
+DTEND:20261223T203000Z
+SUMMARY:Jane Elliott Against the World
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/jane-elliot-against-the-world/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/jane-elliot-against-the-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:94b0d6a93e3df897207ef2408bcec80e0404e698@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T184000Z
+DTEND:20261223T204000Z
+SUMMARY:Straight Circle
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/straight-circle/\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/straight-circle/
+END:VEVENT
+BEGIN:VEVENT
+UID:9841357bbd867399ffae0d1e760aa992535851f5@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T203500Z
+DTEND:20261223T223500Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/fjord/\nFrom Pushpin NYC: https://p
+ ushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:397a615cd64f1638f9f064470dedcc9a049a9f45@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T205500Z
+DTEND:20261223T225500Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 3:55pm\, 6:30pm\nhttps://quadcinema.com/film/you-can-see
+ -everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc847073d9957cf76cbc7a5b49aefd5d5455ae3a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T001000Z
+DTEND:20261224T021000Z
+SUMMARY:A Clockwork Orange
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Merry X-mas\nhttps://quadcinema.com/film/a-clockwork-orange/\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/a-clockwork-orange/
+END:VEVENT
+BEGIN:VEVENT
+UID:6dfc0b45a50378e0162cbdeb922455b341a457f6@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T175500Z
+DTEND:20261224T195500Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:55pm\, 2:55pm\, 4:55pm\, 7pm\nhttps://quadcinema.com/
+ film/magic-hour/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:87ee5be88a5a4460576239db6c7cecc5a373edc7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T180000Z
+DTEND:20261224T200000Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1pm\, 3:50pm\, 6:40pm\nhttps://quadcinema.com/film/minot
+ aur/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d50685151ec3a3b6cd1ac92de246da7f4563bf3@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T181000Z
+DTEND:20261224T201000Z
+SUMMARY:Jane Elliott Against the World
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/jane-elliot-against-the-world/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/jane-elliot-against-the-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:7fafd30a575ab513f2acd7cee843aa4f737d0d43@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T181500Z
+DTEND:20261224T201500Z
+SUMMARY:Straight Circle
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/straight-circle/\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/straight-circle/
+END:VEVENT
+BEGIN:VEVENT
+UID:e978131d72dceb66ad071c36fcaf21df5249ef09@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T201500Z
+DTEND:20261224T221500Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 3:15pm\, 6:50pm\nhttps://quadcinema.com/film/fjord/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:6d0b08c54e1272a02e67de9195bcf2476ee7e098@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T203500Z
+DTEND:20261224T223500Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 3:35pm\, 6:15pm\nhttps://quadcinema.com/film/you-can-see
+ -everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+END:VCALENDAR

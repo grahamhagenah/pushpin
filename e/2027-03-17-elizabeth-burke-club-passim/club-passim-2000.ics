@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f464d7c9a0e1f9e15483a786503d79e012d71301@pushpin.city
+DTSTAMP:20270317T000000Z
+DTSTART:20270318T000000Z
+DTEND:20270318T020000Z
+SUMMARY:Elizabeth Burke
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/elizabeth-burke/
+URL:https://www.passim.org/live-music/events/elizabeth-burke/
+END:VEVENT
+END:VCALENDAR

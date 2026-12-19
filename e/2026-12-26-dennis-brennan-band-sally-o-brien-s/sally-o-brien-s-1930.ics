@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77cc282f425c4ee56db580f6a59aa6b2586dab8f@pushpin.city
+DTSTAMP:20261226T000000Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
+SUMMARY:Dennis Brennan Band
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

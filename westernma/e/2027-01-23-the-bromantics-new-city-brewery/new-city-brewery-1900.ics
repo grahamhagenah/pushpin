@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f406d51c4f42cea4fef1d19e5d10a0c057583599@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+SUMMARY:The Bromantics
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/the-bromantics
+URL:https://www.newcitybrewery.com/events-1/the-bromantics
+END:VEVENT
+END:VCALENDAR

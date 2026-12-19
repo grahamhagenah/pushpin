@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5acce6d36518cb4f2c41577309d68050e7c8fe76@pushpin.city
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T230000Z
+DTEND:20270115T010000Z
+SUMMARY:Behind the Curtain : Antigone des supermarchés
+LOCATION:French Library\, 53 Marlborough St\, Boston\, MA 02116
+DESCRIPTION:https://frenchlibrary.org/events/antigone-des-supermarches-that
+ er-2027/
+URL:https://frenchlibrary.org/events/antigone-des-supermarches-thater-2027/
+END:VEVENT
+END:VCALENDAR

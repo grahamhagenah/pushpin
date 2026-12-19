@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f45dc25108a604787a20153e47d29f95a01cdb4a@pushpin.city
+DTSTAMP:20270116T000000Z
+DTSTART:20270117T014500Z
+DTEND:20270117T034500Z
+SUMMARY:Tale of Cinema
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01
+URL:https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01
+END:VEVENT
+END:VCALENDAR

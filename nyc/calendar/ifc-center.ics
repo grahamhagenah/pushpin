@@ -1,0 +1,883 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · IFC Center
+X-WR-CALDESC:What’s coming up at IFC Center\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:85cc9de3d97da179760b1d246a4a5a0fa2dbb2f8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T153000Z
+DTEND:20261219T173000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:30am\, 1:15pm\, 4pm\, 6:45pm\, 9:30pm\nhttps://www.if
+ ccenter.com/films/its-a-wonderful-life/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:5fcc8b3a97eb717dc3f50fbeb35d74b0962040d1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T153500Z
+DTEND:20261219T173500Z
+SUMMARY:The Muppet Christmas Carol
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-muppet-christmas-carol/\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-muppet-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:fcbabee196af728664b1884652bb713e138e8e28@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T154000Z
+DTEND:20261219T174000Z
+SUMMARY:Rose
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:40am\, 2:40pm\, 4:55pm\, 7:15pm\, 9:40pm\nhttps://www
+ .ifccenter.com/films/rose/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/rose/
+END:VEVENT
+BEGIN:VEVENT
+UID:c18cd9ad2fd82839aa9ae6762cd6f9553a915d39@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T154500Z
+DTEND:20261219T174500Z
+SUMMARY:Possible Love
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/possible-love/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/possible-love/
+END:VEVENT
+BEGIN:VEVENT
+UID:499ce699d2a40315e54f2ceab3d458263dd0df9b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T155000Z
+DTEND:20261219T175000Z
+SUMMARY:Let's Keep This Conversation to a Minimum
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/lets-keep-this-conversation-to-
+ a-minimum/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/lets-keep-this-conversation-to-a-minimu
+ m/
+END:VEVENT
+BEGIN:VEVENT
+UID:a931477370b5ae34377a3412515e787478494ecb@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T163000Z
+DTEND:20261219T183000Z
+SUMMARY:La Gradiva
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 6pm\, 9:15pm\nhttps://www.ifccenter.c
+ om/films/la-gradiva/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/la-gradiva/
+END:VEVENT
+BEGIN:VEVENT
+UID:adeac90f367430a559aa9e8785f9726fa673b9cb@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T172500Z
+DTEND:20261219T192500Z
+SUMMARY:Rose (Open Captioning)
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/rose-open-captioning/\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/rose-open-captioning/
+END:VEVENT
+BEGIN:VEVENT
+UID:8fcc5a0dd938320b05eb32c078604766c445f5bb@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T173500Z
+DTEND:20261219T193500Z
+SUMMARY:Naza
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/naza/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/naza/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ede6876f7e8cc6b36def0bbf0a9e1a3de14125a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T191000Z
+DTEND:20261219T211000Z
+SUMMARY:The Devils
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:10pm\, 7:10pm\, 9:45pm\nhttps://www.ifccenter.com/film
+ s/the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:66beb193842606703c5c2f1b3cb5710e1749f4a4@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T193500Z
+DTEND:20261219T213500Z
+SUMMARY:Nuisance Bear
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:35pm\, 9:35pm\nhttps://www.ifccenter.com/films/nuisanc
+ e-bear/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/nuisance-bear/
+END:VEVENT
+BEGIN:VEVENT
+UID:df0772edebd97167fab6a633a19616e49a977cf4@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T214000Z
+DTEND:20261219T234000Z
+SUMMARY:Josephine
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/josephine/\nFrom Pushpin NYC: h
+ ttps://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/josephine/
+END:VEVENT
+BEGIN:VEVENT
+UID:5191d741db22a984875ef26fcc1e443b04eede15@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T214500Z
+DTEND:20261219T234500Z
+SUMMARY:The History of Concrete
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 4:45pm\, 7:20pm\nhttps://www.ifccenter.com/films/the-his
+ tory-of-concrete/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-history-of-concrete/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb2424315d90188e60b38cd11594693531b33097@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T044000Z
+DTEND:20261220T064000Z
+SUMMARY:Sorcerer
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/sorcerer/\nFrom Pushpin NYC: ht
+ tps://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/sorcerer/
+END:VEVENT
+BEGIN:VEVENT
+UID:05affff7fdf6818dadd5e932dde3cf261346f6fc@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T044500Z
+DTEND:20261220T064500Z
+SUMMARY:Tokyo Godfathers
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/tokyo-godfathers/\nFrom Pushpin
+  NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/tokyo-godfathers/
+END:VEVENT
+BEGIN:VEVENT
+UID:180e01d9e49cdf22b37eb2cf6cff5a4a19989b1e@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T045000Z
+DTEND:20261220T065000Z
+SUMMARY:Black Christmas
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/black-christmas/\nFrom Pushpin 
+ NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/black-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:376bb262f79ae9f439ffca566f62ae1fbbeea9fb@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T045500Z
+DTEND:20261220T065500Z
+SUMMARY:High School High
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/high-school-high/\nFrom Pushpin
+  NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/high-school-high/
+END:VEVENT
+BEGIN:VEVENT
+UID:251089ca678630b1ee42d38898f7e8a44bba5dae@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T045900Z
+DTEND:20261220T065900Z
+SUMMARY:The Thing
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-thing-2/\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-thing-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:8566e573fc7bb5a5906ee10946bfe9ec6e3b3656@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:30am\, 1:20pm\, 4:10pm\, 7pm\, 9:45pm\nhttps://www.if
+ ccenter.com/films/its-a-wonderful-life/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:8303925da9d01e54055c34557c1bfa3a55fe8ec7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T153500Z
+DTEND:20261220T173500Z
+SUMMARY:The Muppet Christmas Carol
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-muppet-christmas-carol/\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-muppet-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:dead9d6067b60d363aa6b2c5d97c43b7f0ae4e6a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T154000Z
+DTEND:20261220T174000Z
+SUMMARY:Rose
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:40am\, 12:25pm\, 2:40pm\, 4:55pm\, 9:40pm\nhttps://ww
+ w.ifccenter.com/films/rose/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/rose/
+END:VEVENT
+BEGIN:VEVENT
+UID:41c0ae6c8a484bef7e17f42282014a83a1180f8a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T154500Z
+DTEND:20261220T174500Z
+SUMMARY:Possible Love
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/possible-love/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/possible-love/
+END:VEVENT
+BEGIN:VEVENT
+UID:797a0f372604b7e4f31a3eb91b8ee61217238f90@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T155000Z
+DTEND:20261220T175000Z
+SUMMARY:Let's Keep This Conversation to a Minimum
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/lets-keep-this-conversation-to-
+ a-minimum/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/lets-keep-this-conversation-to-a-minimu
+ m/
+END:VEVENT
+BEGIN:VEVENT
+UID:ff13be73f9a6fe1c59635a18174726b333f97d46@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:La Gradiva
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 6pm\, 9:15pm\nhttps://www.ifccenter.c
+ om/films/la-gradiva/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/la-gradiva/
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb0c22ddde176f719bc910e4d017967a373ec94@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T173500Z
+DTEND:20261220T193500Z
+SUMMARY:Naza
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/naza/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/naza/
+END:VEVENT
+BEGIN:VEVENT
+UID:43cfc337e219b145c23927f319c5e6a86b7bbd78@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T191000Z
+DTEND:20261220T211000Z
+SUMMARY:The Devils
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:10pm\, 7:10pm\, 9:50pm\nhttps://www.ifccenter.com/film
+ s/the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:35b0caf3b4a20b2f7716dbd2657cbbde30253972@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T193500Z
+DTEND:20261220T213500Z
+SUMMARY:Nuisance Bear
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:35pm\, 9:35pm\nhttps://www.ifccenter.com/films/nuisanc
+ e-bear/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/nuisance-bear/
+END:VEVENT
+BEGIN:VEVENT
+UID:5ac2d6724b515562f56771e7817158208b6a3b61@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T214000Z
+DTEND:20261220T234000Z
+SUMMARY:Josephine
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/josephine/\nFrom Pushpin NYC: h
+ ttps://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/josephine/
+END:VEVENT
+BEGIN:VEVENT
+UID:e30ad98bde6ac186790691280a5518fb28cdf39e@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T214500Z
+DTEND:20261220T234500Z
+SUMMARY:The History of Concrete
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 4:45pm\, 7:20pm\nhttps://www.ifccenter.com/films/the-his
+ tory-of-concrete/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-history-of-concrete/
+END:VEVENT
+BEGIN:VEVENT
+UID:8949fe7305fbf2710fdd2b5549b0c433d2db2bd1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T001500Z
+DTEND:20261221T021500Z
+SUMMARY:Rose (Open Captioning)
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/rose-open-captioning/\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/rose-open-captioning/
+END:VEVENT
+BEGIN:VEVENT
+UID:ae837c90f5947031d70b045611a4c304e3c73105@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T153000Z
+DTEND:20261221T173000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:30am\, 1:20pm\, 4:10pm\, 7pm\, 9:45pm\nhttps://www.if
+ ccenter.com/films/its-a-wonderful-life/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb29f47fa1920db3e274844a269e06714060fc4@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T153500Z
+DTEND:20261221T173500Z
+SUMMARY:The Muppet Christmas Carol
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-muppet-christmas-carol/\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-muppet-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:dd2f2f9703b235d872bd29dd82db07aca247b751@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T154000Z
+DTEND:20261221T174000Z
+SUMMARY:Rose
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:40am\, 2:40pm\, 4:55pm\, 7:15pm\nhttps://www.ifccente
+ r.com/films/rose/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/rose/
+END:VEVENT
+BEGIN:VEVENT
+UID:942ebe09f05272447327868e70ab12178b4d9886@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T154500Z
+DTEND:20261221T174500Z
+SUMMARY:Possible Love
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/possible-love/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/possible-love/
+END:VEVENT
+BEGIN:VEVENT
+UID:067e72e61a827ab25f6f736a7bc339faaf21f6c7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T155000Z
+DTEND:20261221T175000Z
+SUMMARY:Let's Keep This Conversation to a Minimum
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/lets-keep-this-conversation-to-
+ a-minimum/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/lets-keep-this-conversation-to-a-minimu
+ m/
+END:VEVENT
+BEGIN:VEVENT
+UID:64fef9b3d426a7ba5bd6cb6c95568dc1cf2c9d97@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T163000Z
+DTEND:20261221T183000Z
+SUMMARY:La Gradiva
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 6pm\, 9:25pm\nhttps://www.ifccenter.c
+ om/films/la-gradiva/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/la-gradiva/
+END:VEVENT
+BEGIN:VEVENT
+UID:77a60aa57e864e112a3e8adc7501e3d5e83be880@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T172500Z
+DTEND:20261221T192500Z
+SUMMARY:Rose (Open Captioning)
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/rose-open-captioning/\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/rose-open-captioning/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0994247ff5286c5ccb7181f6e69a79fcc9aae9d@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T173500Z
+DTEND:20261221T193500Z
+SUMMARY:Naza
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/naza/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/naza/
+END:VEVENT
+BEGIN:VEVENT
+UID:1ae8d02d7ac84984b2bbd36604b896e6fde29686@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T191000Z
+DTEND:20261221T211000Z
+SUMMARY:The Devils
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:10pm\, 7:10pm\, 9:50pm\nhttps://www.ifccenter.com/film
+ s/the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:25f753d5fe39caefea84d97ff6fb96ebae60457d@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T193500Z
+DTEND:20261221T213500Z
+SUMMARY:Nuisance Bear
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:35pm\, 9:40pm\nhttps://www.ifccenter.com/films/nuisanc
+ e-bear/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/nuisance-bear/
+END:VEVENT
+BEGIN:VEVENT
+UID:d2964b9bd94f027740a0ff11dac7a99ea9c24d0b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T214000Z
+DTEND:20261221T234000Z
+SUMMARY:Josephine
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/josephine/\nFrom Pushpin NYC: h
+ ttps://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/josephine/
+END:VEVENT
+BEGIN:VEVENT
+UID:585da4fe31119d5621279de1612ba69489eef1ec@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T214500Z
+DTEND:20261221T234500Z
+SUMMARY:The History of Concrete
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 4:45pm\, 7:20pm\nhttps://www.ifccenter.com/films/the-his
+ tory-of-concrete/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-history-of-concrete/
+END:VEVENT
+BEGIN:VEVENT
+UID:1dbe87caf3159d85199b29d5ab290e0fbecccaa8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T023000Z
+DTEND:20261222T043000Z
+SUMMARY:Gremlins
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/gremlins/\nFrom Pushpin NYC: ht
+ tps://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/gremlins/
+END:VEVENT
+BEGIN:VEVENT
+UID:13ad41939659c01f06755cd83462c15259033861@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T153000Z
+DTEND:20261222T173000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:30am\, 1:20pm\, 4:10pm\, 7pm\, 9:45pm\nhttps://www.if
+ ccenter.com/films/its-a-wonderful-life/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f4995c42f67b53f575ec78408efa528810fb7c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T153500Z
+DTEND:20261222T173500Z
+SUMMARY:The Muppet Christmas Carol
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-muppet-christmas-carol/\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-muppet-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:2721aa36a4467ca4c92425de36964d030c3e302f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T154000Z
+DTEND:20261222T174000Z
+SUMMARY:Rose
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:40am\, 12:25pm\, 2:40pm\, 4:55pm\, 9:40pm\nhttps://ww
+ w.ifccenter.com/films/rose/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/rose/
+END:VEVENT
+BEGIN:VEVENT
+UID:43233216e0cbd5d066a40812fec0802367110aca@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T154500Z
+DTEND:20261222T174500Z
+SUMMARY:Possible Love
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/possible-love/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/possible-love/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4778e590b2b3edc04ab2ed54ef651adcf3e943@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T155000Z
+DTEND:20261222T175000Z
+SUMMARY:Let's Keep This Conversation to a Minimum
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/lets-keep-this-conversation-to-
+ a-minimum/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/lets-keep-this-conversation-to-a-minimu
+ m/
+END:VEVENT
+BEGIN:VEVENT
+UID:1d038417c71a5ec2e088bb171a5283dbee96e356@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T163000Z
+DTEND:20261222T183000Z
+SUMMARY:La Gradiva
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 6pm\, 9:15pm\nhttps://www.ifccenter.c
+ om/films/la-gradiva/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/la-gradiva/
+END:VEVENT
+BEGIN:VEVENT
+UID:9bce016e92b5187616ca66f0df787d8fc165ead5@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T173500Z
+DTEND:20261222T193500Z
+SUMMARY:Naza
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/naza/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/naza/
+END:VEVENT
+BEGIN:VEVENT
+UID:37b372b670ae5ee356cdfd1b0e20158c114d4933@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T191000Z
+DTEND:20261222T211000Z
+SUMMARY:The Devils
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:10pm\, 7:10pm\, 9:50pm\nhttps://www.ifccenter.com/film
+ s/the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:c407e309661f9febc37dce75ec141585a3397b67@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T193500Z
+DTEND:20261222T213500Z
+SUMMARY:Nuisance Bear
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:35pm\, 9:35pm\nhttps://www.ifccenter.com/films/nuisanc
+ e-bear/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/nuisance-bear/
+END:VEVENT
+BEGIN:VEVENT
+UID:ad665d49cc868d0ae9889b7139cb490ecf3817ac@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T214000Z
+DTEND:20261222T234000Z
+SUMMARY:Josephine
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/josephine/\nFrom Pushpin NYC: h
+ ttps://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/josephine/
+END:VEVENT
+BEGIN:VEVENT
+UID:7b31e089a04b625d18d35dbdc772ceeae5821104@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T214500Z
+DTEND:20261222T234500Z
+SUMMARY:The History of Concrete
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 4:45pm\, 7:20pm\nhttps://www.ifccenter.com/films/the-his
+ tory-of-concrete/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-history-of-concrete/
+END:VEVENT
+BEGIN:VEVENT
+UID:aff7b7c9dc9d165c14bc5c170b5181e86d90ec9b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T001500Z
+DTEND:20261223T021500Z
+SUMMARY:Rose (Open Captioning)
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/rose-open-captioning/\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/rose-open-captioning/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0fba6461c09368945e40a8504f035ad18bf151e@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T153000Z
+DTEND:20261223T173000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:30am\, 1:20pm\, 4:10pm\, 7pm\, 9:45pm\nhttps://www.if
+ ccenter.com/films/its-a-wonderful-life/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:683c5348927bec0e6f354ca102c96caf486e03a2@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T153500Z
+DTEND:20261223T173500Z
+SUMMARY:The Muppet Christmas Carol
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-muppet-christmas-carol/\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-muppet-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:8304e88b77794b5e67778e4682901c3a17bee058@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T154000Z
+DTEND:20261223T174000Z
+SUMMARY:Rose
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:40am\, 12:25pm\, 2:40pm\, 4:55pm\, 7:15pm\, 9:40pm\nh
+ ttps://www.ifccenter.com/films/rose/\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://www.ifccenter.com/films/rose/
+END:VEVENT
+BEGIN:VEVENT
+UID:59b0c11f191a0fdd342b08c074f76a402cc016d7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T154500Z
+DTEND:20261223T174500Z
+SUMMARY:Possible Love
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/possible-love/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/possible-love/
+END:VEVENT
+BEGIN:VEVENT
+UID:004a3a81a0574204af9026c5eb0c34506268e492@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T155000Z
+DTEND:20261223T175000Z
+SUMMARY:Let's Keep This Conversation to a Minimum
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/lets-keep-this-conversation-to-
+ a-minimum/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/lets-keep-this-conversation-to-a-minimu
+ m/
+END:VEVENT
+BEGIN:VEVENT
+UID:e613bca25f5cb0253dbd2105d2c2200ced8b7a53@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T163000Z
+DTEND:20261223T183000Z
+SUMMARY:La Gradiva
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 6pm\, 9:15pm\nhttps://www.ifccenter.c
+ om/films/la-gradiva/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/la-gradiva/
+END:VEVENT
+BEGIN:VEVENT
+UID:bf3a35100370db23e4be765f9506c4eeeeb3ce66@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T173500Z
+DTEND:20261223T193500Z
+SUMMARY:Naza
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/naza/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/naza/
+END:VEVENT
+BEGIN:VEVENT
+UID:3d7c610ff9f41f6de054c1766e929071cadde8b5@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T191000Z
+DTEND:20261223T211000Z
+SUMMARY:The Devils
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:10pm\, 7:10pm\, 9:50pm\nhttps://www.ifccenter.com/film
+ s/the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:d16e436ccd130ba5c0396431ccae54214c660085@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T193500Z
+DTEND:20261223T213500Z
+SUMMARY:Nuisance Bear
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:35pm\, 9:35pm\nhttps://www.ifccenter.com/films/nuisanc
+ e-bear/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/nuisance-bear/
+END:VEVENT
+BEGIN:VEVENT
+UID:009fa226e023fdeb2849d03fad403f9534b226c8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T214000Z
+DTEND:20261223T234000Z
+SUMMARY:Josephine
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/josephine/\nFrom Pushpin NYC: h
+ ttps://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/josephine/
+END:VEVENT
+BEGIN:VEVENT
+UID:8519f015a4ad130883dd690dc79be66b0830c392@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T214500Z
+DTEND:20261223T234500Z
+SUMMARY:The History of Concrete
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 4:45pm\, 7:20pm\nhttps://www.ifccenter.com/films/the-his
+ tory-of-concrete/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-history-of-concrete/
+END:VEVENT
+BEGIN:VEVENT
+UID:29c40accd71f74ab63297bab20c6e19eb1a8a8c3@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T153000Z
+DTEND:20261224T173000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:30am\, 1:20pm\, 4:10pm\, 7pm\, 9:45pm\nhttps://www.if
+ ccenter.com/films/its-a-wonderful-life/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:e4d5f244d94a753a0eb2b7f876625c0483e28a52@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T153500Z
+DTEND:20261224T173500Z
+SUMMARY:The Muppet Christmas Carol
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/the-muppet-christmas-carol/\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-muppet-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:eb197f7757024dbfece17290f09d61479ebd1716@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T154000Z
+DTEND:20261224T174000Z
+SUMMARY:Rose
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 10:40am\, 12:25pm\, 2:40pm\, 4:55pm\, 7:15pm\, 9:40pm\nh
+ ttps://www.ifccenter.com/films/rose/\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://www.ifccenter.com/films/rose/
+END:VEVENT
+BEGIN:VEVENT
+UID:9529ec471a099f0a9ff66fa53c786dfa6968d788@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T154500Z
+DTEND:20261224T174500Z
+SUMMARY:Possible Love
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/possible-love/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/possible-love/
+END:VEVENT
+BEGIN:VEVENT
+UID:04bdc2edb9da82f14701adc4d2f6d2a0fadba854@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T155000Z
+DTEND:20261224T175000Z
+SUMMARY:Let's Keep This Conversation to a Minimum
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/lets-keep-this-conversation-to-
+ a-minimum/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/lets-keep-this-conversation-to-a-minimu
+ m/
+END:VEVENT
+BEGIN:VEVENT
+UID:6b277437353fbaf37615a77692c58a6fe0baa2de@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T163000Z
+DTEND:20261224T183000Z
+SUMMARY:La Gradiva
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 6pm\, 9:15pm\nhttps://www.ifccenter.c
+ om/films/la-gradiva/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/la-gradiva/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c8e8e1e7f269a888d684ad1e2c164a535edb848@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T173500Z
+DTEND:20261224T193500Z
+SUMMARY:Naza
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/naza/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/naza/
+END:VEVENT
+BEGIN:VEVENT
+UID:50f0cd0510b20da4bd093a0dc6a7613e9024d92e@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T191000Z
+DTEND:20261224T211000Z
+SUMMARY:The Devils
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:10pm\, 7:10pm\, 9:35pm\nhttps://www.ifccenter.com/film
+ s/the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c9f379d8e9af484125371e47e2d4c3435bfe6cd@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T193500Z
+DTEND:20261224T213500Z
+SUMMARY:Nuisance Bear
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 2:35pm\, 9:25pm\nhttps://www.ifccenter.com/films/nuisanc
+ e-bear/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/nuisance-bear/
+END:VEVENT
+BEGIN:VEVENT
+UID:80eed61a239659dfd1fe87e4032cb11dbb2ca538@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T214000Z
+DTEND:20261224T234000Z
+SUMMARY:Josephine
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/josephine/\nFrom Pushpin NYC: h
+ ttps://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/josephine/
+END:VEVENT
+BEGIN:VEVENT
+UID:309d2adad2235ea4d1d724efafd9ac87c0e9f583@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T214500Z
+DTEND:20261224T234500Z
+SUMMARY:The History of Concrete
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 4:45pm\, 7:20pm\nhttps://www.ifccenter.com/films/the-his
+ tory-of-concrete/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/the-history-of-concrete/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccef447a4a8222313488dfb877f09cdc3723d543@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261225T175000Z
+DTEND:20261225T195000Z
+SUMMARY:Coward
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 12:50pm\, 3:45pm\, 6:40pm\, 9:35pm\nhttps://www.ifccente
+ r.com/films/coward/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/coward/
+END:VEVENT
+BEGIN:VEVENT
+UID:16075d735a86bdd54c34c1dabf6c6d56713a374c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261225T182000Z
+DTEND:20261225T202000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 7pm\, 9:45pm\nhttps://www.ifccenter.co
+ m/films/its-a-wonderful-life/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.ifccenter.com/films/its-a-wonderful-life/
+END:VEVENT
+END:VCALENDAR

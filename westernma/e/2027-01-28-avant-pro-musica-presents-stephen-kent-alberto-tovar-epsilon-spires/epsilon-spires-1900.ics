@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d237a2260758712f799d3ca3d6b0edd329b65a2a@pushpin.city
+DTSTAMP:20270128T000000Z
+DTSTART:20270129T000000Z
+DTEND:20270129T020000Z
+SUMMARY:Avant Pro Musica Presents: Stephen Kent + Alberto Tovar
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:https://www.epsilonspires.org/event-info/avant-pro-musica-prese
+ nts-stephen-kent-alberto-tovar
+URL:https://www.epsilonspires.org/event-info/avant-pro-musica-presents-step
+ hen-kent-alberto-tovar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:33511d774d3a975275a0c983be6950da41feeff8@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T233000Z
+DTEND:20270118T013000Z
+SUMMARY:Anna Karenina (2012)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/sad-girl-cinema-club-anna-ka
+ renina-2012
+URL:https://drafthouse.com/boston/show/sad-girl-cinema-club-anna-karenina-2
+ 012
+END:VEVENT
+END:VCALENDAR

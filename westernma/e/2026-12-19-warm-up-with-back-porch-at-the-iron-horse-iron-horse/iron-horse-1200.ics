@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b4c788653b553d88194c7bdb17c7ae6dfdb2c8aa@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Warm Up With Back Porch at The Iron Horse
+LOCATION:Iron Horse\, 18 Center St\, Northampton\, MA 01060
+DESCRIPTION:https://www.ironhorse.org/shows
+URL:https://www.ironhorse.org/shows
+END:VEVENT
+END:VCALENDAR

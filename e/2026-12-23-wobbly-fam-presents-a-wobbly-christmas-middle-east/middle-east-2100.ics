@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77b600bc1f7f80fe667ad721f114af7d49c36983@pushpin.city
+DTSTAMP:20261223T000000Z
+DTSTART:20261224T020000Z
+DTEND:20261224T040000Z
+SUMMARY:Wobbly Fam Presents: A Wobbly Christmas
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/wobbly-fam-presents-a-wobbly-mi
+ ddle-east-zuzu-tickets/14725623?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/wobbly-fam-presents-a-wobbly-middle-eas
+ t-zuzu-tickets/14725623?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4891b2dc2be4d82adea62af275a1aa8999a0c7ee@pushpin.city
+DTSTAMP:20270307T000000Z
+DTSTART:20270307T193000Z
+DTEND:20270307T213000Z
+SUMMARY:Bitter Cane
+LOCATION:Mount Holyoke\, 1 Lower Lake Road\, South Hadley\, MA
+DESCRIPTION:https://events.mtholyoke.edu/event/bitter-cane
+URL:https://events.mtholyoke.edu/event/bitter-cane
+END:VEVENT
+END:VCALENDAR

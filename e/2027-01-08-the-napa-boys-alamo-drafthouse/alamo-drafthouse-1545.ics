@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b9b76c4420995652fdf29ecee825534fe8f0045f@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T204500Z
+DTEND:20270108T224500Z
+SUMMARY:The Napa Boys
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-napa-boys
+URL:https://drafthouse.com/boston/show/the-napa-boys
+END:VEVENT
+END:VCALENDAR

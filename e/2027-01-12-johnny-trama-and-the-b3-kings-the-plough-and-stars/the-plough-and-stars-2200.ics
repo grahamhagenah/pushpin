@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2a5dc33e95f6c85d879e8bd79b1832d53f5fb3cf@pushpin.city
+DTSTAMP:20270112T000000Z
+DTSTART:20270113T030000Z
+DTEND:20270113T050000Z
+SUMMARY:Johnny Trama and The B3 Kings
+LOCATION:The Plough and Stars\, 912 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+DESCRIPTION:https://calendar.ploughandstars.com/events/calendar
+URL:https://calendar.ploughandstars.com/events/calendar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b2ce0e81de27335735d268f58b3a4a68bdc66554@pushpin.city
+DTSTAMP:20261222T000000Z
+DTSTART:20261223T001000Z
+DTEND:20261223T021000Z
+SUMMARY:A Clockwork Orange
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/a-clockwork-orange/
+URL:https://quadcinema.com/film/a-clockwork-orange/
+END:VEVENT
+END:VCALENDAR

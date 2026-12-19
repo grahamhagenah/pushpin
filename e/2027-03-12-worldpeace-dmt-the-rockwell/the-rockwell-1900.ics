@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c66db984d56e5e364122bb5ca214e5dd3ce78149@pushpin.city
+DTSTAMP:20270312T000000Z
+DTSTART:20270313T000000Z
+DTEND:20270313T020000Z
+SUMMARY:Worldpeace DMT
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://therockwell.org/calendar/worldpeace-dmt/
+URL:https://therockwell.org/calendar/worldpeace-dmt/
+END:VEVENT
+END:VCALENDAR

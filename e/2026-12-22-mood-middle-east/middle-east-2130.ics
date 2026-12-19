@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5251770abc8524422fd8b09de6540c8128653818@pushpin.city
+DTSTAMP:20261222T000000Z
+DTSTART:20261223T023000Z
+DTEND:20261223T043000Z
+SUMMARY:Mood
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-t
+ ickets/14031624?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
+ 4031624?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

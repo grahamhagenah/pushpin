@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7babded35a372d0ffd4946337aa3b52bdf078fde@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T180000Z
+SUMMARY:Chinatown
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/chinatown/
+URL:https://nitehawkcinema.com/prospectpark/movies/chinatown/
+END:VEVENT
+END:VCALENDAR

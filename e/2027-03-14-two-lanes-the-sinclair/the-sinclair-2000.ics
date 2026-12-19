@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b1081ba26f5f4321ca723fa459fed312ad2e053d@pushpin.city
+DTSTAMP:20270314T000000Z
+DTSTART:20270315T000000Z
+DTEND:20270315T020000Z
+SUMMARY:Two Lanes
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1680070
+URL:https://www.sinclaircambridge.com/events/detail/1680070
+END:VEVENT
+END:VCALENDAR

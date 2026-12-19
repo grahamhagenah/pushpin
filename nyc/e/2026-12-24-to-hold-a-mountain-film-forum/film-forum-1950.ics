@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a24c494589dc487fe8af26ab9f9dfc7a6be3bd45@pushpin.city
+DTSTAMP:20261224T000000Z
+DTSTART:20261225T005000Z
+DTEND:20261225T025000Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/to-hold-a-mountain
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+END:VCALENDAR

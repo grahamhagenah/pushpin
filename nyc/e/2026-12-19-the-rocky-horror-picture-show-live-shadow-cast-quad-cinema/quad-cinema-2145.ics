@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0eb02ae221423a72b47e1e6a72cef363551d5207@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T024500Z
+DTEND:20261220T044500Z
+SUMMARY:The Rocky Horror Picture Show: Live Shadow Cast
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/the-rocky-horror-picture-show-shado
+ wcast/
+URL:https://quadcinema.com/film/the-rocky-horror-picture-show-shadowcast/
+END:VEVENT
+END:VCALENDAR

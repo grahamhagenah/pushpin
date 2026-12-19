@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e22a402061c8e3d91df1f60a13794a85c1b82139@pushpin.city
+DTSTAMP:20270129T000000Z
+DTSTART:20270129T233000Z
+DTEND:20270130T013000Z
+SUMMARY:Mike Verge\, Daydream
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1941
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1941
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f808bef0a4471e8b7a9ef95f606c8d510f91e956@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:London's National Theater in HD: The Misanthrope
+LOCATION:Mahaiwe\, 14 Castle Street\, Great Barrington\, MA
+DESCRIPTION:https://mahaiwe.org/event/londons-national-theater-in-hd-the-mi
+ santhrope/
+URL:https://mahaiwe.org/event/londons-national-theater-in-hd-the-misanthrop
+ e/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · BAM
+X-WR-CALDESC:What’s coming up at BAM\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:4793aa6fe57a63ce35443e564b503790143cac69@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Best of BAMkids Film Festival (Ages 9+)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:These gems\, for kids nine and up\, explore moments in which br
+ ave characters dazzle the world.\nhttps://www.bam.org/kids/2026/best-of-bk
+ ff9\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/kids/2026/best-of-bkff9
+END:VEVENT
+BEGIN:VEVENT
+UID:abc3be9ef848e4dd40e71028aa6f06fb604187f7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:All of a Sudden
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1pm\, 3:50pm\, 7:40pm\nAn unexpected friendship inspires
+  two women to challenge convention and fight for change.\nhttps://www.bam.
+ org/film/2026/all-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:fbffb555ac3df001ea68a9aa8eb34c48117d575c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Dune: Part Three
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1pm\, 4:15pm\, 7:30pm\nEmperor Paul Atreides (Timothée 
+ Chalamet) faces a growing threat to his rule.\nhttps://www.bam.org/film/20
+ 26/dune-part-three\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:ee242a4d087f9cbffc82eaee0ec6b0627bd8fd63@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Minotaur
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1pm\, 7:30pm\nA Russian executive’s life accelerates t
+ oward violence in the latest from Andrey Zvyagintsev.\nhttps://www.bam.org
+ /film/2026/minotaur\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:a48ee3f6eea5f1b186661294040578927408e928@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T181000Z
+DTEND:20261219T201000Z
+SUMMARY:Wild Horse Nine
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4:40pm\, 7:05pm\, 9:30pm\nTwo CIA agents wrestl
+ e with their dark pasts and present conspiracies on Easter Island.\nhttps:
+ //www.bam.org/film/2026/wild-horse-nine\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.bam.org/film/2026/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:f5a99db819d9bab986334530945ef0ca4b87cbd6@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T182000Z
+DTEND:20261219T202000Z
+SUMMARY:Club Kid
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:20pm\, 4pm\, 6:50pm\, 9:20pm\nA hard-partying NYC club
+  promoter discovers he has a 10-year-old son that he never knew about.\nht
+ tps://www.bam.org/film/2026/club-kid\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://www.bam.org/film/2026/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:73927409d875642d1153a28b95c6c9045068d72f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T183000Z
+DTEND:20261219T203000Z
+SUMMARY:Elsinore
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:30pm\, 6:45pm\nAndrew Scott (Sherlock) stars as Ian Ch
+ arleson in a story of courage\, art\, and mortality.\nhttps://www.bam.org/
+ film/2026/elsinore\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:ab8530b2f915deb6e6fca6eb8c0fbe1a1e138962@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:You Can See Everything
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tech founder Elizabeth Holmes invites Nathan Fielder to film he
+ r before she’s sent to prison.\nhttps://www.bam.org/film/2026/you-can-se
+ e-everything\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/you-can-see-everything
+END:VEVENT
+BEGIN:VEVENT
+UID:839b82a50a13b80442a2a605744cd3bb9e87c03a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T212000Z
+DTEND:20261219T232000Z
+SUMMARY:Paper Tiger
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:20pm\, 9:15pm\nJames Gray’s latest drama follows two
+  brothers whose bond is threatened by a dangerous scheme.\nhttps://www.bam
+ .org/film/2026/paper-tiger\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:964361527a9a35ce8ba4b1144687b3ad249db943@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:All of a Sudden
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1pm\, 3:50pm\, 7:40pm\nAn unexpected friendship inspires
+  two women to challenge convention and fight for change.\nhttps://www.bam.
+ org/film/2026/all-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:c0f7e513873df3892e40788dcad525e88e139d02@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:Dune: Part Three
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1pm\, 4:15pm\, 7:30pm\nEmperor Paul Atreides (Timothée 
+ Chalamet) faces a growing threat to his rule.\nhttps://www.bam.org/film/20
+ 26/dune-part-three\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:4deb5fa46aa9e845ef7694cddede7bbb07a72685@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:Minotaur
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1pm\, 7:30pm\nA Russian executive’s life accelerates t
+ oward violence in the latest from Andrey Zvyagintsev.\nhttps://www.bam.org
+ /film/2026/minotaur\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:1349ada3d745be27de80e946466e5bd1c119148f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T181000Z
+DTEND:20261220T201000Z
+SUMMARY:Wild Horse Nine
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4:40pm\, 7:05pm\, 9:30pm\nTwo CIA agents wrestl
+ e with their dark pasts and present conspiracies on Easter Island.\nhttps:
+ //www.bam.org/film/2026/wild-horse-nine\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://www.bam.org/film/2026/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:b37ad1d68d7bc93994dc7b3c6f52b3d93fa65453@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T182000Z
+DTEND:20261220T202000Z
+SUMMARY:Club Kid
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:20pm\, 4pm\, 6:50pm\, 9:20pm\nA hard-partying NYC club
+  promoter discovers he has a 10-year-old son that he never knew about.\nht
+ tps://www.bam.org/film/2026/club-kid\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://www.bam.org/film/2026/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:676f4fb087666a86d63e07d7db9143d3f1aa42bf@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T183000Z
+DTEND:20261220T203000Z
+SUMMARY:Elsinore
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:30pm\, 6:45pm\nAndrew Scott (Sherlock) stars as Ian Ch
+ arleson in a story of courage\, art\, and mortality.\nhttps://www.bam.org/
+ film/2026/elsinore\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:f2870a0768a13942df7eb0a78a2a4cd21210828a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T210000Z
+DTEND:20261220T230000Z
+SUMMARY:You Can See Everything
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tech founder Elizabeth Holmes invites Nathan Fielder to film he
+ r before she’s sent to prison.\nhttps://www.bam.org/film/2026/you-can-se
+ e-everything\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/you-can-see-everything
+END:VEVENT
+BEGIN:VEVENT
+UID:1643defb1b8bd377c69ae66bef2e603d8b968938@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T212000Z
+DTEND:20261220T232000Z
+SUMMARY:Paper Tiger
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:20pm\, 9:15pm\nJames Gray’s latest drama follows two
+  brothers whose bond is threatened by a dangerous scheme.\nhttps://www.bam
+ .org/film/2026/paper-tiger\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:2787688b296d4561632d868a51ed6f328a4e14f6@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T204500Z
+DTEND:20261221T224500Z
+SUMMARY:All of a Sudden
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 3:45pm\, 7:30pm\nAn unexpected friendship inspires two w
+ omen to challenge convention and fight for change.\nhttps://www.bam.org/fi
+ lm/2026/all-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:6ddbc7dee36fce105a3035b8b080176c82e8e3c9@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T204500Z
+DTEND:20261221T224500Z
+SUMMARY:You Can See Everything
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tech founder Elizabeth Holmes invites Nathan Fielder to film he
+ r before she’s sent to prison.\nhttps://www.bam.org/film/2026/you-can-se
+ e-everything\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/you-can-see-everything
+END:VEVENT
+BEGIN:VEVENT
+UID:249412c30149d07355b2056805efb51e48ce1540@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T210000Z
+DTEND:20261221T230000Z
+SUMMARY:Dune: Part Three
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4pm\, 7:15pm\nEmperor Paul Atreides (Timothée Chalamet)
+  faces a growing threat to his rule.\nhttps://www.bam.org/film/2026/dune-p
+ art-three\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:55d4f6b7583e0f6f8fc30d00dd8a32cb09d3d978@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T211000Z
+DTEND:20261221T231000Z
+SUMMARY:Wild Horse Nine
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:10pm\, 6:40pm\, 9:10pm\nTwo CIA agents wrestle with th
+ eir dark pasts and present conspiracies on Easter Island.\nhttps://www.bam
+ .org/film/2026/wild-horse-nine\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://www.bam.org/film/2026/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:26e55ab94b84e06c6bebd5a3a20bc59936ef4d6e@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T211500Z
+DTEND:20261221T231500Z
+SUMMARY:Club Kid
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:15pm\, 6:50pm\, 9:20pm\nA hard-partying NYC club promo
+ ter discovers he has a 10-year-old son that he never knew about.\nhttps://
+ www.bam.org/film/2026/club-kid\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://www.bam.org/film/2026/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:f3785b5234a20c60089842a1d39f1773e97c0803@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T212000Z
+DTEND:20261221T232000Z
+SUMMARY:Paper Tiger
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:20pm\, 9:15pm\nJames Gray’s latest drama follows two
+  brothers whose bond is threatened by a dangerous scheme.\nhttps://www.bam
+ .org/film/2026/paper-tiger\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:b179c7315062ded800da305f65f202bca57e30e6@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T234500Z
+DTEND:20261222T014500Z
+SUMMARY:Elsinore
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Andrew Scott (Sherlock) stars as Ian Charleson in a story of co
+ urage\, art\, and mortality.\nhttps://www.bam.org/film/2026/elsinore\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:027974323b124388630b7832e73e9b4ac392a6d8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T002000Z
+DTEND:20261222T022000Z
+SUMMARY:Minotaur
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:A Russian executive’s life accelerates toward violence in the
+  latest from Andrey Zvyagintsev.\nhttps://www.bam.org/film/2026/minotaur\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:3989403ec0b3cf89cf5ad144745a4049f825b302@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T204500Z
+DTEND:20261222T224500Z
+SUMMARY:All of a Sudden
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 3:45pm\, 7:30pm\nAn unexpected friendship inspires two w
+ omen to challenge convention and fight for change.\nhttps://www.bam.org/fi
+ lm/2026/all-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:a898f94996895be259c0211053a97d0c59b962d7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T204500Z
+DTEND:20261222T224500Z
+SUMMARY:You Can See Everything
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tech founder Elizabeth Holmes invites Nathan Fielder to film he
+ r before she’s sent to prison.\nhttps://www.bam.org/film/2026/you-can-se
+ e-everything\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/you-can-see-everything
+END:VEVENT
+BEGIN:VEVENT
+UID:532decdb8ed5e9315fa06b3e514e39846305cec5@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T210000Z
+DTEND:20261222T230000Z
+SUMMARY:Dune: Part Three
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4pm\, 7:15pm\nEmperor Paul Atreides (Timothée Chalamet)
+  faces a growing threat to his rule.\nhttps://www.bam.org/film/2026/dune-p
+ art-three\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:1d9210ab949507c5c8b65e6dcdf33e541fa50d4b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T211000Z
+DTEND:20261222T231000Z
+SUMMARY:Wild Horse Nine
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:10pm\, 6:40pm\, 9:10pm\nTwo CIA agents wrestle with th
+ eir dark pasts and present conspiracies on Easter Island.\nhttps://www.bam
+ .org/film/2026/wild-horse-nine\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://www.bam.org/film/2026/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:6fa1482012a13e989caab713552dbb67ce41effe@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T211500Z
+DTEND:20261222T231500Z
+SUMMARY:Club Kid
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:15pm\, 6:50pm\, 9:20pm\nA hard-partying NYC club promo
+ ter discovers he has a 10-year-old son that he never knew about.\nhttps://
+ www.bam.org/film/2026/club-kid\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://www.bam.org/film/2026/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:16d923c006bf68afe70b8892990f4ea46a3b6f83@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T212000Z
+DTEND:20261222T232000Z
+SUMMARY:Paper Tiger
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:20pm\, 9:15pm\nJames Gray’s latest drama follows two
+  brothers whose bond is threatened by a dangerous scheme.\nhttps://www.bam
+ .org/film/2026/paper-tiger\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:70aa9ef8c700e19356207da541b05576e46130ec@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T234500Z
+DTEND:20261223T014500Z
+SUMMARY:Elsinore
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Andrew Scott (Sherlock) stars as Ian Charleson in a story of co
+ urage\, art\, and mortality.\nhttps://www.bam.org/film/2026/elsinore\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:539ea30a15202dbbb02f4f92c50231ad9423e9e1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T002000Z
+DTEND:20261223T022000Z
+SUMMARY:Minotaur
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:A Russian executive’s life accelerates toward violence in the
+  latest from Andrey Zvyagintsev.\nhttps://www.bam.org/film/2026/minotaur\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:3c7b4efecdf7401b79037c097d8a622cf9780072@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T204500Z
+DTEND:20261223T224500Z
+SUMMARY:All of a Sudden
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 3:45pm\, 7:30pm\nAn unexpected friendship inspires two w
+ omen to challenge convention and fight for change.\nhttps://www.bam.org/fi
+ lm/2026/all-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:587e5918dc492fd7cb956e21a9db5c4ffeb271fd@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T204500Z
+DTEND:20261223T224500Z
+SUMMARY:You Can See Everything
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tech founder Elizabeth Holmes invites Nathan Fielder to film he
+ r before she’s sent to prison.\nhttps://www.bam.org/film/2026/you-can-se
+ e-everything\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/you-can-see-everything
+END:VEVENT
+BEGIN:VEVENT
+UID:08cdbc08bee6c902e478d6c7bf7c1aefcde48bc3@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T210000Z
+DTEND:20261223T230000Z
+SUMMARY:Dune: Part Three
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4pm\, 7:15pm\nEmperor Paul Atreides (Timothée Chalamet)
+  faces a growing threat to his rule.\nhttps://www.bam.org/film/2026/dune-p
+ art-three\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:fd64132201d25e524d2b57cc6c9c3cbac0d33719@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T211000Z
+DTEND:20261223T231000Z
+SUMMARY:Wild Horse Nine
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:10pm\, 6:40pm\, 9:10pm\nTwo CIA agents wrestle with th
+ eir dark pasts and present conspiracies on Easter Island.\nhttps://www.bam
+ .org/film/2026/wild-horse-nine\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://www.bam.org/film/2026/wild-horse-nine
+END:VEVENT
+BEGIN:VEVENT
+UID:ba7ce033ea5b92e36a0e042e6dc2e830abd6c9fe@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T211500Z
+DTEND:20261223T231500Z
+SUMMARY:Club Kid
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:15pm\, 6:50pm\, 9:20pm\nA hard-partying NYC club promo
+ ter discovers he has a 10-year-old son that he never knew about.\nhttps://
+ www.bam.org/film/2026/club-kid\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://www.bam.org/film/2026/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:2fe2800a08a2c3061d1d34aae3b8a704e0208530@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T212000Z
+DTEND:20261223T232000Z
+SUMMARY:Paper Tiger
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:20pm\, 9:15pm\nJames Gray’s latest drama follows two
+  brothers whose bond is threatened by a dangerous scheme.\nhttps://www.bam
+ .org/film/2026/paper-tiger\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:522e48406df7fc3efe3dadb8806effbfc8182d5a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T234500Z
+DTEND:20261224T014500Z
+SUMMARY:Elsinore
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Andrew Scott (Sherlock) stars as Ian Charleson in a story of co
+ urage\, art\, and mortality.\nhttps://www.bam.org/film/2026/elsinore\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:f7e8aa35b6ccc1b7bd583186305c80d87341ce68@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T002000Z
+DTEND:20261224T022000Z
+SUMMARY:Minotaur
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:A Russian executive’s life accelerates toward violence in the
+  latest from Andrey Zvyagintsev.\nhttps://www.bam.org/film/2026/minotaur\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:92f8c5a7285c67f30b7d9525cd37dd7abfdc6739@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T210000Z
+DTEND:20261224T230000Z
+SUMMARY:Dune: Part Three
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4pm\, 7:15pm\nEmperor Paul Atreides (Timothée Chalamet)
+  faces a growing threat to his rule.\nhttps://www.bam.org/film/2026/dune-p
+ art-three\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:d042aff24995bcd4c5c4e7e61ff1a91ef4f64b07@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T211000Z
+DTEND:20261224T231000Z
+SUMMARY:Werwulf
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:10pm\, 6:50pm\, 9:30pm\nRobert Eggers (Nosferatu) retu
+ rns with a haunting tale of devotion\, damnation\, and the devil within.\n
+ https://www.bam.org/film/2026/werwulf\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://www.bam.org/film/2026/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:3d6d38e7ebbf01262c65b2d77267b76127d78446@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T212000Z
+DTEND:20261224T232000Z
+SUMMARY:Tender Loving Care
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:20pm\, 6:40pm\, 9:10pm\nA social worker navigates a co
+ nvergence of work and family in Mike Leigh’s latest drama.\nhttps://www.
+ bam.org/film/2026/tender-loving-care\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://www.bam.org/film/2026/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:485db3513562d101b93fd586129940a11416ad23@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261224T213000Z
+DTEND:20261224T233000Z
+SUMMARY:The Debut
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:30pm\, 7pm\, 9:20pm\nJulianne Moore portrays a shy hou
+ sewife transformed by a bit part at a community theater.\nhttps://www.bam.
+ org/film/2026/the-debut\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:093bd3485bd57157d6d96dcf5f5b96ac20c2ecef@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261225T181000Z
+DTEND:20261225T201000Z
+SUMMARY:Tender Loving Care
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4pm\, 6:40pm\, 9:10pm\nA social worker navigate
+ s a convergence of work and family in Mike Leigh’s latest drama.\nhttps:
+ //www.bam.org/film/2026/tender-loving-care\nFrom Pushpin NYC: https://push
+ pin.city/nyc/
+URL:https://www.bam.org/film/2026/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:d21990934a6aa8d4cd3e16b04f8eb0cb6bdbd734@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261225T182000Z
+DTEND:20261225T202000Z
+SUMMARY:Werwulf
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 6:50pm\, 9:30pm\nRobert Eggers (Nosfer
+ atu) returns with a haunting tale of devotion\, damnation\, and the devil 
+ within.\nhttps://www.bam.org/film/2026/werwulf\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:972009d46a8030075d19f0b955e1fabd13dc326c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261225T183000Z
+DTEND:20261225T203000Z
+SUMMARY:The Debut
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7pm\, 9:20pm\nJulianne Moore portrays 
+ a shy housewife transformed by a bit part at a community theater.\nhttps:/
+ /www.bam.org/film/2026/the-debut\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://www.bam.org/film/2026/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:034a050b5a41d3c243971d27f52433248524f3ef@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261226T181000Z
+DTEND:20261226T201000Z
+SUMMARY:Tender Loving Care
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4pm\, 6:40pm\, 9:30pm\nA social worker navigate
+ s a convergence of work and family in Mike Leigh’s latest drama.\nhttps:
+ //www.bam.org/film/2026/tender-loving-care\nFrom Pushpin NYC: https://push
+ pin.city/nyc/
+URL:https://www.bam.org/film/2026/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:565f92416ea3cefdb99c0afba9a7664e54174bb4@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261226T182000Z
+DTEND:20261226T202000Z
+SUMMARY:Werwulf
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 6:50pm\, 9:30pm\nRobert Eggers (Nosfer
+ atu) returns with a haunting tale of devotion\, damnation\, and the devil 
+ within.\nhttps://www.bam.org/film/2026/werwulf\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:1af026cb8503ae95c883b8c9209a2e3f41f3c57a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261226T183000Z
+DTEND:20261226T203000Z
+SUMMARY:The Debut
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7pm\, 9:20pm\nJulianne Moore portrays 
+ a shy housewife transformed by a bit part at a community theater.\nhttps:/
+ /www.bam.org/film/2026/the-debut\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://www.bam.org/film/2026/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:ace50b6213dee3317b8743baee4d130b0fcea526@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261227T181000Z
+DTEND:20261227T201000Z
+SUMMARY:Tender Loving Care
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4pm\, 6:40pm\, 9:30pm\nA social worker navigate
+ s a convergence of work and family in Mike Leigh’s latest drama.\nhttps:
+ //www.bam.org/film/2026/tender-loving-care\nFrom Pushpin NYC: https://push
+ pin.city/nyc/
+URL:https://www.bam.org/film/2026/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:e4a4b7f5015ce79c898a6a7a4c3e528f11affdf8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261227T182000Z
+DTEND:20261227T202000Z
+SUMMARY:Werwulf
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 6:50pm\, 9:30pm\nRobert Eggers (Nosfer
+ atu) returns with a haunting tale of devotion\, damnation\, and the devil 
+ within.\nhttps://www.bam.org/film/2026/werwulf\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:817bed7c6d8b1e79f2a24c78e5c89c2563c38c05@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261227T183000Z
+DTEND:20261227T203000Z
+SUMMARY:The Debut
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7pm\, 9:20pm\nJulianne Moore portrays 
+ a shy housewife transformed by a bit part at a community theater.\nhttps:/
+ /www.bam.org/film/2026/the-debut\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://www.bam.org/film/2026/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:8ebda2869adbdc1b0fc8de419d63f3f87aad3418@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261228T181000Z
+DTEND:20261228T201000Z
+SUMMARY:Tender Loving Care
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4pm\, 6:40pm\, 9:10pm\nA social worker navigate
+ s a convergence of work and family in Mike Leigh’s latest drama.\nhttps:
+ //www.bam.org/film/2026/tender-loving-care\nFrom Pushpin NYC: https://push
+ pin.city/nyc/
+URL:https://www.bam.org/film/2026/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:6a202af11baa741d455a94d8807b55b8c78077eb@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261228T182000Z
+DTEND:20261228T202000Z
+SUMMARY:Werwulf
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 6:50pm\, 9:30pm\nRobert Eggers (Nosfer
+ atu) returns with a haunting tale of devotion\, damnation\, and the devil 
+ within.\nhttps://www.bam.org/film/2026/werwulf\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:e0f05c4425d4fb47830f5dee998f515bc07a6de1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261228T183000Z
+DTEND:20261228T203000Z
+SUMMARY:The Debut
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7pm\, 9:20pm\nJulianne Moore portrays 
+ a shy housewife transformed by a bit part at a community theater.\nhttps:/
+ /www.bam.org/film/2026/the-debut\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://www.bam.org/film/2026/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:24d36db88a98f52bd2ca90162006764cd1d28537@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261229T181000Z
+DTEND:20261229T201000Z
+SUMMARY:Tender Loving Care
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4pm\, 6:40pm\, 9:10pm\nA social worker navigate
+ s a convergence of work and family in Mike Leigh’s latest drama.\nhttps:
+ //www.bam.org/film/2026/tender-loving-care\nFrom Pushpin NYC: https://push
+ pin.city/nyc/
+URL:https://www.bam.org/film/2026/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:da3e4997a1b2c5ef0b3e996a7aba5e29927176b3@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261229T182000Z
+DTEND:20261229T202000Z
+SUMMARY:Werwulf
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 6:50pm\, 9:30pm\nRobert Eggers (Nosfer
+ atu) returns with a haunting tale of devotion\, damnation\, and the devil 
+ within.\nhttps://www.bam.org/film/2026/werwulf\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:ab1a36a8a180532ed57ba82af040792aacf764b9@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261229T183000Z
+DTEND:20261229T203000Z
+SUMMARY:The Debut
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7pm\, 9:20pm\nJulianne Moore portrays 
+ a shy housewife transformed by a bit part at a community theater.\nhttps:/
+ /www.bam.org/film/2026/the-debut\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://www.bam.org/film/2026/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:e1bb9d084078e2a6908295b9b28d80bc3ac42bc3@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261230T181000Z
+DTEND:20261230T201000Z
+SUMMARY:Tender Loving Care
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4pm\, 6:40pm\, 9:10pm\nA social worker navigate
+ s a convergence of work and family in Mike Leigh’s latest drama.\nhttps:
+ //www.bam.org/film/2026/tender-loving-care\nFrom Pushpin NYC: https://push
+ pin.city/nyc/
+URL:https://www.bam.org/film/2026/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:2f86d5b9deb25ffa86552ad51c7cfdc0d2ecc27f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261230T182000Z
+DTEND:20261230T202000Z
+SUMMARY:Werwulf
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 6:50pm\, 9:30pm\nRobert Eggers (Nosfer
+ atu) returns with a haunting tale of devotion\, damnation\, and the devil 
+ within.\nhttps://www.bam.org/film/2026/werwulf\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:2c9512a041fa4ba50c9c9c6a0f80352324924549@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261230T183000Z
+DTEND:20261230T203000Z
+SUMMARY:The Debut
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7pm\, 9:20pm\nJulianne Moore portrays 
+ a shy housewife transformed by a bit part at a community theater.\nhttps:/
+ /www.bam.org/film/2026/the-debut\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://www.bam.org/film/2026/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:c9a7d187dfd53de86b428a9132019defd488b141@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261231T181000Z
+DTEND:20261231T201000Z
+SUMMARY:Tender Loving Care
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4pm\, 6:40pm\nA social worker navigates a conve
+ rgence of work and family in Mike Leigh’s latest drama.\nhttps://www.bam
+ .org/film/2026/tender-loving-care\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://www.bam.org/film/2026/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:c33207a4131b5c3fe0168b8bf920dbfeb4d57bae@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261231T182000Z
+DTEND:20261231T202000Z
+SUMMARY:Werwulf
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:20pm\, 4:10pm\, 6:50pm\nRobert Eggers (Nosferatu) retu
+ rns with a haunting tale of devotion\, damnation\, and the devil within.\n
+ https://www.bam.org/film/2026/werwulf\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://www.bam.org/film/2026/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:1b089746d03b791d317fe2ba9fec234837f1553f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261231T183000Z
+DTEND:20261231T203000Z
+SUMMARY:The Debut
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7pm\nJulianne Moore portrays a shy hou
+ sewife transformed by a bit part at a community theater.\nhttps://www.bam.
+ org/film/2026/the-debut\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:dcd299ee0728b151999df5b5c001e7b91bc8be79@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270107T211000Z
+DTEND:20270107T231000Z
+SUMMARY:Artificial
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:10pm\, 6:40pm\, 9:15pm\nA two-decade AI arms race spar
+ ks a battle over the technology that could change humanity.\nhttps://www.b
+ am.org/film/2026/artificial\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:ee3af4fec84baa274bc72804f58c487ac3993665@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270108T181000Z
+DTEND:20270108T201000Z
+SUMMARY:Artificial
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4:10pm\, 6:40pm\, 9:15pm\nA two-decade AI arms 
+ race sparks a battle over the technology that could change humanity.\nhttp
+ s://www.bam.org/film/2026/artificial\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://www.bam.org/film/2026/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:7b3ee64869010f407f216945cc739bad96d89ebc@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270109T181000Z
+DTEND:20270109T201000Z
+SUMMARY:Artificial
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4:10pm\, 6:40pm\, 9:15pm\nA two-decade AI arms 
+ race sparks a battle over the technology that could change humanity.\nhttp
+ s://www.bam.org/film/2026/artificial\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://www.bam.org/film/2026/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:f13233af7efdb2ecf1197a0823d7071d4613ed88@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270110T181000Z
+DTEND:20270110T201000Z
+SUMMARY:Artificial
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 1:10pm\, 4:10pm\, 6:40pm\, 9:15pm\nA two-decade AI arms 
+ race sparks a battle over the technology that could change humanity.\nhttp
+ s://www.bam.org/film/2026/artificial\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://www.bam.org/film/2026/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:754fc14e557856bd5dd45a4162c152ecd35604bf@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270111T211000Z
+DTEND:20270111T231000Z
+SUMMARY:Artificial
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:10pm\, 6:40pm\, 9:15pm\nA two-decade AI arms race spar
+ ks a battle over the technology that could change humanity.\nhttps://www.b
+ am.org/film/2026/artificial\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:b42172a3ca57314caa22e30839f3a0328023f4d7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270112T211000Z
+DTEND:20270112T231000Z
+SUMMARY:Artificial
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:10pm\, 6:40pm\, 9:15pm\nA two-decade AI arms race spar
+ ks a battle over the technology that could change humanity.\nhttps://www.b
+ am.org/film/2026/artificial\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:9c015a10ae4342118cfca2ec7663cb1a0b72cc74@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:UFO Community Shorts\, Vol. 1: Imaginary Lines
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Experimental short films exploring the boundaries between borde
+ rs and belonging.\nhttps://www.bam.org/film/2027/ufo-community-shorts-vol1
+ \nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2027/ufo-community-shorts-vol1
+END:VEVENT
+BEGIN:VEVENT
+UID:fb04aa4ab620dadeee320d8ce20dd925fc2d94bc@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270113T211000Z
+DTEND:20270113T231000Z
+SUMMARY:Artificial
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:10pm\, 6:40pm\, 9:15pm\nA two-decade AI arms race spar
+ ks a battle over the technology that could change humanity.\nhttps://www.b
+ am.org/film/2026/artificial\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:be35566dbee0c05124bbb9eec8ff1f35821a04c8@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270114T211000Z
+DTEND:20270114T231000Z
+SUMMARY:Artificial
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 4:10pm\, 6:40pm\, 9:15pm\nA two-decade AI arms race spar
+ ks a battle over the technology that could change humanity.\nhttps://www.b
+ am.org/film/2026/artificial\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2026/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca218584dd48b2d95443b12952fd09721e5ae22@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270115T003000Z
+DTEND:20270115T023000Z
+SUMMARY:THIS IS RISK
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:The boundless dance troupe Urban Bush Women return to BAM for t
+ he first time in over a decade.\nhttps://www.bam.org/urban-bush-women\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/urban-bush-women
+END:VEVENT
+BEGIN:VEVENT
+UID:887e7f0a1cdf26b4fbbc0a133e67d6fa8e8aaa30@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+SUMMARY:THIS IS RISK
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:The boundless dance troupe Urban Bush Women return to BAM for t
+ he first time in over a decade.\nhttps://www.bam.org/urban-bush-women\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/urban-bush-women
+END:VEVENT
+BEGIN:VEVENT
+UID:de43e6d8b30c4f1b5c8cc29e280502c92f317662@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:THIS IS RISK
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 2pm\, 7:30pm\nThe boundless dance troupe Urban Bush Wome
+ n return to BAM for the first time in over a decade.\nhttps://www.bam.org/
+ urban-bush-women\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/urban-bush-women
+END:VEVENT
+BEGIN:VEVENT
+UID:ca36f8b994eb1e83a429185cf6efd3e040d3a92f@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270118T153000Z
+DTEND:20270118T173000Z
+SUMMARY:The 41st Annual Tribute to Dr. Martin Luther King\, Jr.
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Join BAM for the largest and longest running public celebration
+  of Dr. King in New York City.\nhttps://www.bam.org/mlk\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://www.bam.org/mlk
+END:VEVENT
+BEGIN:VEVENT
+UID:6cef305c8227852199f30b7ad909ff45192820bf@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270118T164500Z
+DTEND:20270118T184500Z
+SUMMARY:BAMkids Celebrates MLK Day: Humanity In Action
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Times: 11:45am\, 1:30pm\, 3pm\nCelebrate Dr. King’s legacy th
+ rough art\, movement\, and community action.\nhttps://www.bam.org/kids/202
+ 7/mlk-day\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/kids/2027/mlk-day
+END:VEVENT
+BEGIN:VEVENT
+UID:3b7f95b46f87519de5245f6eaee0347b8b373c54@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270118T180000Z
+DTEND:20270118T200000Z
+SUMMARY:I Heard It Through the Grapevine
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:James Baldwin excavates the shapeshifting nature of racism in p
+ ost-Jim Crow America.\nhttps://www.bam.org/film/2027/i-heard-it-through\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/film/2027/i-heard-it-through
+END:VEVENT
+BEGIN:VEVENT
+UID:b8caf9980c002027ef14c59f5332124b6e0e5388@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270118T190000Z
+DTEND:20270118T210000Z
+SUMMARY:THIS IS RISK
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:The boundless dance troupe Urban Bush Women return to BAM for t
+ he first time in over a decade.\nhttps://www.bam.org/urban-bush-women\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/urban-bush-women
+END:VEVENT
+BEGIN:VEVENT
+UID:1edfc8f61d226bff987fe3e00391c1451f1e8d5d@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270124T200000Z
+DTEND:20270124T220000Z
+SUMMARY:Innocent Eyes: A Workshop Presentation
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:A new opera by David Hertzberg spins an eerie episode in the li
+ fe of film icon Joan Crawford.\nhttps://www.bam.org/innocent-eyes\nFrom Pu
+ shpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/innocent-eyes
+END:VEVENT
+BEGIN:VEVENT
+UID:67fc137504901cb2e5b4ac6a59763801e63965e6@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270205T010000Z
+DTEND:20270205T030000Z
+SUMMARY:Dido and Aeneas
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:High drama\, striking choreography\, and stunning music converg
+ e in a signature Morris work.\nhttps://www.bam.org/dido-and-aeneas\nFrom P
+ ushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/dido-and-aeneas
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcdb0545f04837fcc1e57d8e55877cf2103865@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270206T010000Z
+DTEND:20270206T030000Z
+SUMMARY:Dido and Aeneas
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:High drama\, striking choreography\, and stunning music converg
+ e in a signature Morris work.\nhttps://www.bam.org/dido-and-aeneas\nFrom P
+ ushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/dido-and-aeneas
+END:VEVENT
+BEGIN:VEVENT
+UID:042b8c52eec2232c01244f0dc73bfb5f83227187@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+SUMMARY:Dido and Aeneas
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:High drama\, striking choreography\, and stunning music converg
+ e in a signature Morris work.\nhttps://www.bam.org/dido-and-aeneas\nFrom P
+ ushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/dido-and-aeneas
+END:VEVENT
+BEGIN:VEVENT
+UID:a64cdee5421e7023eeda959c4c484d5b4e7ebb50@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270207T190000Z
+DTEND:20270207T210000Z
+SUMMARY:Dido and Aeneas
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:High drama\, striking choreography\, and stunning music converg
+ e in a signature Morris work.\nhttps://www.bam.org/dido-and-aeneas\nFrom P
+ ushpin NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/dido-and-aeneas
+END:VEVENT
+BEGIN:VEVENT
+UID:dc91b89e1b6b0372ff14954c5af243b6da7a6a5e@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270305T010000Z
+DTEND:20270305T030000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:e77e9a4429843d21f69f61d829ff29d32412d0ca@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270306T003000Z
+DTEND:20270306T023000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:44a8397a04d0c44af6fc07900e0f655e7ebd7f2c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270307T003000Z
+DTEND:20270307T023000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:a401cb2a3909094e47f456fb1e25554a48fdd162@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270307T200000Z
+DTEND:20270307T220000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:cf8627cd7c50f72c16c3562dff2e540af975b88e@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270310T003000Z
+DTEND:20270310T023000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:7a1339b0bafcf05ac6991f2162d353e9f5d26bd5@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270311T003000Z
+DTEND:20270311T023000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:85153b0a8530ef14ffce4e6b598b9b6e503eb471@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270313T003000Z
+DTEND:20270313T023000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:3b792a223928c00d75b744891a8d496c36705888@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270314T003000Z
+DTEND:20270314T023000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:b19ac49cf10fb3eb768d455378a6e297931911f9@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270314T190000Z
+DTEND:20270314T210000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:86d6c5fbeeadb093b2cbd87cb4bc9fa913026ef3@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270316T233000Z
+DTEND:20270317T013000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+BEGIN:VEVENT
+UID:96c70cab56a7751a185737db8adc5c860935d15c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270317T233000Z
+DTEND:20270318T013000Z
+SUMMARY:Vollmond (Full Moon)
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:Tanztheater Wuppertal Pina Bausch returns with an elemental lat
+ e work by its visionary founder.\nhttps://www.bam.org/vollmond\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://www.bam.org/vollmond
+END:VEVENT
+END:VCALENDAR

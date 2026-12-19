@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:21b63cc6c5102920abb5bfe69a9103cdc1a7debd@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:The Wizard of Oz
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/the-wizard-of-oz
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/the-wizard-of-oz/
+END:VEVENT
+END:VCALENDAR

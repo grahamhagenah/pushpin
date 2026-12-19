@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2651ef39bbf83c8ccf4dbb0ac2cada9508cc44c0@pushpin.city
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:First Fridays: Red Hot Vol. 7
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:https://www.icaboston.org/events/first-fridays-red-hot/
+URL:https://www.icaboston.org/events/first-fridays-red-hot/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca109fefe1a04b9074787b76b1b7814f3e1090d6@pushpin.city
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T180000Z
+DTEND:20270131T200000Z
+SUMMARY:Lunar New Year Festival
+LOCATION:Brattleboro Museum & Art Center\, 10 Vernon St\, Brattleboro\, VT 
+ 05301
+DESCRIPTION:https://www.brattleboromuseum.org/event/lunar-new-year-festival
+ /
+URL:https://www.brattleboromuseum.org/event/lunar-new-year-festival/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:799d67b7365b0b871f9a0cc57869c6e8c2d56d7a@pushpin.city
+DTSTAMP:20270204T000000Z
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+SUMMARY:Workshop: Annea Lockwood & Nate Wooley’s A Sound Map of the Colum
+ bia River
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/annea-lockwood-nate-wooley-sound-map
+ -of-the-columbia-river-workshop/
+URL:https://roulette.org/event/annea-lockwood-nate-wooley-sound-map-of-the-
+ columbia-river-workshop/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed51036ca39083a49a943a00ad0ed2bd25d69107@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T181500Z
+DTEND:20270109T201500Z
+SUMMARY:Tender Loving Care
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/tender-loving-care
+URL:https://www.westnewtoncinema.com/movie/tender-loving-care
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:779c5265002d47c07d683d78e2ae8c705da7d1ab@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+SUMMARY:Luke Barrozo
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/luke-barrozo-middle-east-corner
+ bakery-tickets/14360154?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/luke-barrozo-middle-east-cornerbakery-t
+ ickets/14360154?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

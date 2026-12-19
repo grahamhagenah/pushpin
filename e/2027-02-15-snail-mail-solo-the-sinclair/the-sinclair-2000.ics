@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6cb1d63b8a41e560624fb56a96c9e3da225a0884@pushpin.city
+DTSTAMP:20270215T000000Z
+DTSTART:20270216T010000Z
+DTEND:20270216T030000Z
+SUMMARY:Snail Mail (Solo)
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1721123
+URL:https://www.sinclaircambridge.com/events/detail/1721123
+END:VEVENT
+END:VCALENDAR

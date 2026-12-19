@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee39aaafc507d7de999290e1e477288079d39691@pushpin.city
+DTSTAMP:20270313T000000Z
+DTSTART:20270313T220000Z
+DTEND:20270314T000000Z
+SUMMARY:In Conversation:
+LOCATION:Mass MoCA\, 1040 Mass MoCA Way\, North Adams\, MA 01247
+DESCRIPTION:https://massmoca.org/event/in-conversation-jeffrey-gibson-denis
+ e-markonish-evan-garzapower-full-because-were-different/
+URL:https://massmoca.org/event/in-conversation-jeffrey-gibson-denise-markon
+ ish-evan-garzapower-full-because-were-different/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef01dfe16aa8913b44bb4ea7bb283003be176c11@pushpin.city
+DTSTAMP:20261222T000000Z
+DTSTART:20261223T003000Z
+DTEND:20261223T023000Z
+SUMMARY:Dune: Part Three
+LOCATION:Capitol Theatre\, 204 Massachusetts Ave\, Arlington\, MA 02474
+DESCRIPTION:https://www.capitoltheatreusa.com/movie/dune-part-three/
+URL:https://www.capitoltheatreusa.com/movie/dune-part-three/
+END:VEVENT
+END:VCALENDAR

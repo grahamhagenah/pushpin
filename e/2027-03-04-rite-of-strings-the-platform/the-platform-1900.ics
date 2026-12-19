@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:549d50cacc85a7fb563de347f14661d90e1c31b8@pushpin.city
+DTSTAMP:20270304T000000Z
+DTSTART:20270305T000000Z
+DTEND:20270305T020000Z
+SUMMARY:Rite of Strings
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/performance/rite-of-strings-
+ 2027-03-04-1900/
+URL:https://www.theplatformkendall.org/performance/rite-of-strings-2027-03-
+ 04-1900/
+END:VEVENT
+END:VCALENDAR

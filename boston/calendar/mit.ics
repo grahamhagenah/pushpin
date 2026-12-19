@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · MIT
+X-WR-CALDESC:What’s coming up at MIT\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:201629139a85d2fc75043f2334c0dd3fa7e4f63a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270113T143000Z
+DTEND:20270113T163000Z
+SUMMARY:MIT VMS Boot Camp: Enterprise B2B Sales for Startups IAP 2027
+LOCATION:MIT\, 292 MAIN ST\, Cambridge\, MA 02142
+DESCRIPTION:Enterprise B2B Sales for Startups\nhttps://calendar.mit.edu/eve
+ nt/2027-mit-vms-boot-camp-enterprise-b2b-sales-for-startups\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://calendar.mit.edu/event/2027-mit-vms-boot-camp-enterprise-b2b-sa
+ les-for-startups
+END:VEVENT
+BEGIN:VEVENT
+UID:49305183fd586b985ba561f6d2934857b645a5d6@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270114T143000Z
+DTEND:20270114T163000Z
+SUMMARY:MIT VMS Boot Camp: Enterprise B2B Sales for Startups IAP 2027
+LOCATION:MIT\, 292 MAIN ST\, Cambridge\, MA 02142
+DESCRIPTION:Enterprise B2B Sales for Startups\nhttps://calendar.mit.edu/eve
+ nt/2027-mit-vms-boot-camp-enterprise-b2b-sales-for-startups\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://calendar.mit.edu/event/2027-mit-vms-boot-camp-enterprise-b2b-sa
+ les-for-startups
+END:VEVENT
+BEGIN:VEVENT
+UID:cb88aa7752dcf4ea36d6fd73f4bafe082d74d078@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Personal to Political: Creative Storytelling with Climate Data
+LOCATION:MIT\, 77 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:through Jan 27\nThis activity is an exploration of civic data t
+ hat bridges personal experiences and open public data related to climate. 
+ We will host a series of activities that ask participants to collect\, ana
+ lyze\, and build data about “weathering\,” the lived experiences of cl
+ imate. Participants will practice creating affective data visualization fe
+ aturing artistic techniques and storytelling around the topic of weatherin
+ g. Final projects will be exhibited in a temporary exhibition.\nhttps://ca
+ lendar.mit.edu/event/personal-to-political-creative-storytelling-with-clim
+ ate-data\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://calendar.mit.edu/event/personal-to-political-creative-storytell
+ ing-with-climate-data
+END:VEVENT
+BEGIN:VEVENT
+UID:840511361f3c51460f44f26e19771453fde9271c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270205T233000Z
+DTEND:20270206T013000Z
+SUMMARY:Artist Talk: Uri Aran
+LOCATION:MIT\, 20 AMES ST\, Cambridge\, MA 02142
+DESCRIPTION:Join exhibiting artist Uri Aran and Cambridge-based artist and 
+ curator Meg Rotzel in a discussion about Uri Aran: Look How Hard They Work
+ \, now on view at the List Visual Arts Center.\nhttps://calendar.mit.edu/e
+ vent/artist-talk-uri-aran\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://calendar.mit.edu/event/artist-talk-uri-aran
+END:VEVENT
+END:VCALENDAR

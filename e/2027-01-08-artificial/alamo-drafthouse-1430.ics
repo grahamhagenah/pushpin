@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a35501f80f0629f0e91d6cd05a5e7235b0621ffc@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T193000Z
+DTEND:20270108T213000Z
+SUMMARY:Artificial
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/artificial
+URL:https://drafthouse.com/boston/show/artificial
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7a3d5da3107f29eadb25adff9e37523583c84938@pushpin.city
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T150000Z
+DTEND:20261228T170000Z
+SUMMARY:Madagascar
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:https://www.thetriplex.org/movie/madagascar
+URL:https://www.thetriplex.org/movie/madagascar
+END:VEVENT
+END:VCALENDAR

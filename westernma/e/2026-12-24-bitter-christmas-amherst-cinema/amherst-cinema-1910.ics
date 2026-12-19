@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:601ecf52786ad6d7785b4525048f58ed14bb33b0@pushpin.city
+DTSTAMP:20261224T000000Z
+DTSTART:20261225T001000Z
+DTEND:20261225T021000Z
+SUMMARY:Bitter Christmas
+LOCATION:Amherst Cinema\, 28 Amity St\, Amherst\, MA 01002
+DESCRIPTION:https://amherstcinema.org/films-and-events/bitter-christmas
+URL:https://amherstcinema.org/films-and-events/bitter-christmas
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Barrington Hall
+X-WR-CALDESC:What’s coming up at Barrington Hall\, from Pushpin Western M
+ ass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:be814a37705379e9dade7b569049d089d61f1209@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Adam Ezra Group
+LOCATION:Barrington Hall\, 426 Stockbridge Rd\, Great Barrington\, MA 01230
+DESCRIPTION:https://live.barringtonhallgb.com/events/barringtonhall/2398125
+ \nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://live.barringtonhallgb.com/events/barringtonhall/2398125
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b60ff63f9523a46d557cfa10affe838e24b653@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+SUMMARY:Drew Angus
+LOCATION:Barrington Hall\, 426 Stockbridge Rd\, Great Barrington\, MA 01230
+DESCRIPTION:https://live.barringtonhallgb.com/events/barringtonhall/2585659
+ \nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://live.barringtonhallgb.com/events/barringtonhall/2585659
+END:VEVENT
+BEGIN:VEVENT
+UID:10e0d98256385d266619851c669c7f3074611a51@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+SUMMARY:The 90s Dance Party (All Vinyl) with DJs Supavizor and BigLazyB
+LOCATION:Barrington Hall\, 426 Stockbridge Rd\, Great Barrington\, MA 01230
+DESCRIPTION:https://live.barringtonhallgb.com/events/barringtonhall/2585440
+ \nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://live.barringtonhallgb.com/events/barringtonhall/2585440
+END:VEVENT
+BEGIN:VEVENT
+UID:a5130ffc14d1eb3779a32719a4c6d9854cca6c5a@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+SUMMARY:"Women of Soul" featuring Chantell\, Wanda Houston\, Gina Coleman\,
+  and Charell Jenkins
+LOCATION:Barrington Hall\, 426 Stockbridge Rd\, Great Barrington\, MA 01230
+DESCRIPTION:https://live.barringtonhallgb.com/events/barringtonhall/2578008
+ \nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://live.barringtonhallgb.com/events/barringtonhall/2578008
+END:VEVENT
+END:VCALENDAR

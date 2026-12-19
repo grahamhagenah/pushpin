@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:21ba95f95b13d9a92bea3f6c5c29327630a7b2fb@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T045500Z
+DTEND:20261220T065500Z
+SUMMARY:Bubblegum
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king
+ -of-filth/
+URL:https://www.spectacletheater.com/jeffrey-garcia-san-marcos-king-of-filt
+ h/
+END:VEVENT
+END:VCALENDAR

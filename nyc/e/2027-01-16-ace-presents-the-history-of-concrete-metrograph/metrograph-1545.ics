@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:513265486a20e25c6cc9caf9594af839bc401145@pushpin.city
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T204500Z
+DTEND:20270116T224500Z
+SUMMARY:ACE presents The History of Concrete
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999005180-ace-presents-the-history
+ -of-concrete/
+URL:https://metrograph.com/film/9999005180-ace-presents-the-history-of-conc
+ rete/
+END:VEVENT
+END:VCALENDAR

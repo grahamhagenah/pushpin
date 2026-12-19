@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f3da546dad0830527e883fd4ec6ed33df39458b@pushpin.city
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T183000Z
+DTEND:20261220T203000Z
+SUMMARY:It's A Wonderful Life 80th Anniversary
+LOCATION:Amherst Cinema\, 28 Amity St\, Amherst\, MA 01002
+DESCRIPTION:https://amherstcinema.org/films-and-events/its-wonderful-life
+URL:https://amherstcinema.org/films-and-events/its-wonderful-life
+END:VEVENT
+END:VCALENDAR

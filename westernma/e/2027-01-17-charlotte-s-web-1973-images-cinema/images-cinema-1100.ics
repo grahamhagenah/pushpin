@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:814bd55ff2d75e5904bf36dbbd29d0b98b89a356@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T160000Z
+DTEND:20270117T180000Z
+SUMMARY:Charlotte's Web (1973)
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/charlottes-web-1973
+URL:https://www.imagescinema.org/movie/charlottes-web-1973
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:394da76c04b97042a2f5725f86a8a76c71ff419d@pushpin.city
+DTSTAMP:20270314T000000Z
+DTSTART:20270314T190000Z
+DTEND:20270314T210000Z
+SUMMARY:Ladysmith Black Mambazo
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/ladysmith-black-
+ mambazo/
+URL:https://www.theplatformkendall.org/productions/ladysmith-black-mambazo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b6fd87f0bdbad6f365243d78d60b08430088b2ae@pushpin.city
+DTSTAMP:20261220T000000Z
+DTSTART:20261221T010000Z
+DTEND:20261221T030000Z
+SUMMARY:HellBound Experience
+LOCATION:Sonia\, 10 Brookline St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/hellbound-experience-sonia-tick
+ ets/15101363?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/hellbound-experience-sonia-tickets/1510
+ 1363?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

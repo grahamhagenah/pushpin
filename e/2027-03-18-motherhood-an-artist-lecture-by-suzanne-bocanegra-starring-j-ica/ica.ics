@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e8f21b6fd8e30b3f45ad5712e2e6f7c2c46533d@pushpin.city
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Motherhood\, an Artist Lecture by Suzanne Bocanegra Starring Judah 
+ Lang
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:https://www.icaboston.org/events/motherhood-an-artist-lecture-b
+ y-suzanne-bocanegra-starring-judah-lang/
+URL:https://www.icaboston.org/events/motherhood-an-artist-lecture-by-suzann
+ e-bocanegra-starring-judah-lang/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d1f0fd6967b12c1929fecd105e263d6d6d255625@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T180000Z
+DTEND:20270110T200000Z
+SUMMARY:Behind the Screen: Artificial
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/behind-the-screen-artifi
+ cial
+URL:https://www.westnewtoncinema.com/movie/behind-the-screen-artificial
+END:VEVENT
+END:VCALENDAR

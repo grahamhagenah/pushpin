@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6e2627cb684de54d19dca1fa0314bfe8f4e184aa@pushpin.city
+DTSTAMP:20261220T000000Z
+DTSTART:20261220T230000Z
+DTEND:20261221T010000Z
+SUMMARY:Charlie Kohlhase's Explorers Club
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2026/charlie-kohlhases-explor
+ ers-club-dec
+URL:https://www.lilypadinman.com/home/2026/charlie-kohlhases-explorers-club
+ -dec
+END:VEVENT
+END:VCALENDAR

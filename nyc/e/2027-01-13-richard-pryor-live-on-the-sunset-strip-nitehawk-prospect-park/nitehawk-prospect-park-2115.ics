@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:340895f1e19d6ab7bb29c958d294c1599bb6254e@pushpin.city
+DTSTAMP:20270113T000000Z
+DTSTART:20270114T021500Z
+DTEND:20270114T041500Z
+SUMMARY:Richard Pryor: Live On The Sunset Strip
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/richard-pryor-li
+ ve-on-the-sunset-strip/
+URL:https://nitehawkcinema.com/prospectpark/movies/richard-pryor-live-on-th
+ e-sunset-strip/
+END:VEVENT
+END:VCALENDAR

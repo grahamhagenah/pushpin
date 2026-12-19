@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Alphaville
+X-WR-CALDESC:What’s coming up at Alphaville\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a9b86efc5fdccda40fe039674bc33ab1310ae6a6@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Bushwick Princess\, Two Cats and a Ball of Yarn
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6afe2efc35d49e0001ad1c27\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afe2efc35d49e0001ad1c27
+END:VEVENT
+BEGIN:VEVENT
+UID:ecdddb75a377d026089cd31eafdae595f60e6f60@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:Coat Check
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b04942f3d41270001d696d8\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b04942f3d41270001d696d8
+END:VEVENT
+BEGIN:VEVENT
+UID:1f33a42838fb048c72b51ba86f6cb200f42b066c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T000000Z
+DTEND:20261221T020000Z
+SUMMARY:Vaudeville 3000
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b16dc3eac4bbd0001fd8095\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b16dc3eac4bbd0001fd8095
+END:VEVENT
+BEGIN:VEVENT
+UID:b1752805399704fb21618355731fd1409f446ade@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261223T230000Z
+DTEND:20261224T010000Z
+SUMMARY:Fushwick Bilm Follective: Hosted by Brainzap
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6adfcbdb3e362400012957f6\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6adfcbdb3e362400012957f6
+END:VEVENT
+BEGIN:VEVENT
+UID:ae41ba2aa0a3973f9104992ac8c348db32d6fc18@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Cut The Kids In Half\, Kevin Wulf\, The Bronx River
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0c63ae47bc0900013f5b9f\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0c63ae47bc0900013f5b9f
+END:VEVENT
+BEGIN:VEVENT
+UID:2b30e6d2186fdda46546aad0d629e27add83f327@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+SUMMARY:Telescreens New Years Eve Residency Night 1 w/ Persona 749\, Tortur
+ e and the Desert Spiders
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b073a6914cafa0001b6c9ff\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b073a6914cafa0001b6c9ff
+END:VEVENT
+BEGIN:VEVENT
+UID:6163bb2dd520fa4c5b3d629c59211568e92e247b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270102T000000Z
+DTEND:20270102T020000Z
+SUMMARY:Telescreens New Years Eve Residency Night 2
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b073ac414cafa00018468d1\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b073ac414cafa00018468d1
+END:VEVENT
+BEGIN:VEVENT
+UID:6fb5445216099af553b1d40902df2b5aa57458ca@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Telescreens New Years Eve Residency Night 3 w/ 10xTantrum
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b073b07a7c3c000017921d5\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b073b07a7c3c000017921d5
+END:VEVENT
+BEGIN:VEVENT
+UID:4255fe21aece945ea8612657011996a2265d26aa@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270103T220000Z
+DTEND:20270104T000000Z
+SUMMARY:Locavore Cinema
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6afdc21367ead800010ff5a8\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afdc21367ead800010ff5a8
+END:VEVENT
+BEGIN:VEVENT
+UID:e596b3880834714faa1fcf16202129eddacbf0e7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270104T000000Z
+DTEND:20270104T020000Z
+SUMMARY:Vaudeville 3000
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b16dcc3891cfb00013ed1ec\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b16dcc3891cfb00013ed1ec
+END:VEVENT
+BEGIN:VEVENT
+UID:6f41fa7f40b3797c410d778dea009499eeb301a0@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270109T033000Z
+DTEND:20270109T053000Z
+SUMMARY:ANKHARA Underground 008
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b1312de463e4f00010a4479\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1312de463e4f00010a4479
+END:VEVENT
+BEGIN:VEVENT
+UID:6a30bc562c694f11ed2c9143a72d07f9f0d705a0@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Assigned At Birth\, Kirstyn Hippe\, Cat Lonesome
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b1c830dfae86000010f6952\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1c830dfae86000010f6952
+END:VEVENT
+BEGIN:VEVENT
+UID:6f235a02f72c1d93d8e3b807b46cd494645b01a5@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270114T000000Z
+DTEND:20270114T020000Z
+SUMMARY:Free Chess Night at Alphaville
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6a97a330b45d1e00017ce749\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6a97a330b45d1e00017ce749
+END:VEVENT
+BEGIN:VEVENT
+UID:f69f0540764e163c60c6898c1d341ec3a4048f04@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Bay Faction
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b16ffe459ed130001dbd18c\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b16ffe459ed130001dbd18c
+END:VEVENT
+END:VCALENDAR

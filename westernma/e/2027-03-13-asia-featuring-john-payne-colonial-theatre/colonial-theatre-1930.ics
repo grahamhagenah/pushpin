@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d0f0b7c166850a7f5dca61d7573061c034e1c01c@pushpin.city
+DTSTAMP:20270313T000000Z
+DTSTART:20270314T003000Z
+DTEND:20270314T023000Z
+SUMMARY:Asia Featuring John Payne
+LOCATION:Colonial Theatre\, 111 South St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.berkshiretheatregroup.org/event/asia-featuring-john
+ -payne/
+URL:https://www.berkshiretheatregroup.org/event/asia-featuring-john-payne/
+END:VEVENT
+END:VCALENDAR

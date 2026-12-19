@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4a526549f131e558fee6c9ca2219e3cd2342d786@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T171000Z
+DTEND:20261219T191000Z
+SUMMARY:Wild Horse Nine
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/410e853b-
+ d0e7-5679-8c9d-ca0c4a1f7bea
+URL:https://booking.landmarktheatres.com/launch/ticketing/410e853b-d0e7-567
+ 9-8c9d-ca0c4a1f7bea
+END:VEVENT
+END:VCALENDAR

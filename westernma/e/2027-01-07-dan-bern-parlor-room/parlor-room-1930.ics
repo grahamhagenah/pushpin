@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:499d815ea7609f9b11c85ff2dc5b753791a127c3@pushpin.city
+DTSTAMP:20270107T000000Z
+DTSTART:20270108T003000Z
+DTEND:20270108T023000Z
+SUMMARY:Dan Bern
+LOCATION:Parlor Room\, 32 Masonic St\, Northampton\, MA 01060
+DESCRIPTION:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a
+ 0SV500000DHTULMA5
+URL:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a0SV50000
+ 0DHTULMA5
+END:VEVENT
+END:VCALENDAR

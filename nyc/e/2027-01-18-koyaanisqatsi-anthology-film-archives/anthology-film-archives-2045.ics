@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1a8cc0bc0cc8bfc6346e8486abd8fb85adbfcb69@pushpin.city
+DTSTAMP:20270118T000000Z
+DTSTART:20270119T014500Z
+DTEND:20270119T034500Z
+SUMMARY:Koyaanisqatsi
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62644
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62644
+END:VEVENT
+END:VCALENDAR

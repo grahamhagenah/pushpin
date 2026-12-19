@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:449f54955c5a7952cfc9708e2a65ad47edf253e4@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T040000Z
+SUMMARY:Elysium
+LOCATION:Sonia\, 10 Brookline St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/elysium-sonia-tickets/14164254?
+ pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/elysium-sonia-tickets/14164254?pl=midea
+ stclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

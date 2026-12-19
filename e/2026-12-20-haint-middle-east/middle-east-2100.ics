@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51f566d81264bfcf5ea12df390fa2d0e5fb8c94f@pushpin.city
+DTSTAMP:20261220T000000Z
+DTSTART:20261221T020000Z
+DTEND:20261221T040000Z
+SUMMARY:Haint
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/haint-middle-east-zuzu-tickets/
+ 15100803?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/haint-middle-east-zuzu-tickets/15100803
+ ?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

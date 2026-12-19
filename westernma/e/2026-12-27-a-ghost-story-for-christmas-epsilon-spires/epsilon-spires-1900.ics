@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2c0e35d47d56697ae6dc81da6eb3585b8bfea69@pushpin.city
+DTSTAMP:20261227T000000Z
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
+SUMMARY:A Ghost Story for Christmas!
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:https://www.epsilonspires.org/event-info/a-ghost-story-for-chri
+ stmas
+URL:https://www.epsilonspires.org/event-info/a-ghost-story-for-christmas
+END:VEVENT
+END:VCALENDAR

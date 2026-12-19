@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6c136cb054f50cf6d9b37e250e60b37935d1b7bf@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T223500Z
+DTEND:20261220T003500Z
+SUMMARY:Possible Love
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/51ce09ae-
+ 6d37-53d7-94ef-8666830844bc
+URL:https://booking.landmarktheatres.com/launch/ticketing/51ce09ae-6d37-53d
+ 7-94ef-8666830844bc
+END:VEVENT
+END:VCALENDAR

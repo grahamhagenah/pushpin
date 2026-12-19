@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · The Heavy Culture
+X-WR-CALDESC:What’s coming up at The Heavy Culture\, from Pushpin Western
+  Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f14e7040ba5ae82036c6d52400b875425404b771@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Choke Out / Halfhearted Comeback / Echoes In Eternity
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/cho
+ ke-out-halfhearted-comeback-echoes-in-eternity\nFrom Pushpin Western Mass:
+  https://pushpin.city/westernma/
+URL:https://www.theheavyculture.coop/event-details-registration/choke-out-h
+ alfhearted-comeback-echoes-in-eternity
+END:VEVENT
+BEGIN:VEVENT
+UID:fecab08be659439d2e5f40dc93cf9b192789b5b1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T220000Z
+DTEND:20261221T000000Z
+SUMMARY:THCC 1 Year Anniversary & Holiday Party
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/thc
+ c-1-year-anniversary-holiday-party\nFrom Pushpin Western Mass: https://pus
+ hpin.city/westernma/
+URL:https://www.theheavyculture.coop/event-details-registration/thcc-1-year
+ -anniversary-holiday-party
+END:VEVENT
+BEGIN:VEVENT
+UID:db07c0c052bf155fe6555645c74c2491127ec3ba@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Writing In The Skies / Mothman Apparatus / Bag Lady
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/wri
+ ting-in-the-skies-mothman-apparatus-bag-lady\nFrom Pushpin Western Mass: h
+ ttps://pushpin.city/westernma/
+URL:https://www.theheavyculture.coop/event-details-registration/writing-in-
+ the-skies-mothman-apparatus-bag-lady
+END:VEVENT
+BEGIN:VEVENT
+UID:52684c2aaad8c95e50e9ecc7aa72b0041e8d7459@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:THCC Year-End Showcase
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/thc
+ c-year-end-showcase\nFrom Pushpin Western Mass: https://pushpin.city/weste
+ rnma/
+URL:https://www.theheavyculture.coop/event-details-registration/thcc-year-e
+ nd-showcase
+END:VEVENT
+BEGIN:VEVENT
+UID:1c658d7beae158b5f2154054ba62909a3960a561@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Western Massacre / Frostbite BC / Vacuist
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/wes
+ tern-massacre-frostbite-bc-vacuist\nFrom Pushpin Western Mass: https://pus
+ hpin.city/westernma/
+URL:https://www.theheavyculture.coop/event-details-registration/western-mas
+ sacre-frostbite-bc-vacuist
+END:VEVENT
+BEGIN:VEVENT
+UID:34d0086e4b97db7a50fc8ff6869862ad101c3df1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+SUMMARY:Monarchs & Masses / Pawn Promotion / Astrophage
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/mon
+ archs-masses-pawn-promotion-astrophage\nFrom Pushpin Western Mass: https:/
+ /pushpin.city/westernma/
+URL:https://www.theheavyculture.coop/event-details-registration/monarchs-ma
+ sses-pawn-promotion-astrophage
+END:VEVENT
+BEGIN:VEVENT
+UID:078f5b92a84d8c55563cd4582839d4816892eb8c@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:The Greying / Proxies / Andsaca
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/the
+ -greying-proxies-andsaca\nFrom Pushpin Western Mass: https://pushpin.city/
+ westernma/
+URL:https://www.theheavyculture.coop/event-details-registration/the-greying
+ -proxies-andsaca
+END:VEVENT
+END:VCALENDAR

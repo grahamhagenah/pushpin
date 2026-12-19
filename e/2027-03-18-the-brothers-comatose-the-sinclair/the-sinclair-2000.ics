@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afeddfa33e27a62d05e5a3c16e8de2957c0aee0e@pushpin.city
+DTSTAMP:20270318T000000Z
+DTSTART:20270319T000000Z
+DTEND:20270319T020000Z
+SUMMARY:The Brothers Comatose
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1698564
+URL:https://www.sinclaircambridge.com/events/detail/1698564
+END:VEVENT
+END:VCALENDAR

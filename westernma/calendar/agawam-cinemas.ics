@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Agawam Cinemas
+X-WR-CALDESC:What’s coming up at Agawam Cinemas\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f81ab735b69c7c50e980ca2359abe7998c534bba@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T154500Z
+DTEND:20261219T174500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Agawam Cinemas\, 866 Suffield St\, Agawam\, MA 01001
+DESCRIPTION:Times: 10:45am\, 11:30am\, 1:45pm\, 2:30pm\, 5:30pm\, 8:30pm\, 
+ 9:15pm\n2 hr. 31 mins\nhttps://agawamcinemas.org/\nFrom Pushpin Western Ma
+ ss: https://pushpin.city/westernma/
+URL:https://agawamcinemas.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:0be7ba7c6f719b59f901e03dcbbe069ed9dbe976@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Agawam Cinemas\, 866 Suffield St\, Agawam\, MA 01001
+DESCRIPTION:Times: 10:30am\, 11:30am\, 1:30pm\, 2:30pm\, 5:30pm\, 8:30pm\, 
+ 9:15pm\n2 hr. 31 mins\nhttps://agawamcinemas.org/\nFrom Pushpin Western Ma
+ ss: https://pushpin.city/westernma/
+URL:https://agawamcinemas.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:114bfe0167b79522e23ae136e5ef73b6e9fddbfb@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T001500Z
+DTEND:20261222T021500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Agawam Cinemas\, 866 Suffield St\, Agawam\, MA 01001
+DESCRIPTION:2 hr. 31 mins\nhttps://agawamcinemas.org/\nFrom Pushpin Western
+  Mass: https://pushpin.city/westernma/
+URL:https://agawamcinemas.org/
+END:VEVENT
+END:VCALENDAR

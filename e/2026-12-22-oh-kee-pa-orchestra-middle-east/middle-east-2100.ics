@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe85f7c050e8c7e6134c57c3a348358869fbdbf7@pushpin.city
+DTSTAMP:20261222T000000Z
+DTSTART:20261223T020000Z
+DTEND:20261223T040000Z
+SUMMARY:Oh Kee Pa Orchestra
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/oh-kee-pa-orchestra-middle-east
+ -zuzu-tickets/14806853?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/oh-kee-pa-orchestra-middle-east-zuzu-ti
+ ckets/14806853?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

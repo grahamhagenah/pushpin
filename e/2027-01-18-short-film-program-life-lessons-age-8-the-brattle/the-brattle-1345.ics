@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ce31c6a245858699e795f68225ed0a489e3ac44c@pushpin.city
+DTSTAMP:20270118T000000Z
+DTSTART:20270118T184500Z
+DTEND:20270118T204500Z
+SUMMARY:Short Film Program: Life Lessons (Age 8+)
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/special_events/short-film-program-life-
+ lessons-age-8/
+URL:https://brattlefilm.org/special_events/short-film-program-life-lessons-
+ age-8/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d76bbe66116ff64ab04c4edc41491f51c0fb49e@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Soular Eclipse
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/soular-eclipse-kr9kg
+URL:https://www.newcitybrewery.com/events-1/soular-eclipse-kr9kg
+END:VEVENT
+END:VCALENDAR

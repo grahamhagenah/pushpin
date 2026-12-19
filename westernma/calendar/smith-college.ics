@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Smith College
+X-WR-CALDESC:What’s coming up at Smith College\, from Pushpin Western Mas
+ s.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ac6b89a55775c0d6c5b0ff86b84ec1d5972340a7@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270218T213000Z
+DTEND:20270218T233000Z
+SUMMARY:Reading by Novelist Megan Giddings
+LOCATION:Smith College\, 10 Elm St\, Northampton\, MA 01063
+DESCRIPTION:https://www.smith.edu/news-events/events/reading-novelist-megan
+ -giddings\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.smith.edu/news-events/events/reading-novelist-megan-gidding
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:0b6d8a6fb236f0111f8331b5079f7d5ae50d3f2b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270312T223000Z
+DTEND:20270313T003000Z
+SUMMARY:Second Friday: Fumi Tomita Jazz Trio
+LOCATION:Smith College\, 10 Elm St\, Northampton\, MA 01063
+DESCRIPTION:Jazz musical performance by Fumi Tomita\nhttps://www.smith.edu/
+ news-events/events/second-friday-fumi-tomita-jazz-trio\nFrom Pushpin Weste
+ rn Mass: https://pushpin.city/westernma/
+URL:https://www.smith.edu/news-events/events/second-friday-fumi-tomita-jazz
+ -trio
+END:VEVENT
+END:VCALENDAR

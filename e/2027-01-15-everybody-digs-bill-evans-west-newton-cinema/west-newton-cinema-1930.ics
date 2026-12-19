@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b2269059073d3559fc9fd7e9d735029ce65fbf2e@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+SUMMARY:Everybody Digs Bill Evans
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/everybody-digs-bill-evan
+ s
+URL:https://www.westnewtoncinema.com/movie/everybody-digs-bill-evans
+END:VEVENT
+END:VCALENDAR

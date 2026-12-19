@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · The Foundry
+X-WR-CALDESC:What’s coming up at The Foundry\, from Pushpin Western Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:6eaba3950f2c3a3312989399f2bda26013a954cb@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270117T003000Z
+DTEND:20270117T023000Z
+SUMMARY:Magpie Duo
+LOCATION:The Foundry\, 2 Harris St\, West Stockbridge\, MA 01266
+DESCRIPTION:Magpie Duo is a violin-piano team celebrating the vibrant styli
+ stic diversity of music from the 20th century to today\, driven by the bel
+ ief that contemporary music is a meaningful source of artistic expression 
+ and inspiration to communities.\nhttps://thefoundryws.com/event/magpie-duo
+ /\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://thefoundryws.com/event/magpie-duo/
+END:VEVENT
+BEGIN:VEVENT
+UID:20c4ce383147ea897dd0bf4afd855e2b3122be75@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270212T003000Z
+DTEND:20270212T023000Z
+SUMMARY:Global Music Series: Rumbo Tumba
+LOCATION:The Foundry\, 2 Harris St\, West Stockbridge\, MA 01266
+DESCRIPTION:Considered a “one-man band\,” Facundo Salgado is a master o
+ f organic loops who plays\, records\, and mixes an impressive array of han
+ dcrafted instruments native to South America in real time.\nhttps://thefou
+ ndryws.com/event/global-music-series-rumbo-tumba/\nFrom Pushpin Western Ma
+ ss: https://pushpin.city/westernma/
+URL:https://thefoundryws.com/event/global-music-series-rumbo-tumba/
+END:VEVENT
+END:VCALENDAR

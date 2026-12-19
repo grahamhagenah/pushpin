@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2f3e29af97bbc3659b378c1878a4e17d6376629d@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:2001: A Space Odyssey
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/2001-a-space-ody
+ ssey/
+URL:https://nitehawkcinema.com/prospectpark/movies/2001-a-space-odyssey/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9457b147ebaed8b6ec3ee58a47d385513f9400dd@pushpin.city
+DTSTAMP:20261221T000000Z
+DTSTART:20261222T020000Z
+DTEND:20261222T040000Z
+SUMMARY:Ink
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/21eb9126-
+ 8d3a-5b84-b897-195fef4d6c05
+URL:https://booking.landmarktheatres.com/launch/ticketing/21eb9126-8d3a-5b8
+ 4-b897-195fef4d6c05
+END:VEVENT
+END:VCALENDAR

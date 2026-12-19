@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e93679798afd8df9025962f0dca4499ae650a23e@pushpin.city
+DTSTAMP:20270313T000000Z
+DTSTART:20270314T010000Z
+DTEND:20270314T030000Z
+SUMMARY:Derek Gripper: Music from the Strings of Mali (RBA)
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/derek-gripper-music-from-the-strings
+ -of-mali-rba/
+URL:https://roulette.org/event/derek-gripper-music-from-the-strings-of-mali
+ -rba/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d31d2cfdc18401c2de548e8576d48226106e5f23@pushpin.city
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T203000Z
+DTEND:20270131T223000Z
+SUMMARY:Echoes of Brigid 2027 - The Feminine Spirit of Ireland
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1514
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1514
+END:VEVENT
+END:VCALENDAR

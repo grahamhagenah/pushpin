@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Sally O'Brien's
+X-WR-CALDESC:What’s coming up at Sally O'Brien's\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:678f96743f545ff2c368df296f5c2ce586265bfa@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:SheBoom
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:Free show\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:b59bba40b45107d7ad97937deeed45030a0a6cad@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T003000Z
+DTEND:20261220T023000Z
+SUMMARY:Tim Gearan Band
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:$10\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:8f5afde51de2ee359128fc683de086594600dc35@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261220T213000Z
+DTEND:20261220T233000Z
+SUMMARY:Delanie Pickering Band
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:Free show\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:388bf58e5d6980bc04fa960714854fcbc9de07ae@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261221T023000Z
+DTEND:20261221T043000Z
+SUMMARY:Dub Apocalypse
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:d1dfd4a84e2e8ecb0bcd5c975684af76f1eefb97@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261222T003000Z
+DTEND:20261222T023000Z
+SUMMARY:The White Owls
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover Residency\nhttps://www.sallyobriensbar.com/music/\nFro
+ m Pushpin Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe8e498953e305d34de04e7fb178c8f411ca724@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
+SUMMARY:Dennis Brennan Band
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:$10\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:9bf23d2ac24625a75d79d0799049c42958d1e1e1@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261228T023000Z
+DTEND:20261228T043000Z
+SUMMARY:Dub Apocalypse
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:10a0850dac5eff8abc2caba9ab6eb322885c680b@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261229T003000Z
+DTEND:20261229T023000Z
+SUMMARY:The White Owls
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover Residency\nhttps://www.sallyobriensbar.com/music/\nFro
+ m Pushpin Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:61dec3cf500407f21f45d1a4d5dc8bd5e1944933@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20261231T003000Z
+DTEND:20261231T023000Z
+SUMMARY:Fandango
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No Cover\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

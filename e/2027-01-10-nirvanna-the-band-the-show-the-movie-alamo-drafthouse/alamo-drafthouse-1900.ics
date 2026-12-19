@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d8c54f8bec44e2a43d5cddd3306f73a2d4a0f2c@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270111T000000Z
+DTEND:20270111T020000Z
+SUMMARY:Nirvanna The Band The Show The Movie
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/drafthouse-recommends-nirvan
+ na-the-band-the-show-the-movie-the-commentary-track
+URL:https://drafthouse.com/boston/show/drafthouse-recommends-nirvanna-the-b
+ and-the-show-the-movie-the-commentary-track
+END:VEVENT
+END:VCALENDAR

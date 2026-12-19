@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f9e132e0bfaa874d1e39ac4ec30fd19b7fba327b@pushpin.city
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T030000Z
+SUMMARY:SOUL MAGNETS
+LOCATION:The Drake\, 44 N Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.thedrakeamherst.org/events/soul-magnets-1-29
+URL:https://www.thedrakeamherst.org/events/soul-magnets-1-29
+END:VEVENT
+END:VCALENDAR

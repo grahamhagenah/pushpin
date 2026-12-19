@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8c455fafc6da8efbf8f724999527ed89ca3d3aa@pushpin.city
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T231500Z
+DTEND:20261222T011500Z
+SUMMARY:The Day She Returns
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999005144-the-day-she-returns/
+URL:https://metrograph.com/film/9999005144-the-day-she-returns/
+END:VEVENT
+END:VCALENDAR

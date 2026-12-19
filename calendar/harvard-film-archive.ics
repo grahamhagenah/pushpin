@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Harvard Film Archive
+X-WR-CALDESC:What’s coming up at Harvard Film Archive\, from Pushpin Bost
+ on.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:358c762bb37224449e3ed2be00593a9f11d308d2@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:The Day He Arrives
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Hong Sangsoo\, 2011\nhttps://harvardfilmarchive.org
+ /calendar/the-day-he-arrives-2027-02\nFrom Pushpin Boston: https://pushpin
+ .city/
+URL:https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ce16ceed413b808fb67d72771688ee8b43de44@pushpin.city
+DTSTAMP:20261219T145724Z
+DTSTART:20270117T014500Z
+DTEND:20270117T034500Z
+SUMMARY:Tale of Cinema
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Hong Sangsoo\, 2005\nhttps://harvardfilmarchive.org
+ /calendar/tale-of-cinema-2027-01\nFrom Pushpin Boston: https://pushpin.cit
+ y/
+URL:https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01
+END:VEVENT
+END:VCALENDAR

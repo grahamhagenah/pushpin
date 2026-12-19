@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:90aeb7aabccf3c3e88c797ddb07e47c1be821c39@pushpin.city
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T161000Z
+DTEND:20261219T181000Z
+SUMMARY:Paper Tiger (2026)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/paper-tiger-2026
+URL:https://coolidge.org/films/paper-tiger-2026
+END:VEVENT
+END:VCALENDAR
