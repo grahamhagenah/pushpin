@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:49960dc3f01dede56e002d9f68fb4c28ce433503@pushpin.city
+DTSTAMP:20270320T000000Z
+DTSTART:20270321T000000Z
+DTEND:20270321T020000Z
+SUMMARY:SONA JOBARTEH BAND
+LOCATION:Somerville Theatre\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.somervilletheatre.com/production/sona-jobarteh-band
+ /
+URL:https://www.somervilletheatre.com/production/sona-jobarteh-band/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1a5102cb6181d535c06ab5c442efc9664de79e8c@pushpin.city
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T220000Z
+DTEND:20261231T000000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/werwulf/
+URL:https://nitehawkcinema.com/prospectpark/movies/werwulf/
+END:VEVENT
+END:VCALENDAR

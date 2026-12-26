@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:707a935455b8ba2afd61714681f4b1d0f1d52d10@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T220000Z
+DTEND:20270103T000000Z
+SUMMARY:New Year New Wave New Rave
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/new-year-new-wave-new-rave
+URL:https://www.imagescinema.org/movie/new-year-new-wave-new-rave
+END:VEVENT
+END:VCALENDAR

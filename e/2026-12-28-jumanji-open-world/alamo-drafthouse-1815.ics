@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1e3634815f104bdaf3372957d030aa01aca78fbb@pushpin.city
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T231500Z
+DTEND:20261229T011500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/jumanji-open-world
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+END:VCALENDAR

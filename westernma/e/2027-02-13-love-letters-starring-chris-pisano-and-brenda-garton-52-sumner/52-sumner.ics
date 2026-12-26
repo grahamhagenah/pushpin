@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8b2f581d0ceea41a6d65b8f735c4266aeeb4529b@pushpin.city
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Love Letters: Starring Chris Pisano and Brenda Garton
+LOCATION:52 Sumner\, 52 Sumner Ave\, Springfield\, MA 01108
+DESCRIPTION:https://52sumner.com/events-and-tickets/
+URL:https://52sumner.com/events-and-tickets/
+END:VEVENT
+END:VCALENDAR

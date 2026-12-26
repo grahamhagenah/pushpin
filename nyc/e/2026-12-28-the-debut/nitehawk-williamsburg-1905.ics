@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95e61bdeb450b719a5fb2746717e6ff24e3dc390@pushpin.city
+DTSTAMP:20261228T000000Z
+DTSTART:20261229T000500Z
+DTEND:20261229T020500Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+END:VCALENDAR

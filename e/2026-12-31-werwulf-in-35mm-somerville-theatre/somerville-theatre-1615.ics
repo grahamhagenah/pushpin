@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa2378e9d87a6e30f6faadaa16bb753f497fcf72@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T211500Z
+DTEND:20261231T231500Z
+SUMMARY:Werwulf in 35mm
+LOCATION:Somerville Theatre\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.somervilletheatre.com/production/werwulf-in-35mm/
+URL:https://www.somervilletheatre.com/production/werwulf-in-35mm/
+END:VEVENT
+END:VCALENDAR

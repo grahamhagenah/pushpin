@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:15549093aaec363e934bd6e6cc65201cacc2b243@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T173000Z
+DTEND:20261231T193000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:https://quadcinema.com/film/the-only-living-pickpocket-in-new-y
+ ork/
+URL:https://quadcinema.com/film/the-only-living-pickpocket-in-new-york/
+END:VEVENT
+END:VCALENDAR

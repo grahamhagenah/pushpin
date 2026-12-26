@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0fa27ee7b7a8ddbb8357604fbcb19f231462ab7b@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T161500Z
+DTEND:20270102T181500Z
+SUMMARY:My Cousin Vinny
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/my-cousin-vinny/
+URL:https://nitehawkcinema.com/williamsburg/movies/my-cousin-vinny/
+END:VEVENT
+END:VCALENDAR

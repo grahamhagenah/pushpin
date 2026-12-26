@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a8e48cc726325b4ed661bba7534ec4580da1e4a@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART:20270301T000000Z
+DTEND:20270301T020000Z
+SUMMARY:Rebounder – The Downtown People Tour
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://therockwell.org/calendar/rebounder-the-downtown-people-
+ tour/
+URL:https://therockwell.org/calendar/rebounder-the-downtown-people-tour/
+END:VEVENT
+END:VCALENDAR

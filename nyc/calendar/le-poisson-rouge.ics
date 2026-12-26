@@ -1,0 +1,574 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Le Poisson Rouge
+X-WR-CALDESC:What’s coming up at Le Poisson Rouge\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:94026f4fec00af2a66d7239f8b3c9851705f451c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T043000Z
+DTEND:20261231T063000Z
+SUMMARY:A Phish After-Party
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/phish26nyc/\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/phish26nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:57a65b8fda3a9cfea76050803d971a1f80ae6d3d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+SUMMARY:Rose Gold Presents: New Year’s Eve 2026
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/nye27nyc/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/nye27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:dbedbd32e3779aa0dc5cd63690dd0e252194cc16@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T230000Z
+DTEND:20270102T010000Z
+SUMMARY:Herbert Holler’s Freedom™ Party NYC
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/hhjan27nyc/\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/hhjan27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:012856eaa945b3990ba00b0126f4734068f4b2b2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T043000Z
+DTEND:20270103T063000Z
+SUMMARY:The Breaks
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/breaks27nyc/\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/breaks27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca5901daf149b884dd9220891d57e031ba33272@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270109T040000Z
+DTEND:20270109T060000Z
+SUMMARY:Gimme Gimme Disco
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/ggd12617/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/ggd12617/
+END:VEVENT
+BEGIN:VEVENT
+UID:70312a0d0c8aa883539d55c2c8ed716168c9e7d2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270110T040000Z
+DTEND:20270110T060000Z
+SUMMARY:Jams
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/jams0127nyc/\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/jams0127nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:9c1210d5d8282ac396de3179d12ba43fc1f4070c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:Jean-Michel Blais
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/jmb27nyc/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/jmb27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:47f6ce9bd79d74a278994c2d9bde73d03b0c5de7@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270114T230000Z
+DTEND:20270115T010000Z
+SUMMARY:Lakecia Benjamin\, Sullivan Fortner\, Tyreek McDole\, Davell Crawfo
+ rd + Georgia Heers
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/wjz27nyc/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/wjz27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:601f46dcb02dc97ee2aac00294c967a9d35c3b49@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270115T223000Z
+DTEND:20270116T003000Z
+SUMMARY:Winter Jazzfest Manhattan Marathon
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with Julius Rodriguez\, Donny McCaslin\, Melanie Charles\, The 
+ Greyboy Allstars\, Marc Ribot & Chad Taylor\nhttps://lpr.com/lpr_events/wj
+ fm27nyc/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/wjfm27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:6293d858e90bb892f8fdc5cc05726d91ebc65e68@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T183000Z
+DTEND:20270116T203000Z
+SUMMARY:Yacht House – Day Show
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/yh01e27nyc/\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/yh01e27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:90ab9d586092f44a32c6addda6a79f42a63851a3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T230000Z
+DTEND:20270117T010000Z
+SUMMARY:Yacht House
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/yh0127nyc/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/yh0127nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:756002d371d6be15b8765129e334f4ee2800c545@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T040000Z
+DTEND:20270117T060000Z
+SUMMARY:The Golden Age of EDM Party
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/edmjan1627nyc/\nFrom Pushpin NYC: ht
+ tps://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/edmjan1627nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb1b7c699f39dbfb3c56eeb45fcc3ed97f441f3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270118T010000Z
+DTEND:20270118T030000Z
+SUMMARY:Rewind: 2000s Rave
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/01rr27nyc/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/01rr27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:b268c3f8faa46295665629e2abb509d1b5367d11@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270119T000000Z
+DTEND:20270119T020000Z
+SUMMARY:From The Mountaintop
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/ftm27nyc/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/ftm27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d25c669f0dd5f701bca4a36872af11342c9a8d9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+SUMMARY:Ollabelle
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/ollabelle27nyc/\nFrom Pushpin NYC: h
+ ttps://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/ollabelle27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:ab972e8ef14a40208305ad4c0123b57094a18fcf@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270122T233000Z
+DTEND:20270123T013000Z
+SUMMARY:corto.alto
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with BIGYUKI\nhttps://lpr.com/lpr_events/ca27nyc/\nFrom Pushpin
+  NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/ca27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f32ce374d60b307bde542ef8cec1e091c7950c8@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T040000Z
+DTEND:20270123T060000Z
+SUMMARY:Y2K Party
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/y2kjan27nyc/\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/y2kjan27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:fadba681f830b315e22570ac79e0fb6cf14ba096@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T233000Z
+DTEND:20270124T013000Z
+SUMMARY:JAMES FELICE
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with MiWi La Lupa\nhttps://lpr.com/lpr_events/jf27nyc/\nFrom Pu
+ shpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/jf27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:11bae2caa362b7b20f32cfe10e183c98417b1976@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T040000Z
+DTEND:20270124T060000Z
+SUMMARY:Rammor
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/rammor27nyc/\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/rammor27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:62fbacdd1e586841c84f403410a6c73e2b7338b6@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270125T010000Z
+DTEND:20270125T030000Z
+SUMMARY:Sasha Velour’s NightGowns
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/svjan27nyc/\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/svjan27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:6b5d0a6bc435138b7ac0247b360a61eab3fd20ca@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270129T000000Z
+DTEND:20270129T020000Z
+SUMMARY:Odezenne
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/odezenne26nyc/\nFrom Pushpin NYC: ht
+ tps://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/odezenne26nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:d702ec3162c4d83752396c59f84372a6c553bfb9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270129T233000Z
+DTEND:20270130T013000Z
+SUMMARY:The David Bowie Engagement
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/bowie27nyc/\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/bowie27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:09c498a84378f910fdc6f3938e528023198a98f4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270130T040000Z
+DTEND:20270130T060000Z
+SUMMARY:CLUB COUNTESS Featuring LUANN
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with DJ K Styles\nhttps://lpr.com/lpr_events/cc0127nyc/\nFrom P
+ ushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/cc0127nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c0565f12d1eb03b23e853f3eb18cf683bb2326@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270130T220000Z
+DTEND:20270131T000000Z
+SUMMARY:Matinee Social Club: 90s vs. 00s Decade Battle
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/msc013027nyc/\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/msc013027nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d59a4f7547c922863cb62c7677b71690fbc36d1@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270131T040000Z
+DTEND:20270131T060000Z
+SUMMARY:The Golden Age of EDM Party
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/edmjan27nyc/\nFrom Pushpin NYC: http
+ s://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/edmjan27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc11a0cb66894923234574bcabbbc5d3c02a091e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270131T233000Z
+DTEND:20270201T013000Z
+SUMMARY:Everyone Asked About You
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with Holidays in United States\nhttps://lpr.com/lpr_events/eaay
+ 27nyc/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/eaay27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc2eb79a348746ac8679ddfb931e6101b26553d4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270207T000000Z
+DTEND:20270207T020000Z
+SUMMARY:Pearl and the Beard
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/pearl27nyc/\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/pearl27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:a52a5a63eed1e9c8d2181c4753ce84f65de193fc@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270207T233000Z
+DTEND:20270208T013000Z
+SUMMARY:Helado Negro\, Kate Stables & Sō Percussion
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/hnsp27nyc/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/hnsp27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:33b3668228b8cfdfc3bfd0fce44f020d12d2772c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270212T003000Z
+DTEND:20270212T023000Z
+SUMMARY:Cloud Nothings
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with Weird Nightmare\nhttps://lpr.com/lpr_events/cn27nyc/\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/cn27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:d2d0227d4c09a54b492830be5b676fd6638ad9f3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270212T233000Z
+DTEND:20270213T013000Z
+SUMMARY:Snail Mail (Solo)
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with Greg Mendez\nhttps://lpr.com/lpr_events/sm27nyc/\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/sm27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:14b0435739f929c92ff0195f1defe5302f08ea5b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270213T230000Z
+DTEND:20270214T010000Z
+SUMMARY:The Smiths Tribute NYC
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with Staring at the Sea\nhttps://lpr.com/lpr_events/altvday27ny
+ c/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/altvday27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:d46e28a0f2b6af84c23365e33f5dcd16e0dfb5b4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270214T040000Z
+DTEND:20270214T060000Z
+SUMMARY:$ome $exy $ongs 4 New York
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/vday4ny27nyc/\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/vday4ny27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:57a8d7ed2e0b57030a4e9a27434c7fe9f6297d3b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270217T230000Z
+DTEND:20270218T010000Z
+SUMMARY:Bing & Ruth
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/bnr27nyc/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/bnr27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:77783b1dae132249b00c51088af51dfe0b8528cc@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270219T000000Z
+DTEND:20270219T020000Z
+SUMMARY:Jamie Duffy
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with Megan Perry Fisher\nhttps://lpr.com/lpr_events/jd27nyc/\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/jd27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:b990fabce78c45a061938d903eeb072589626323@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270220T233000Z
+DTEND:20270221T013000Z
+SUMMARY:Beyond Vaudeville
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/bv27nyc/\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/bv27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e25b958c54503b4aff424c07f2014bc3652f65b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270225T233000Z
+DTEND:20270226T013000Z
+SUMMARY:galdive & rum.gold:
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/grg27nyc/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/grg27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:97ce01a1dd5961ff00a3d8fca29ca6681856eeaa@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270226T233000Z
+DTEND:20270227T013000Z
+SUMMARY:Romare (live)
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with Tone Ranger\nhttps://lpr.com/lpr_events/romare27nyc/\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/romare27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:48a2f3b09c1bdfa8a9d92b3f76ade1140b8dfabb@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270227T040000Z
+DTEND:20270227T060000Z
+SUMMARY:HEATED DANCE PARTY
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/bnet12661/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/bnet12661/
+END:VEVENT
+BEGIN:VEVENT
+UID:24b9fe21dcadedc6cb3cd830f4bc1857704b8dae@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270227T220000Z
+DTEND:20270228T000000Z
+SUMMARY:Matinee Social Club: 90s vs. 00s Decade Battle
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with DJ Chazz Rockwell & DJ K Styles\nhttps://lpr.com/lpr_event
+ s/msc0227nyc/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/msc0227nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:3d8a946475f4a5d1f997710550a15e0aa03a376d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270301T000000Z
+DTEND:20270301T020000Z
+SUMMARY:Saul Williams
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/sw27nyc/\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/sw27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:f968d4999436d28354c705811caef54fc214e73a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270302T233000Z
+DTEND:20270303T013000Z
+SUMMARY:The Arcadian Wild
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/taw27nyc/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/taw27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:f98c3508639b43e10287adfeb999eccd08b1ac15@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270304T233000Z
+DTEND:20270305T013000Z
+SUMMARY:BEYOND CREATION
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with Decrepit Birth & Vulvodynia\nhttps://lpr.com/lpr_events/bc
+ 27nyc/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/bc27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:3a3542e90344946b4635ab758a00023110673bed@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270312T000000Z
+DTEND:20270312T020000Z
+SUMMARY:Knapsack
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/knapsack27nyc/\nFrom Pushpin NYC: ht
+ tps://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/knapsack27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f1245168cffeb93d18e3d4ac1703a15313b4879@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270312T233000Z
+DTEND:20270313T013000Z
+SUMMARY:Bell X1
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:with Josh Kaufman\nhttps://lpr.com/lpr_events/bx26nyc/\nFrom Pu
+ shpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/bx26nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:89a65764a3b6aeefa3f71ea4fea507ce0cbd5e37@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270315T230000Z
+DTEND:20270316T010000Z
+SUMMARY:The Rescues
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/rescues27nyc/\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/rescues27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccd7210c323cd077beb617c76f58fa616e6a312f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270317T230000Z
+DTEND:20270318T010000Z
+SUMMARY:Land of Talk x SOAK
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/soak27nyc/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/soak27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:4bd8ca4ea660092f8934c8b2b0e94f8a22cfabf0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270318T223000Z
+DTEND:20270319T003000Z
+SUMMARY:Jake Xerxes Fussell
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/jxf27nyc/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/jxf27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:8d539d6e8d97f64133fed50659b1adc19fdb5b75@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270319T220000Z
+DTEND:20270320T000000Z
+SUMMARY:Robyn Hitchcock
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/rh27nyc/\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/rh27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:10e5c5a5d4e4bb520065cd8252d8d12865881ea2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270324T223000Z
+DTEND:20270325T003000Z
+SUMMARY:This Is The Kit
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/titk27nyc/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/titk27nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:0bddf4972c10a5cdeacadd03ca0048496dd7c133@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270325T230000Z
+DTEND:20270326T010000Z
+SUMMARY:SML
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:Times: 7pm\, 10pm\nhttps://lpr.com/lpr_events/sml0227nyc/\nFrom
+  Pushpin NYC: https://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/sml0227nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:f08b239033ed71d9b41cad9e269f4c1fd2f36a85@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270326T230000Z
+DTEND:20270327T010000Z
+SUMMARY:Darlingside
+LOCATION:Le Poisson Rouge\, 158 Bleecker St\, New York\, NY 10012
+DESCRIPTION:https://lpr.com/lpr_events/dside27nyc/\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://lpr.com/lpr_events/dside27nyc/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,268 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Brooklyn Music Kitchen
+X-WR-CALDESC:What’s coming up at Brooklyn Music Kitchen\, from Pushpin NY
+ C.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:b771f0a5fba2039920756c7fce84c3be64803c2f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+SUMMARY:Breaking Sound NYC at Brooklyn Music Kitchen 12/29
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6afc9363d9362500018c59bb\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afc9363d9362500018c59bb
+END:VEVENT
+BEGIN:VEVENT
+UID:2d3f5a17a2ccde1109197f22bc0ccadd1c8886c3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270106T003000Z
+DTEND:20270106T023000Z
+SUMMARY:Breaking Sound NYC at Brooklyn Music Kitchen 01/05
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b200a13eb8bae0001729bbb\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b200a13eb8bae0001729bbb
+END:VEVENT
+BEGIN:VEVENT
+UID:70c0626be3fc89ec800c2dfbbf467a23befd57cd@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270107T000000Z
+DTEND:20270107T020000Z
+SUMMARY:Featured Artist of the Week: Sisters G
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b17828a891cfb000139af13\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b17828a891cfb000139af13
+END:VEVENT
+BEGIN:VEVENT
+UID:cee5bf8848ee06461e8394430b42cfc2bfe252e6@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+SUMMARY:Lauryn Natalia\, raindogg\, Liz Bounds\, Victoria Grills + MORE!
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6ac3cfb1e902670001a11baa\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ac3cfb1e902670001a11baa
+END:VEVENT
+BEGIN:VEVENT
+UID:a5802e54ca7f487970e5c429a6fd5e808dee1f67@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Kai Weinkauf & "Spill"\, Abby Volta\, Cairoskill\, Terror Babies + 
+ MORE
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b1151231c96560001d2224c\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1151231c96560001d2224c
+END:VEVENT
+BEGIN:VEVENT
+UID:c1c78f418f62c73eba04b2015512aca8485ebe9d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270113T003000Z
+DTEND:20270113T023000Z
+SUMMARY:Breaking Sound NYC at Brooklyn Music Kitchen 01/12
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b23f01ccbda000001196059\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b23f01ccbda000001196059
+END:VEVENT
+BEGIN:VEVENT
+UID:181c165d13994832661b8145d9747bd44ce60ffc@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270115T003000Z
+DTEND:20270115T023000Z
+SUMMARY:Breaking Sound NYC at Brooklyn Music Kitchen 01/14
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b297d36fbbfe40001196553\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b297d36fbbfe40001196553
+END:VEVENT
+BEGIN:VEVENT
+UID:535dc3bb57f580ee5923569c8e239f0a49f4e5bc@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Rebel Kicks\, Full Steen Ahead\, Ray Sheehan\, Keith Roth @ The New
+  Variants + MORE
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6ac3d1733e99b100013f5be9\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ac3d1733e99b100013f5be9
+END:VEVENT
+BEGIN:VEVENT
+UID:c4176fcf50124e27f2a2fb14691339381b7d973b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:John Pronto\, Her Saving Grace + MORE!
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b0e457470d3350001494b71\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0e457470d3350001494b71
+END:VEVENT
+BEGIN:VEVENT
+UID:a2e6b48a55f33dadcd26d635ee13328ffcbb5a32@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270121T000000Z
+DTEND:20270121T020000Z
+SUMMARY:Featured Artist of the Week: MARLEY BONE
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b26a20348bb7800014f8c08\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b26a20348bb7800014f8c08
+END:VEVENT
+BEGIN:VEVENT
+UID:11f681647a3b65959613fa77f7f14bea664f45d5@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+SUMMARY:Taylor Hurd\, Zion Pfeifer
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b11591a6ebf65000132f507\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b11591a6ebf65000132f507
+END:VEVENT
+BEGIN:VEVENT
+UID:046389a0bdcb80a16b40aeb06363c836fdd55ffc@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+SUMMARY:misc.\, emilyXliam
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b05d350ca3c030001423f1f\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b05d350ca3c030001423f1f
+END:VEVENT
+BEGIN:VEVENT
+UID:478ccdcccb186d4605b73291e93128e92414caac@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+SUMMARY:Jesse Garwood\, boy blue\, Julia Raye\, The Scrubs + more!
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6af5c2b12f758d00018d7fa4\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af5c2b12f758d00018d7fa4
+END:VEVENT
+BEGIN:VEVENT
+UID:65ed722255d558dbf3f3e4695c4b40ace2c6f4b5@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270127T003000Z
+DTEND:20270127T023000Z
+SUMMARY:Breaking Sound NYC at Brooklyn Music Kitchen 01/26
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b216264825a6000011e3e58\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b216264825a6000011e3e58
+END:VEVENT
+BEGIN:VEVENT
+UID:8f5f80eca0b7776c9156e279c8d502746367ee81@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270128T000000Z
+DTEND:20270128T020000Z
+SUMMARY:Featured Artist of the Week: TIKIBABY
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b22c5863c06e100011b13ad\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b22c5863c06e100011b13ad
+END:VEVENT
+BEGIN:VEVENT
+UID:c137a8cf1a35cc8856b4b42e316c018564717e28@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+SUMMARY:School of Rock Brooklyn: Adult Program Showcase!
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b19a83f5573b70001c76e60\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b19a83f5573b70001c76e60
+END:VEVENT
+BEGIN:VEVENT
+UID:ce87ecae6a3fccd3cefc6797a8c9dfa7fe57ac5f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270131T000000Z
+DTEND:20270131T020000Z
+SUMMARY:Dream Logiq\, Copilots
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b0d9629de815e0001af45e9\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0d9629de815e0001af45e9
+END:VEVENT
+BEGIN:VEVENT
+UID:b57606ec4ab30a4d24818048b57782d0a3c35634@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270204T000000Z
+DTEND:20270204T020000Z
+SUMMARY:Featured Artist of the Week: Adrienne Wells
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b27faf298cc490001378192\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b27faf298cc490001378192
+END:VEVENT
+BEGIN:VEVENT
+UID:0872487d77d2a8195ea6e9ec827f8f596bb6f113@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+SUMMARY:Iam Shamar\, Annia
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b1c1b45bd03500001ed3817\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1c1b45bd03500001ed3817
+END:VEVENT
+BEGIN:VEVENT
+UID:06815d05f2e6eb563a1d6aa9e43e990d349f96f0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270206T000000Z
+DTEND:20270206T020000Z
+SUMMARY:New Yeller\, Brendan Lane & the Sugar Packets + MORE!
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6af5bae9a236b40001077ebf\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af5bae9a236b40001077ebf
+END:VEVENT
+BEGIN:VEVENT
+UID:02ff333c0e0218dd7f267b19e6bf9e267c4b71b3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270207T000000Z
+DTEND:20270207T020000Z
+SUMMARY:Cowboy Chords\, Juliette Reilly\, Photosynth + MORE!
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6ad6d6434e2c340001ecc3d4\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ad6d6434e2c340001ecc3d4
+END:VEVENT
+BEGIN:VEVENT
+UID:1eebd4f0ad3346502185d3cbcfbaa089485196d2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270211T000000Z
+DTEND:20270211T020000Z
+SUMMARY:Featured Artist of the Week: Dan Weintraub: Jerry Garcia Retrospect
+ ive with Story and Song
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6af5bf282f758d000129cf7a\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af5bf282f758d000129cf7a
+END:VEVENT
+BEGIN:VEVENT
+UID:f3cc0df95c597a9fbc21f8bd6c3e465086285275@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270213T000000Z
+DTEND:20270213T020000Z
+SUMMARY:Medha Siena\, LAMÄR + MORE!
+LOCATION:Brooklyn Music Kitchen\, 177 Vanderbilt Ave\, Brooklyn\, NY 11205
+DESCRIPTION:https://dice.fm/event/6b26a6e52f25270001e2bf9b\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b26a6e52f25270001e2bf9b
+END:VEVENT
+END:VCALENDAR

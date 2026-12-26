@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:226cede132c362e3d760e45c77f51d61d61a9732@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270125T004500Z
+DTEND:20270125T024500Z
+SUMMARY:Farewell Illusions
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62564
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62564
+END:VEVENT
+END:VCALENDAR

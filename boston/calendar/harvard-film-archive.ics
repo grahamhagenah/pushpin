@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Harvard Film Archive
+X-WR-CALDESC:What’s coming up at Harvard Film Archive\, from Pushpin Bost
+ on.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:358c762bb37224449e3ed2be00593a9f11d308d2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:The Day He Arrives
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Hong Sangsoo\, 2011\nhttps://harvardfilmarchive.org
+ /calendar/the-day-he-arrives-2027-02\nFrom Pushpin Boston: https://pushpin
+ .city/
+URL:https://harvardfilmarchive.org/calendar/the-day-he-arrives-2027-02
+END:VEVENT
+BEGIN:VEVENT
+UID:b5ce16ceed413b808fb67d72771688ee8b43de44@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T014500Z
+DTEND:20270117T034500Z
+SUMMARY:Tale of Cinema
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Hong Sangsoo\, 2005\nhttps://harvardfilmarchive.org
+ /calendar/tale-of-cinema-2027-01\nFrom Pushpin Boston: https://pushpin.cit
+ y/
+URL:https://harvardfilmarchive.org/calendar/tale-of-cinema-2027-01
+END:VEVENT
+BEGIN:VEVENT
+UID:549db672178d8340154309c2a11ed7890b141f3a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+SUMMARY:On the Beach at Night Alone
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Hong Sangsoo\, 2017\nhttps://harvardfilmarchive.org
+ /calendar/on-the-beach-at-night-alone-2027-02\nFrom Pushpin Boston: https:
+ //pushpin.city/
+URL:https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-202
+ 7-02
+END:VEVENT
+BEGIN:VEVENT
+UID:3f3883df91aefa2e58d2af4d60558a6c3abf95e4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T021500Z
+DTEND:20270123T041500Z
+SUMMARY:Introduction
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Hong Sangsoo\, 2021\nhttps://harvardfilmarchive.org
+ /calendar/introduction-2027-01\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://harvardfilmarchive.org/calendar/introduction-2027-01
+END:VEVENT
+BEGIN:VEVENT
+UID:a330f927b2449472d13d11fb0b4930dd55f41803@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+SUMMARY:Ivan’s Childhood / The Steamroller and the Violin
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Part of The Legend of Tarkovsky · Screening on Film\nhttps://h
+ arvardfilmarchive.org/calendar/ivans-childhood-2027-03\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://harvardfilmarchive.org/calendar/ivans-childhood-2027-03
+END:VEVENT
+END:VCALENDAR

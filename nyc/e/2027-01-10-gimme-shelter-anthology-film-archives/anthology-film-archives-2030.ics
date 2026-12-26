@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77d9e875b7794e668b520230d1f6cb21834cbdff@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270111T013000Z
+DTEND:20270111T033000Z
+SUMMARY:Gimme Shelter
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62528
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62528
+END:VEVENT
+END:VCALENDAR

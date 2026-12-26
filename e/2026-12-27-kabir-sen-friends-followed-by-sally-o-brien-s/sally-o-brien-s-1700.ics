@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:15796357c669121eb46a58fc6019177e86f74265@pushpin.city
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+SUMMARY:Kabir Sen & Friends ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

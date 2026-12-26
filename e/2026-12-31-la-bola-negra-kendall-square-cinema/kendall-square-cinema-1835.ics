@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:348b1dffd26348f0f6f3e2260eaa011b33fab5e1@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T233500Z
+DTEND:20270101T013500Z
+SUMMARY:La Bola Negra
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/54628d7d-
+ 32ac-5683-99a2-ac1162a3b808
+URL:https://booking.landmarktheatres.com/launch/ticketing/54628d7d-32ac-568
+ 3-99a2-ac1162a3b808
+END:VEVENT
+END:VCALENDAR

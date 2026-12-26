@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28bfb14b965d53b3f1c813500f3f074a06c2882e@pushpin.city
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T211000Z
+DTEND:20270106T231000Z
+SUMMARY:The Grandmaster [Extended Hong Kong Cut]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999001260-the-grandmaster-extended
+ -hong-kong-cut/
+URL:https://metrograph.com/film/9999001260-the-grandmaster-extended-hong-ko
+ ng-cut/
+END:VEVENT
+END:VCALENDAR

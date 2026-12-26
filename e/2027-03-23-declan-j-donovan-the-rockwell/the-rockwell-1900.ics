@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9a235eb6aa820beaff377327bd5cbf5bd1de7e7@pushpin.city
+DTSTAMP:20270323T000000Z
+DTSTART:20270323T230000Z
+DTEND:20270324T010000Z
+SUMMARY:Declan J. Donovan
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://therockwell.org/calendar/declan-j-donovan/
+URL:https://therockwell.org/calendar/declan-j-donovan/
+END:VEVENT
+END:VCALENDAR

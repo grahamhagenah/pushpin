@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de233b3c864a5537f354c8554b4e949be363b0fb@pushpin.city
+DTSTAMP:20261229T000000Z
+DTSTART:20261230T033000Z
+DTEND:20261230T053000Z
+SUMMARY:Mr. Irrelevant
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/mr-irrelevant
+URL:https://drafthouse.com/boston/show/mr-irrelevant
+END:VEVENT
+END:VCALENDAR

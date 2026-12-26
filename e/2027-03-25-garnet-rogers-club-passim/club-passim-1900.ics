@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff1d358c9cb6c0295fef8791950b138e64c1d81e@pushpin.city
+DTSTAMP:20270325T000000Z
+DTSTART:20270325T230000Z
+DTEND:20270326T010000Z
+SUMMARY:Garnet Rogers
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/garnet-rogers/
+URL:https://www.passim.org/live-music/events/garnet-rogers/
+END:VEVENT
+END:VCALENDAR

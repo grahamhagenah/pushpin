@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:128ad28fadb568160ede3e544893f19f1ef4c5e7@pushpin.city
+DTSTAMP:20270213T000000Z
+DTSTART:20270213T150000Z
+DTEND:20270213T170000Z
+SUMMARY:Artful Ice Shanties: Illumination
+LOCATION:Brattleboro Museum & Art Center\, 10 Vernon St\, Brattleboro\, VT 
+ 05301
+DESCRIPTION:https://www.brattleboromuseum.org/event/artful-ice-shanties-ill
+ umination/
+URL:https://www.brattleboromuseum.org/event/artful-ice-shanties-illuminatio
+ n/
+END:VEVENT
+END:VCALENDAR

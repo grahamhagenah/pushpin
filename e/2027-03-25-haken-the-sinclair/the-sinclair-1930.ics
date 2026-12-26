@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:67efd04dca81dc6f73f3af4068a468f57024acc8@pushpin.city
+DTSTAMP:20270325T000000Z
+DTSTART:20270325T233000Z
+DTEND:20270326T013000Z
+SUMMARY:Haken
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1646479
+URL:https://www.sinclaircambridge.com/events/detail/1646479
+END:VEVENT
+END:VCALENDAR

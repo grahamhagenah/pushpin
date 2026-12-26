@@ -1,0 +1,455 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · The Platform
+X-WR-CALDESC:What’s coming up at The Platform\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:5bd15d4639b666d7fa17ad266060e7d43f1bc30b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+SUMMARY:Honeysuckle
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Tempo Stage\nhttps://www.theplatformkendall.org/productions/hon
+ eysuckle/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/honeysuckle/
+END:VEVENT
+BEGIN:VEVENT
+UID:2564403f811c80c2847c1aa559b94822c30d73dd@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270110T200000Z
+DTEND:20270110T220000Z
+SUMMARY:Bowie Cello Symphonic Aura: Black Star Visualized
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ bowie-cello-symphonic-aura-blackstar-visualized/\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/bowie-cello-symphonic-au
+ ra-blackstar-visualized/
+END:VEVENT
+BEGIN:VEVENT
+UID:38a861c1bb904c2f70f9867a430ec614f3b7d0d6@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270115T003000Z
+DTEND:20270115T023000Z
+SUMMARY:Gretchen Parlato
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ gretchen-parlato/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/gretchen-parlato/
+END:VEVENT
+BEGIN:VEVENT
+UID:565747464f971aa5f3ce00a929a1c0a01b29d774@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270115T003000Z
+DTEND:20270115T023000Z
+SUMMARY:Tipa Tipo
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Tempo Stage\nhttps://www.theplatformkendall.org/productions/tip
+ a-tipo/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/tipa-tipo/
+END:VEVENT
+BEGIN:VEVENT
+UID:23a482a496086f801e66ddb451f58d7321ec3ca6@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+SUMMARY:Balla Kouyaté & Matchume Zango
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Tempo Stage\nhttps://www.theplatformkendall.org/productions/bal
+ la-kouyate-and-matchume-zango-bala-bila/\nFrom Pushpin Boston: https://pus
+ hpin.city/
+URL:https://www.theplatformkendall.org/productions/balla-kouyate-and-matchu
+ me-zango-bala-bila/
+END:VEVENT
+BEGIN:VEVENT
+UID:270dba88ef5fbcad99d6fdc156391081e9829138@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+SUMMARY:The Dirty Dozen Brass Band
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ the-dirty-brass-dozen-band/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/the-dirty-brass-dozen-ba
+ nd/
+END:VEVENT
+BEGIN:VEVENT
+UID:e8f68d96d58d40a8913eea35aac536ba79471795@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+SUMMARY:Amythyst Kiah
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ amythyst-kiah/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/amythyst-kiah/
+END:VEVENT
+BEGIN:VEVENT
+UID:4054abf136886da2c3780bd7a2602bc45c04251e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+SUMMARY:KALOS
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/performance/kalos-2027-01-16
+ -2000/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/performance/kalos-2027-01-16-2000/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b064963ab7d87c4407c9910c78c94b691b981d8@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T210000Z
+DTEND:20270117T230000Z
+SUMMARY:Joshua Redman Quartet
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Times: 4pm\, 7:30pm\nTakeda Theater\nhttps://www.theplatformken
+ dall.org/productions/joshua-redman-quartet/\nFrom Pushpin Boston: https://
+ pushpin.city/
+URL:https://www.theplatformkendall.org/productions/joshua-redman-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:483c599ba4505a14c937a290196a0831722ee586@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T003000Z
+DTEND:20270124T023000Z
+SUMMARY:The Weight of Nothing
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ the-weight-of-nothing-fy27/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/the-weight-of-nothing-fy
+ 27/
+END:VEVENT
+BEGIN:VEVENT
+UID:9d52c5aa29c634f0df3d32413b8a0cc5049a5acd@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270125T003000Z
+DTEND:20270125T023000Z
+SUMMARY:Alash
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ alash/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/alash/
+END:VEVENT
+BEGIN:VEVENT
+UID:b331966e15af5378f1e236094d8653a0ddfd5d11@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270130T010000Z
+DTEND:20270130T030000Z
+SUMMARY:Cirque Kalabanté
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ cirque-kabalante-afrique-en-cirque/\nFrom Pushpin Boston: https://pushpin.
+ city/
+URL:https://www.theplatformkendall.org/productions/cirque-kabalante-afrique
+ -en-cirque/
+END:VEVENT
+BEGIN:VEVENT
+UID:109e127ffa374912e71eb48bbe15a2f94e552764@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+SUMMARY:Cirque Kalabanté
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ cirque-kabalante-afrique-en-cirque/\nFrom Pushpin Boston: https://pushpin.
+ city/
+URL:https://www.theplatformkendall.org/productions/cirque-kabalante-afrique
+ -en-cirque/
+END:VEVENT
+BEGIN:VEVENT
+UID:18dc519e483b9613845b1ad9010250193242f3bc@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270131T200000Z
+DTEND:20270131T220000Z
+SUMMARY:Cirque Kalabanté
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ cirque-kabalante-afrique-en-cirque/\nFrom Pushpin Boston: https://pushpin.
+ city/
+URL:https://www.theplatformkendall.org/productions/cirque-kabalante-afrique
+ -en-cirque/
+END:VEVENT
+BEGIN:VEVENT
+UID:51c18d63f85a71d352b08f1a83e06d745b10ca5f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270206T010000Z
+DTEND:20270206T030000Z
+SUMMARY:Kurt Elling's Wildflowers
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ wildflowers-kurt-elling-with-fred-hersch/\nFrom Pushpin Boston: https://pu
+ shpin.city/
+URL:https://www.theplatformkendall.org/productions/wildflowers-kurt-elling-
+ with-fred-hersch/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a653c824ea8ae4d5fd0ff40c26d8207c17615bf@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+SUMMARY:The Hot Sardines
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ the-hot-sardines/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/the-hot-sardines/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4b71a63cd8f20189983b8a6e50bd9882e591db@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270207T200000Z
+DTEND:20270207T220000Z
+SUMMARY:The Hot Sardines
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ the-hot-sardines/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/the-hot-sardines/
+END:VEVENT
+BEGIN:VEVENT
+UID:97934928506cd14e1f7840e41a86bd61c252ff70@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270213T010000Z
+DTEND:20270213T030000Z
+SUMMARY:Yamato
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ yamato/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/yamato/
+END:VEVENT
+BEGIN:VEVENT
+UID:b588f1c2dc9b54b30f29a72da94878834d2a86ce@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270213T200000Z
+DTEND:20270213T220000Z
+SUMMARY:Yamato
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Times: 3pm\, 8pm\nTakeda Theater\nhttps://www.theplatformkendal
+ l.org/productions/yamato/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/yamato/
+END:VEVENT
+BEGIN:VEVENT
+UID:2646a4e991ab40c42fc5aa84579389d02267f418@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270218T000000Z
+DTEND:20270218T020000Z
+SUMMARY:CelloGayageum
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Tempo Stage\nhttps://www.theplatformkendall.org/productions/cel
+ logayageum/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/cellogayageum/
+END:VEVENT
+BEGIN:VEVENT
+UID:4174dea4a2de0698eb0e2b2d7a88ba9665d6e69d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270218T233000Z
+DTEND:20270219T013000Z
+SUMMARY:Trail of Stars
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Tempo Stage\nhttps://www.theplatformkendall.org/productions/tra
+ il-of-stars-fy27/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/trail-of-stars-fy27/
+END:VEVENT
+BEGIN:VEVENT
+UID:d7aff086eab2f3cdd40dd2419dc1d4587fa70b9e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+SUMMARY:Juanito Pascual Trio
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ juanito-pascual-trio-flamenco-celebration-of-jimi-hendrix/\nFrom Pushpin B
+ oston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/juanito-pascual-trio-fla
+ menco-celebration-of-jimi-hendrix/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc466adf92bf300b751244fe0d9d2a0bfb8c492f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270228T010000Z
+DTEND:20270228T030000Z
+SUMMARY:Philadanco!
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ philadanco/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/philadanco/
+END:VEVENT
+BEGIN:VEVENT
+UID:b9a39f05deeb4e65c0537f7aaed32376fde7619e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270228T200000Z
+DTEND:20270228T220000Z
+SUMMARY:Philadanco!
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ philadanco/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/philadanco/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff7a467c0a1d1f07861d4bbe7cfff1131c565cc@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270303T003000Z
+DTEND:20270303T023000Z
+SUMMARY:International Guitar Night
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ international-guitar-night/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/international-guitar-nig
+ ht/
+END:VEVENT
+BEGIN:VEVENT
+UID:2666122421098e892b83d7122d6f021bb4c07130@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270305T000000Z
+DTEND:20270305T020000Z
+SUMMARY:Rite of Strings
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/performance/rite-of-strings-
+ 2027-03-04-1900/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/performance/rite-of-strings-2027-03-
+ 04-1900/
+END:VEVENT
+BEGIN:VEVENT
+UID:c8fdedb2419c424e40efda0e148f6167e787c3fd@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270305T003000Z
+DTEND:20270305T023000Z
+SUMMARY:Marquis Hill
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ marquis-hill/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/marquis-hill/
+END:VEVENT
+BEGIN:VEVENT
+UID:e246294d3319e6658297c60c16067d95c5b85880@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270306T010000Z
+DTEND:20270306T030000Z
+SUMMARY:Isaiah Collier: Joy
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ isaiah-collier-the-defiance/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/isaiah-collier-the-defia
+ nce/
+END:VEVENT
+BEGIN:VEVENT
+UID:915c93dee96db8b77846a35d3e2c4622e56ae45b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:Cassie Kollman
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Tempo Stage\nhttps://www.theplatformkendall.org/productions/cas
+ sie-kollman-fy27/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/cassie-kollman-fy27/
+END:VEVENT
+BEGIN:VEVENT
+UID:b9cd9146bd07ff32464b821b948dc787dbf8beff@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:Derek Gripper & Alam Khan
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ derek-gripper-alam-khan-fy27/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/derek-gripper-alam-khan-
+ fy27/
+END:VEVENT
+BEGIN:VEVENT
+UID:373b506ce880ba0269bca345abfe2bc6a498be63@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270307T200000Z
+DTEND:20270307T220000Z
+SUMMARY:Screendance Roadshow
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Tempo Stage\nhttps://www.theplatformkendall.org/productions/scr
+ eendance-roadshow-playing-favorites/\nFrom Pushpin Boston: https://pushpin
+ .city/
+URL:https://www.theplatformkendall.org/productions/screendance-roadshow-pla
+ ying-favorites/
+END:VEVENT
+BEGIN:VEVENT
+UID:a53088a24379439b4fe71da8364e24622cdf2482@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+SUMMARY:Flamenkora
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Tempo Stage\nhttps://www.theplatformkendall.org/productions/fla
+ menkora/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/flamenkora/
+END:VEVENT
+BEGIN:VEVENT
+UID:74ef8b82a1a9ec4d3bf6782ce1e6d90fcdabbf76@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+SUMMARY:Rubberband
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ rubberband-reckless-underdog/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/rubberband-reckless-unde
+ rdog/
+END:VEVENT
+BEGIN:VEVENT
+UID:89b4d902b04ba239023513c0928038c974b2b938@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270314T010000Z
+DTEND:20270314T030000Z
+SUMMARY:Rubberband
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ rubberband-reckless-underdog/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/rubberband-reckless-unde
+ rdog/
+END:VEVENT
+BEGIN:VEVENT
+UID:3a1809a9564373e2659982b7b00a3905228b0a96@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270314T190000Z
+DTEND:20270314T210000Z
+SUMMARY:Ladysmith Black Mambazo
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Times: 3pm\, 7pm\nTakeda Theater\nhttps://www.theplatformkendal
+ l.org/productions/ladysmith-black-mambazo/\nFrom Pushpin Boston: https://p
+ ushpin.city/
+URL:https://www.theplatformkendall.org/productions/ladysmith-black-mambazo/
+END:VEVENT
+BEGIN:VEVENT
+UID:58d9d28664715c9f9568f2bf2605816520f1fe03@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+SUMMARY:Cécilia
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Tempo Stage\nhttps://www.theplatformkendall.org/productions/cec
+ ilia/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/cecilia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ffbb5b131064c8c57f81b91dc5545c3e1a60914@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+SUMMARY:Lucibela
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ lucibela/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/lucibela/
+END:VEVENT
+BEGIN:VEVENT
+UID:bcddb81211fd9cbecbdb241bf626920647ec5233@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270325T233000Z
+DTEND:20270326T013000Z
+SUMMARY:Mayrig
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:Takeda Theater\nhttps://www.theplatformkendall.org/productions/
+ mayrig/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.theplatformkendall.org/productions/mayrig/
+END:VEVENT
+END:VCALENDAR

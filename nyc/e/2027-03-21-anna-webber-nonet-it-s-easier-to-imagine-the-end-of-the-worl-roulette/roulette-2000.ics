@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d66c8dd49a81a7ffdc6da65ee7c06ef79abae65@pushpin.city
+DTSTAMP:20270321T000000Z
+DTSTART:20270322T000000Z
+DTEND:20270322T020000Z
+SUMMARY:Anna Webber Nonet: it’s easier to imagine the end of the world…
+  (Album Release)
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/anna-webber-nonet-its-easier-to-imag
+ ine-the-end-of-the-world/
+URL:https://roulette.org/event/anna-webber-nonet-its-easier-to-imagine-the-
+ end-of-the-world/
+END:VEVENT
+END:VCALENDAR

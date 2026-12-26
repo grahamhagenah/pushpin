@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe31b3c6770c27c3d49b00a7bccc326418bf5afa@pushpin.city
+DTSTAMP:20270319T000000Z
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+SUMMARY:Lucibela
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/lucibela/
+URL:https://www.theplatformkendall.org/productions/lucibela/
+END:VEVENT
+END:VCALENDAR

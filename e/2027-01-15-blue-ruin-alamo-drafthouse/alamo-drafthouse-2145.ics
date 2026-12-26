@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:71eb53f10340d7184bc94495164be722e5ef9192@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T024500Z
+DTEND:20270116T044500Z
+SUMMARY:Blue Ruin
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/blue-ruin
+URL:https://drafthouse.com/boston/show/blue-ruin
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ddf0e2fd748d760ab4ee688073e0310704c16cba@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T180000Z
+DTEND:20270110T200000Z
+SUMMARY:Yiddish Dance for Simchas
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/1/10/yiddish-dance-for-s
+ imchas
+URL:https://www.lilypadinman.com/home/2027/1/10/yiddish-dance-for-simchas
+END:VEVENT
+END:VCALENDAR

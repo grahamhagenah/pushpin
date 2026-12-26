@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8af41b765caeac9daa1c16b197aca67d948192e7@pushpin.city
+DTSTAMP:20270312T000000Z
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+SUMMARY:Flamenkora
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/flamenkora/
+URL:https://www.theplatformkendall.org/productions/flamenkora/
+END:VEVENT
+END:VCALENDAR

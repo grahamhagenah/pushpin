@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4b3f5e4e4d157950845194af087a4da80ba17b4f@pushpin.city
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T235000Z
+DTEND:20261228T015000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/jumanji-open-wor
+ ld/
+URL:https://nitehawkcinema.com/prospectpark/movies/jumanji-open-world/
+END:VEVENT
+END:VCALENDAR

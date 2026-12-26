@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:32a6553075b8ac832f1e6b61c5f4c67c2f1665c4@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T180000Z
+DTEND:20270123T200000Z
+SUMMARY:The Metropolitan Opera: La Fanciulla del West (2027)
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/828b65e2-
+ 7127-5b59-ad35-5b4f6764ea2a
+URL:https://booking.landmarktheatres.com/launch/ticketing/828b65e2-7127-5b5
+ 9-ad35-5b4f6764ea2a
+END:VEVENT
+END:VCALENDAR

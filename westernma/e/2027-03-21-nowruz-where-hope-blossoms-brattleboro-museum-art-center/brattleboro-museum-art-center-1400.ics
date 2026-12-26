@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:29e4f59fc412b3eebf5bae59f34bbc9d2baa7d39@pushpin.city
+DTSTAMP:20270321T000000Z
+DTSTART:20270321T180000Z
+DTEND:20270321T200000Z
+SUMMARY:Nowruz: Where Hope Blossoms
+LOCATION:Brattleboro Museum & Art Center\, 10 Vernon St\, Brattleboro\, VT 
+ 05301
+DESCRIPTION:https://www.brattleboromuseum.org/event/nowruz-where-hope-bloss
+ oms/
+URL:https://www.brattleboromuseum.org/event/nowruz-where-hope-blossoms/
+END:VEVENT
+END:VCALENDAR

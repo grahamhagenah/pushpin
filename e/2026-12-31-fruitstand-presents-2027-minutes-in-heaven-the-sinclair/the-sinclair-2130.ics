@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4086375aa8e939ab5ab28746ba2fe03e529efc13@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20270101T023000Z
+DTEND:20270101T043000Z
+SUMMARY:fruitstand presents: 2027 minutes in heaven
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1704236
+URL:https://www.sinclaircambridge.com/events/detail/1704236
+END:VEVENT
+END:VCALENDAR

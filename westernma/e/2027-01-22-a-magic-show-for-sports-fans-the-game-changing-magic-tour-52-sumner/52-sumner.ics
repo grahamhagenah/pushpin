@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4178c6a568d9a7465f3195e990ba78e1ffe3d071@pushpin.city
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:A Magic Show For Sports Fans: The Game Changing Magic Tour
+LOCATION:52 Sumner\, 52 Sumner Ave\, Springfield\, MA 01108
+DESCRIPTION:https://events.humanitix.com/springfieldmagic
+URL:https://events.humanitix.com/springfieldmagic
+END:VEVENT
+END:VCALENDAR

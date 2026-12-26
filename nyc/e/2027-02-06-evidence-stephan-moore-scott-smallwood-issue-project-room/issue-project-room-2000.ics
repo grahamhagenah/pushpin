@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46e3de5152b67c96e9921bf396d043e82d763b2c@pushpin.city
+DTSTAMP:20270206T000000Z
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+SUMMARY:Evidence: Stephan Moore & Scott Smallwood
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:https://issueprojectroom.org/event/evidence-stephan-moore-scott
+ -smallwood
+URL:https://issueprojectroom.org/event/evidence-stephan-moore-scott-smallwo
+ od
+END:VEVENT
+END:VCALENDAR

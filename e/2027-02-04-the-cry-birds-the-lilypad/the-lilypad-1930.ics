@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d5cebc4bf10cccf241082c2d6b36c5e42b49f684@pushpin.city
+DTSTAMP:20270204T000000Z
+DTSTART:20270205T003000Z
+DTEND:20270205T023000Z
+SUMMARY:The Cry Birds
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/2/4/the-cry-birds
+URL:https://www.lilypadinman.com/home/2027/2/4/the-cry-birds
+END:VEVENT
+END:VCALENDAR

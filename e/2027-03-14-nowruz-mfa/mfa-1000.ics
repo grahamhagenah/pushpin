@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c2acd42421b2b6d6528aa4c77c51d0cbed4d41ea@pushpin.city
+DTSTAMP:20270314T000000Z
+DTSTART:20270314T140000Z
+DTEND:20270314T160000Z
+SUMMARY:Nowruz
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/special-event/nowruz?event=153001
+URL:https://www.mfa.org/event/special-event/nowruz?event=153001
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fbac062f0b8009416f1c0f3cd39c2431dac4b709@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T203000Z
+DTEND:20270117T223000Z
+SUMMARY:Minotaur
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/minotaur
+URL:https://www.imagescinema.org/movie/minotaur
+END:VEVENT
+END:VCALENDAR

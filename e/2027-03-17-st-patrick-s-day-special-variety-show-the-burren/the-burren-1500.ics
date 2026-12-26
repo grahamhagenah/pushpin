@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47dfe9c3558ab4615f77d4f6eafa3341f60b5329@pushpin.city
+DTSTAMP:20270317T000000Z
+DTSTART:20270317T190000Z
+DTEND:20270317T210000Z
+SUMMARY:St. Patrick's Day Special Variety Show
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=797
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=797
+END:VEVENT
+END:VCALENDAR

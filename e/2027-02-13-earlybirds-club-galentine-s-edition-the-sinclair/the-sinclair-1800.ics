@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cea291722bb05141a66fcd66e9f0c99de07d51ec@pushpin.city
+DTSTAMP:20270213T000000Z
+DTSTART:20270213T230000Z
+DTEND:20270214T010000Z
+SUMMARY:Earlybirds Club: Galentine's Edition!
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1726098
+URL:https://www.sinclaircambridge.com/events/detail/1726098
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8453ab7f3ba8a371dd6a92ea1e5ee8e0ca0dab16@pushpin.city
+DTSTAMP:20270118T000000Z
+DTSTART:20270118T153000Z
+DTEND:20270118T173000Z
+SUMMARY:Puppet Showplace Live: “The Loose Caboose” by Harry LaCoste (Ag
+ es 3-10)
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/special_events/puppet-showplace/
+URL:https://brattlefilm.org/special_events/puppet-showplace/
+END:VEVENT
+END:VCALENDAR

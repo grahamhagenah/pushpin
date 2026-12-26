@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:44bed34d4846be7aa8c45b7f2bb45786bc54ed0d@pushpin.city
+DTSTAMP:20261229T000000Z
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+SUMMARY:The Debut
+LOCATION:Somerville Theatre\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.somervilletheatre.com/production/the-debut/
+URL:https://www.somervilletheatre.com/production/the-debut/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:43a8ffcce14750e654826c66b4a34a0ffda496ef@pushpin.city
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T181500Z
+DTEND:20261227T201500Z
+SUMMARY:Dune: Part Three
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/dune-part-three
+URL:https://www.westnewtoncinema.com/movie/dune-part-three
+END:VEVENT
+END:VCALENDAR

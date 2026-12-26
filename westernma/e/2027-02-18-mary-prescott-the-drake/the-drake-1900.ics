@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2c447888da1e4e9e4bc8a8cde8f1b043243e5317@pushpin.city
+DTSTAMP:20270218T000000Z
+DTSTART:20270219T000000Z
+DTEND:20270219T020000Z
+SUMMARY:MARY PRESCOTT
+LOCATION:The Drake\, 44 N Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.thedrakeamherst.org/events/mary-prescott
+URL:https://www.thedrakeamherst.org/events/mary-prescott
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:30b47e33a31be16f30b78e739ceb1ca94a70d09e@pushpin.city
+DTSTAMP:20270121T000000Z
+DTSTART:20270121T210000Z
+DTEND:20270121T230000Z
+SUMMARY:Tangles
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/tangles
+URL:https://drafthouse.com/boston/show/tangles
+END:VEVENT
+END:VCALENDAR

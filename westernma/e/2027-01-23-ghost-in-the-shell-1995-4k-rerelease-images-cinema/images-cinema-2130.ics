@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:82409a7fe9decd86c12acf88086ad051b6fa9b09@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270124T023000Z
+DTEND:20270124T043000Z
+SUMMARY:Ghost in the Shell (1995) (4K Rerelease)
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/ghost-in-the-shell-1995-4k-r
+ erelease
+URL:https://www.imagescinema.org/movie/ghost-in-the-shell-1995-4k-rerelease
+END:VEVENT
+END:VCALENDAR

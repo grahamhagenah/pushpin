@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:41bec7083bad194dc398076d2c8e411d799d2b44@pushpin.city
+DTSTAMP:20270324T000000Z
+DTSTART:20270324T230000Z
+DTEND:20270325T010000Z
+SUMMARY:Melissa Strype
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://therockwell.org/calendar/melissa-strype/
+URL:https://therockwell.org/calendar/melissa-strype/
+END:VEVENT
+END:VCALENDAR

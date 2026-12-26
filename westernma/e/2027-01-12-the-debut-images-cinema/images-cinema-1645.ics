@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2dae4ab096dcf0306d7435fd353d9f9b9ebf112c@pushpin.city
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T214500Z
+DTEND:20270112T234500Z
+SUMMARY:The Debut
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/the-debut
+URL:https://www.imagescinema.org/movie/the-debut
+END:VEVENT
+END:VCALENDAR

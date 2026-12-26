@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28430c1aaa2f0b171f284aa695012727a3bbc5ae@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T020000Z
+DTEND:20270103T040000Z
+SUMMARY:GLOBAL ENTRY
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/global-entry-middle-east-corner
+ bakery-tickets/15052073?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/global-entry-middle-east-cornerbakery-t
+ ickets/15052073?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

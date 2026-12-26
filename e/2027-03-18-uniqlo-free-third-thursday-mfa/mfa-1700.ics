@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:885096b731c3f207b2e86d4c5c1bb8b9604c9fcf@pushpin.city
+DTSTAMP:20270318T000000Z
+DTSTART:20270318T210000Z
+DTEND:20270318T230000Z
+SUMMARY:UNIQLO Free Third Thursday
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/special-event/uniqlo-free-third-thurs
+ day-march-2027?event=184296
+URL:https://www.mfa.org/event/special-event/uniqlo-free-third-thursday-marc
+ h-2027?event=184296
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a0b4b7ca9e79db1cc18bc95c72116103c5a4e3b8@pushpin.city
+DTSTAMP:20270122T000000Z
+DTSTART:20270123T024500Z
+DTEND:20270123T044500Z
+SUMMARY:Green Room
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/green-room
+URL:https://drafthouse.com/boston/show/green-room
+END:VEVENT
+END:VCALENDAR

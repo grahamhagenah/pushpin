@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af152cfd5de34e5dc62f0ad6ae99bf1cd028c55c@pushpin.city
+DTSTAMP:20270324T000000Z
+DTSTART:20270324T230000Z
+DTEND:20270325T010000Z
+SUMMARY:Alex Sampson
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Boston\, MA 02134
+DESCRIPTION:https://www.ticketmaster.com/alex-sampson-boston-massachusetts-
+ 03-24-2027/event/0100654EE1D15F4A
+URL:https://www.ticketmaster.com/alex-sampson-boston-massachusetts-03-24-20
+ 27/event/0100654EE1D15F4A
+END:VEVENT
+END:VCALENDAR

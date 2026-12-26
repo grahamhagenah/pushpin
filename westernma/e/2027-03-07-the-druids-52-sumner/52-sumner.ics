@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bdcd14ef9dd5ebb3b03569e0eef445775513ad0e@pushpin.city
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:The Druids
+LOCATION:52 Sumner\, 52 Sumner Ave\, Springfield\, MA 01108
+DESCRIPTION:https://www.eventbrite.com/e/the-druids-songs-stories-tour-with
+ -dancers-from-the-claddagh-school-tickets-2004018668785
+URL:https://www.eventbrite.com/e/the-druids-songs-stories-tour-with-dancers
+ -from-the-claddagh-school-tickets-2004018668785
+END:VEVENT
+END:VCALENDAR

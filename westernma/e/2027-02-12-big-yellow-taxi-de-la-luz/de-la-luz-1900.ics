@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e5b1dffa063b3ddb167a20808fb4ca679c0da37@pushpin.city
+DTSTAMP:20270212T000000Z
+DTSTART:20270213T000000Z
+DTEND:20270213T020000Z
+SUMMARY:Big Yellow Taxi
+LOCATION:De La Luz\, 114 Race St\, Holyoke\, MA 01040
+DESCRIPTION:https://delaluz.org/events/big-yellow-taxi
+URL:https://delaluz.org/events/big-yellow-taxi
+END:VEVENT
+END:VCALENDAR

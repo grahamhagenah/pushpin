@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:23938a86cd838bf4dbb9ad6698cc58ab945b0e0f@pushpin.city
+DTSTAMP:20270323T000000Z
+DTSTART:20270324T000000Z
+DTEND:20270324T020000Z
+SUMMARY:The John Hartford Fiddle Tune Project
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/the-john-hartford-fidd
+ le-tune-project/
+URL:https://www.passim.org/live-music/events/the-john-hartford-fiddle-tune-
+ project/
+END:VEVENT
+END:VCALENDAR

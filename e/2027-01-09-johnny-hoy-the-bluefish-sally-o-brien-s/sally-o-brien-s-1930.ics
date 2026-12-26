@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b79b8cbe7cfeba6bf3096892781bb8579ddba91@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270110T003000Z
+DTEND:20270110T023000Z
+SUMMARY:Johnny Hoy & the Bluefish
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f037e0862aa745194e98ec145e80b73c457180c@pushpin.city
+DTSTAMP:20270122T000000Z
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+SUMMARY:On the Beach at Night Alone
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:https://harvardfilmarchive.org/calendar/on-the-beach-at-night-a
+ lone-2027-02
+URL:https://harvardfilmarchive.org/calendar/on-the-beach-at-night-alone-202
+ 7-02
+END:VEVENT
+END:VCALENDAR

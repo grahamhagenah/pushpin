@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:107605a2516deaa6dfcf8c8819dd6693f9bcd5e3@pushpin.city
+DTSTAMP:20270210T000000Z
+DTSTART:20270211T003000Z
+DTEND:20270211T023000Z
+SUMMARY:Brian O’Donovan Legacy Series: Conor Connolly & Pádraig Ó Dubhg
+ haill
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1950
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1950
+END:VEVENT
+END:VCALENDAR

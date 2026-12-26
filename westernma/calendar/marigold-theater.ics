@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Marigold Theater
+X-WR-CALDESC:What’s coming up at Marigold Theater\, from Pushpin Western 
+ Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:3d3d8d7c7f3700e54400ab4011514a71183efb59@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T013000Z
+DTEND:20261227T033000Z
+SUMMARY:Aretha Franklin – A Night in Tribute Ft. Chantell
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:ARETHA FRANKLIN: A NIGHT IN TRIBUTE Join us at the Marigold The
+ ater for A night in Tribute to Aretha Franklin\, Featuring incredible loca
+ l powerhouse Chantell! Joining Chantell on the stage as the talent stacked
+  all star band will be Josh Hirst\, Lexi Weege\, Parker McQueeney\, Jimmy 
+ Robitaille\, Matt Schneider\, Charell Jenkins\, and Beth Rose.\nhttps://ma
+ rigold.org/aretha-franklin-a-night-in-tribute-ft-chantell/\nFrom Pushpin W
+ estern Mass: https://pushpin.city/westernma/
+URL:https://marigold.org/aretha-franklin-a-night-in-tribute-ft-chantell/
+END:VEVENT
+BEGIN:VEVENT
+UID:046beddcd53d62af225130859a87996649fccc5c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+SUMMARY:New Year’s Eve: The Disco Ball
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:Thursday December 31st\nhttps://marigold.org/nyedisco/\nFrom Pu
+ shpin Western Mass: https://pushpin.city/westernma/
+URL:https://marigold.org/nyedisco/
+END:VEVENT
+BEGIN:VEVENT
+UID:8ddc1c0d5cd0cc917ff37a0fd9685c7f8b6f2f6f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T003000Z
+DTEND:20270103T023000Z
+SUMMARY:Sutherland\, Jalbert & Hommel
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:Support Free Events · Saturday\, January 2\, 2027 · 84 Cottag
+ e St. Easthampton MA · Show 7:30 pm · FREE · SAT DEC 26 · THU DEC 31 
+ · SAT JAN 2 · SUN JAN 3 · THU JAN 7 · SAT JAN 9 · SUN JAN 10 · SAT J
+ AN 16 · SUN JAN 17\nhttps://marigold.org/sutherland-jalbert-hommel/\nFrom
+  Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://marigold.org/sutherland-jalbert-hommel/
+END:VEVENT
+BEGIN:VEVENT
+UID:6068dd3b4ce1d04e78ec3f7a9de3d41720d77c91@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T210000Z
+DTEND:20270103T230000Z
+SUMMARY:Butterfly Swing
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:Bring your dancing shoes and get ready to cut some rug! BUTTERF
+ LY SWING BAND brings a hot storm of joyous\, danceable and exuberant music
+ . The band’s wide repertoire includes timeless numbers from across three
+  decades. Make sure to come through an hour early for the exclusive dance 
+ lesson offered by Mark and Christine so you can jive and swing through the
+  early evening!\nhttps://marigold.org/butterfly-swing-2/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://marigold.org/butterfly-swing-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:44f858a5ca997b00754a37a7b51ac04ae2452b40@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Grateful Dead Night January
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:Support Free Events · SAT DEC 26 · THU DEC 31 · SAT JAN 2 ·
+  SUN JAN 3 · THU JAN 7 · SAT JAN 9 · SUN JAN 10 · SAT JAN 16 · SUN JA
+ N 17 · FRI JAN 22 · FRI JAN 29 · SAT JAN 30 · THU DEC 24 · SAT DEC 26
+  · SUN DEC 27\nhttps://marigold.org/grateful-dead-night-january/\nFrom Pu
+ shpin Western Mass: https://pushpin.city/westernma/
+URL:https://marigold.org/grateful-dead-night-january/
+END:VEVENT
+BEGIN:VEVENT
+UID:04eac06d6e8d5e40a30f97c32fb5d3ca52ad381e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T230000Z
+DTEND:20270117T010000Z
+SUMMARY:2027 Hartsbrook Cabaret
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:The 2027 Hartsbrook Cabaret will be produced by the Hartsbrook 
+ 12th grade senior class! We will have such a fun evening together! This ev
+ ent will raise funds for the senior class trip and as always\, will be an 
+ opportunity for the community to come together! Please come support Hartsb
+ rook and share your talent or simply come spend a night at the beautiful M
+ arigold Theater.\nhttps://marigold.org/hartsbrook/\nFrom Pushpin Western M
+ ass: https://pushpin.city/westernma/
+URL:https://marigold.org/hartsbrook/
+END:VEVENT
+BEGIN:VEVENT
+UID:b70413f9ec258db9b50648f761fc4fdb4f54c0b2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Salsa Sundays January
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:SAT DEC 26 · THU DEC 31 · SAT JAN 2 · SUN JAN 3 · THU JAN 7
+  · SAT JAN 9 · SUN JAN 10 · SAT JAN 16 · SUN JAN 17 · FRI JAN 22 · F
+ RI JAN 29 · SAT JAN 30 · THU DEC 24 · SAT DEC 26 · SUN DEC 27 · MON D
+ EC 28\nhttps://marigold.org/salsa-sundays-january/\nFrom Pushpin Western M
+ ass: https://pushpin.city/westernma/
+URL:https://marigold.org/salsa-sundays-january/
+END:VEVENT
+BEGIN:VEVENT
+UID:be65a0ae0715ebd5c76fa6b91ef4f9e601ef6a60@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:The Greys w/ Goldsetter
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:SAT DEC 26 · THU DEC 31 · SAT JAN 2 · SUN JAN 3 · THU JAN 7
+  · SAT JAN 9 · SUN JAN 10 · SAT JAN 16 · SUN JAN 17 · FRI JAN 22 · F
+ RI JAN 29 · SAT JAN 30 · THU DEC 24 · SAT DEC 26 · SUN DEC 27\nhttps:/
+ /marigold.org/the-greys-w-goldsetter/\nFrom Pushpin Western Mass: https://
+ pushpin.city/westernma/
+URL:https://marigold.org/the-greys-w-goldsetter/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4a3ad1b993b1d6b93946feebd2aa9f88c24f62e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270130T010000Z
+DTEND:20270130T030000Z
+SUMMARY:Makeshift Hammer // DiTrani Brothers // Kivimäe
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:Join us Friday\, January 29th for an evening with Makeshift Ham
+ mer joined by local bands\, DiTrani Brothers & Kivimäe!\nhttps://marigold
+ .org/makeshift-hammer-ditrani-brothers-kivimae/\nFrom Pushpin Western Mass
+ : https://pushpin.city/westernma/
+URL:https://marigold.org/makeshift-hammer-ditrani-brothers-kivimae/
+END:VEVENT
+BEGIN:VEVENT
+UID:d268e89d178e84f784ffdb74dadb68d1ef2aa215@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Mind Left Body
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:SAT DEC 26 · THU DEC 31 · SAT JAN 2 · SUN JAN 3 · THU JAN 7
+  · SAT JAN 9 · SUN JAN 10 · SAT JAN 16 · SUN JAN 17 · FRI JAN 22 · F
+ RI JAN 29 · SAT JAN 30 · THU DEC 24 · SAT DEC 26 · SUN DEC 27\nhttps:/
+ /marigold.org/mind-left-body/\nFrom Pushpin Western Mass: https://pushpin.
+ city/westernma/
+URL:https://marigold.org/mind-left-body/
+END:VEVENT
+END:VCALENDAR

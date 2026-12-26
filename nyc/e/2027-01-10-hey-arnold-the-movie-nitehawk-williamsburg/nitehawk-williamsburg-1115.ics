@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f49969987d9687a410cd7437f1d22ecc61d2a33@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T161500Z
+DTEND:20270110T181500Z
+SUMMARY:Hey Arnold! The Movie
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/hey-arnold-the-m
+ ovie/
+URL:https://nitehawkcinema.com/williamsburg/movies/hey-arnold-the-movie/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,506 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Film Forum
+X-WR-CALDESC:What’s coming up at Film Forum\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a207a0e88517432e628f99ab14aa51dcab21dcfb@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T171500Z
+DTEND:20261226T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\, 7:45pm\nhttps://filmforum.org/film/all-o
+ f-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:c6852d7a26737fd127374fd187ec95ae5c97ab0d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T174000Z
+DTEND:20261226T194000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:40pm\, 4:50pm\, 6:45pm\nhttps://filmforum.org/film/fa
+ therland\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:f38d9ae234ba12ee8c699f533ee029bb6c119cd8@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T175000Z
+DTEND:20261226T195000Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:50pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-m
+ ountain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:b9bfd1e237e680aead7781605668d84953faae78@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T180000Z
+DTEND:20261226T200000Z
+SUMMARY:Trouble in Paradise
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:10pm\, 5:20pm\, 7:30pm\nhttps://filmforum.org/fi
+ lm/trouble-in-paradise\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/trouble-in-paradise
+END:VEVENT
+BEGIN:VEVENT
+UID:330ea91decd1cb9305149e241b376e037934c2f5@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T194000Z
+DTEND:20261226T214000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 2:40pm\, 8:40pm\nhttps://filmforum.org/film/the-friends-
+ house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:6c49d45e6f38286499b18fecd5d93338cc25004e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T201000Z
+DTEND:20261226T221000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:10pm\, 8pm\nhttps://filmforum.org/film/accident-2026\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:34f4e380eb2cb9834235fd8bb9d2f2a0e8a9facc@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T160000Z
+DTEND:20261227T180000Z
+SUMMARY:Ball of Fire
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/ball-of-fire-ffjr-2026\nFrom Pushpin
+  NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/ball-of-fire-ffjr-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4e271a3d12db973297d35b1ccaa4a38d4a0c2d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T165000Z
+DTEND:20261227T185000Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 11:50am\, 3:40pm\, 7:30pm\nhttps://filmforum.org/film/al
+ l-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:20991d99fe9a1e696ecbcaf54c19ddd7984a51f3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T174000Z
+DTEND:20261227T194000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:40pm\, 4:50pm\, 6:45pm\nhttps://filmforum.org/film/fa
+ therland\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:8f0adc83e7b5dce17f3fd8206a5fddb371532e45@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T175000Z
+DTEND:20261227T195000Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:50pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-m
+ ountain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:cd98499e0fad5d0c9ecdd391637e7538b133facd@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T183000Z
+DTEND:20261227T203000Z
+SUMMARY:Trouble in Paradise
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:30pm\, 3:30pm\, 5:40pm\, 7:50pm\nhttps://filmforum.org
+ /film/trouble-in-paradise\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/trouble-in-paradise
+END:VEVENT
+BEGIN:VEVENT
+UID:d8234e8ed9d5728a72bc102faa8782bbf1f13abf@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T194000Z
+DTEND:20261227T214000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 2:40pm\, 8:40pm\nhttps://filmforum.org/film/the-friends-
+ house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:258d51eb2a94cc8c4a0a9e822c014a3c09708a1c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T201000Z
+DTEND:20261227T221000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:10pm\, 8pm\nhttps://filmforum.org/film/accident-2026\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:91a6890d6bb384c360f17599f182a5096ccadf06@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T171500Z
+DTEND:20261228T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\, 7:45pm\nhttps://filmforum.org/film/all-o
+ f-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:bdf1418e6b419a7a6aac4e5fdcb832b7e6b9af24@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T172000Z
+DTEND:20261228T192000Z
+SUMMARY:Trouble in Paradise
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 2:20pm\, 4:30pm\, 8:20pm\nhttps://filmforum.or
+ g/film/trouble-in-paradise\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/trouble-in-paradise
+END:VEVENT
+BEGIN:VEVENT
+UID:22e4473a125f3d5cf933271df7f4412cc929cf21@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T174000Z
+DTEND:20261228T194000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:40pm\, 4:50pm\, 6:45pm\nhttps://filmforum.org/film/fa
+ therland\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:17888bf99620d05ff12b6a9f9c733915b6e78d12@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T175000Z
+DTEND:20261228T195000Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:50pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-m
+ ountain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:35682cf9b27a75d8f56483eb404613dfb94cbd83@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T194000Z
+DTEND:20261228T214000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 2:40pm\, 8:40pm\nhttps://filmforum.org/film/the-friends-
+ house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:3c9ae00a6f124e046844738b4bf0cc2c1b6f0700@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T201000Z
+DTEND:20261228T221000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:10pm\, 8pm\nhttps://filmforum.org/film/accident-2026\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:df8eb2d29234b883cdd1e4d20de4ecf5232220d3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T233000Z
+DTEND:20261229T013000Z
+SUMMARY:The Doll
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/the-doll-silent-lubitsch\nFrom Pushp
+ in NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-doll-silent-lubitsch
+END:VEVENT
+BEGIN:VEVENT
+UID:f2201eac9f3e12f0462fcf4886f6bd34926ad62d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T171500Z
+DTEND:20261229T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\, 7:45pm\nhttps://filmforum.org/film/all-o
+ f-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:89c69a7c6e116391964af540ea3bd5960c48c94f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T174000Z
+DTEND:20261229T194000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:40pm\, 4:50pm\, 6:45pm\nhttps://filmforum.org/film/fa
+ therland\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:b04b4eb85673d3915e952349ed00093658b5d07e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T175000Z
+DTEND:20261229T195000Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:50pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-m
+ ountain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:982d4148ed9cae54ce7252a69ee3df347c3c7cb8@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T180000Z
+DTEND:20261229T200000Z
+SUMMARY:Trouble in Paradise
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:10pm\, 5:20pm\, 7:30pm\nhttps://filmforum.org/fi
+ lm/trouble-in-paradise\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/trouble-in-paradise
+END:VEVENT
+BEGIN:VEVENT
+UID:98504932d9b0e5545e1d9fc236fa5f68ffd14897@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T194000Z
+DTEND:20261229T214000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 2:40pm\, 8:40pm\nhttps://filmforum.org/film/the-friends-
+ house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:44f02c1f243ea866b4eb7ff70c64b00b0f1706dd@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T201000Z
+DTEND:20261229T221000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:10pm\, 8pm\nhttps://filmforum.org/film/accident-2026\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:7b708525e730bbd18088b68763865ab7ac4a0b30@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T171500Z
+DTEND:20261230T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\, 7:45pm\nhttps://filmforum.org/film/all-o
+ f-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:fa031c545eb4f60eebcb8a20a7734a14c34c0204@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T174000Z
+DTEND:20261230T194000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:40pm\, 4:50pm\, 6:45pm\nhttps://filmforum.org/film/fa
+ therland\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:efd4d038b4f608d3b8acf4a835224292dc857140@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T175000Z
+DTEND:20261230T195000Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:50pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-m
+ ountain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:1e3c04a4041d8817d20daa202d9b4eaee8ecd83b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T180000Z
+DTEND:20261230T200000Z
+SUMMARY:Trouble in Paradise
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:10pm\, 5:20pm\, 7:30pm\nhttps://filmforum.org/fi
+ lm/trouble-in-paradise\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/trouble-in-paradise
+END:VEVENT
+BEGIN:VEVENT
+UID:1aba822f7669e456312cf1e32858ec4faca78957@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T194000Z
+DTEND:20261230T214000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 2:40pm\, 8:40pm\nhttps://filmforum.org/film/the-friends-
+ house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:a499ab79ad6b05f9a69d01ecca28f016b27ae54a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T201000Z
+DTEND:20261230T221000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:10pm\, 8pm\nhttps://filmforum.org/film/accident-2026\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:6771d49afbce0f6295071b723aa178fd74782fd3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T171500Z
+DTEND:20261231T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\, 7:45pm\nhttps://filmforum.org/film/all-o
+ f-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:d0921d76099bcf8c9bedb7bddb7eab52dbc3df04@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T172000Z
+DTEND:20261231T192000Z
+SUMMARY:Trouble in Paradise
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 2:20pm\, 4:30pm\, 8:30pm\nhttps://filmforum.or
+ g/film/trouble-in-paradise\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/trouble-in-paradise
+END:VEVENT
+BEGIN:VEVENT
+UID:8f3206e775cc939941b431de8c5f8f67519cd50a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T174000Z
+DTEND:20261231T194000Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:40pm\, 4:50pm\, 6:45pm\nhttps://filmforum.org/film/fa
+ therland\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:0400dd42e59a3c84ff409ea58f03a29023709301@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T175000Z
+DTEND:20261231T195000Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:50pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-m
+ ountain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:c65a13e98c7412dead2d8528ca29cc7055fbd8ef@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T194000Z
+DTEND:20261231T214000Z
+SUMMARY:The Friend's House Is Here
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 2:40pm\, 8:40pm\nhttps://filmforum.org/film/the-friends-
+ house-is-here\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-friends-house-is-here
+END:VEVENT
+BEGIN:VEVENT
+UID:ec67d30e30b007a53eef0b3e27339cd09f4119a3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T201000Z
+DTEND:20261231T221000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:10pm\, 8pm\nhttps://filmforum.org/film/accident-2026\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:b99968f307cce0cd82528b30e1ad35d0c5816701@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T233000Z
+DTEND:20270101T013000Z
+SUMMARY:So This Is Paris
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/so-this-is-paris-silent-lubitsch\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/so-this-is-paris-silent-lubitsch
+END:VEVENT
+BEGIN:VEVENT
+UID:2226859352b9a52f840807de41ac09c440c61726@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T171500Z
+DTEND:20270101T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\, 7:45pm\nhttps://filmforum.org/film/all-o
+ f-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:c7e0ba06c878287257cc643ff1f60f366af6ef8c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T172000Z
+DTEND:20270101T192000Z
+SUMMARY:Un Flic
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 2:30pm\, 4:40pm\, 6:50pm\, 9pm\nhttps://filmfo
+ rum.org/film/un-flic\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+UID:ddfe8f2ac4d6fbdc67fe56715fe2e4e67f41e792@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T173000Z
+DTEND:20270101T193000Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:30pm\, 3:10pm\, 7:50pm\nhttps://filmforum.org/film/ra
+ ise-the-red-lantern\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+UID:f8d98473547dff4eca3e7ef546129f9a0b7f637d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T181500Z
+DTEND:20270101T201500Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:15pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-mo
+ untain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:0c8f3b82246637ce00ba3636ca01ee0df640314c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T203500Z
+DTEND:20270101T223500Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:35pm\, 5:50pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:017bedd14d750ffaf117f2d7070bb5a7449b11d0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T010000Z
+DTEND:20270102T030000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/accident-2026\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+END:VCALENDAR

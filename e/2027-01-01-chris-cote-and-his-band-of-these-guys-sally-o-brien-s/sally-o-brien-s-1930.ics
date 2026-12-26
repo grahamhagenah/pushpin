@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2ee3225f826fd536a74d5786c1c239a52a5a46d@pushpin.city
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T003000Z
+DTEND:20270102T023000Z
+SUMMARY:Chris Cote and his Band of These Guys
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

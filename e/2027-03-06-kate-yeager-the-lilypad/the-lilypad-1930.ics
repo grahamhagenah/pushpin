@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a4253ba3ac0cae18433bb39b1f5381d86073953f@pushpin.city
+DTSTAMP:20270306T000000Z
+DTSTART:20270307T003000Z
+DTEND:20270307T023000Z
+SUMMARY:Kate Yeager
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/3/6/kate-yeager
+URL:https://www.lilypadinman.com/home/2027/3/6/kate-yeager
+END:VEVENT
+END:VCALENDAR

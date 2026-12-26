@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1e78741121575c6d5249a5042bdfb21a50e44ff0@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T180000Z
+SUMMARY:The Rock & Roll Playhouse Plays Music Of Grateful Dead For Kids
+LOCATION:Paradise\, 967 Commonwealth Ave\, Boston\, MA 02215
+DESCRIPTION:https://www.ticketmaster.com/the-rock-roll-playhouse-plays-musi
+ c-boston-massachusetts-01-09-2027/event/01006582E8A9EF28
+URL:https://www.ticketmaster.com/the-rock-roll-playhouse-plays-music-boston
+ -massachusetts-01-09-2027/event/01006582E8A9EF28
+END:VEVENT
+END:VCALENDAR

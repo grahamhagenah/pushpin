@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4eb41bc09ca6c9b36fe240c76cb333599efe18e3@pushpin.city
+DTSTAMP:20270310T000000Z
+DTSTART:20270311T010000Z
+DTEND:20270311T030000Z
+SUMMARY:Gang Of Four
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1680085
+URL:https://www.sinclaircambridge.com/events/detail/1680085
+END:VEVENT
+END:VCALENDAR

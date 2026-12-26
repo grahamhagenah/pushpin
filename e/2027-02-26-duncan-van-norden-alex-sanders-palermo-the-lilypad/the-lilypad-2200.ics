@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e116ebc83569d6a496645c30d6f8f337b7fb5e45@pushpin.city
+DTSTAMP:20270226T000000Z
+DTSTART:20270227T030000Z
+DTEND:20270227T050000Z
+SUMMARY:Duncan Van Norden / Alex Sanders / Palermo
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/2/26/duncan-van-norden-a
+ lex-sanders-palermo
+URL:https://www.lilypadinman.com/home/2027/2/26/duncan-van-norden-alex-sand
+ ers-palermo
+END:VEVENT
+END:VCALENDAR

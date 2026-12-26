@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1f93efdc03d9a07e409bd7135afff3d10f40f64a@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270111T010000Z
+DTEND:20270111T030000Z
+SUMMARY:JGB Tribute\, The Diamond Blues
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=822
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=822
+END:VEVENT
+END:VCALENDAR

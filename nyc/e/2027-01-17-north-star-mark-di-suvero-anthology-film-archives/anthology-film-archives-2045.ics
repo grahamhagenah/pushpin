@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:78e5160dadf8a4bfd588dff83c040a1b68f6e099@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270118T014500Z
+DTEND:20270118T034500Z
+SUMMARY:North Star: Mark Di Suvero
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62618
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62618
+END:VEVENT
+END:VCALENDAR

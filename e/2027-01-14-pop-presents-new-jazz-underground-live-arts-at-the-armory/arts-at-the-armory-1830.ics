@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2bfe63bfdec84fe76f19058894c7a0caec4a895b@pushpin.city
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T233000Z
+DTEND:20270115T013000Z
+SUMMARY:POP Presents: New Jazz Underground Live
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+DESCRIPTION:https://artsatthearmory.org/events/pop-presents-new-jazz-underg
+ round-live/
+URL:https://artsatthearmory.org/events/pop-presents-new-jazz-underground-li
+ ve/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:573636ad7219c6c50b496810397ad71f5c7d9498@pushpin.city
+DTSTAMP:20270125T000000Z
+DTSTART:20270126T023000Z
+DTEND:20270126T043000Z
+SUMMARY:Mystery Voyage
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/special-event-mystery-voyage
+ -january-2027
+URL:https://drafthouse.com/boston/show/special-event-mystery-voyage-january
+ -2027
+END:VEVENT
+END:VCALENDAR

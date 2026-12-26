@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:871c8d0777d4a0cf752d2324a86b448bd413d086@pushpin.city
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T224000Z
+DTEND:20261228T004000Z
+SUMMARY:Trouble in Paradise
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/trouble-in-paradise
+URL:https://filmforum.org/film/trouble-in-paradise
+END:VEVENT
+END:VCALENDAR

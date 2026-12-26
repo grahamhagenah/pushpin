@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:76e242b268284e731f05c97e1245afe3bf494a51@pushpin.city
+DTSTAMP:20270304T000000Z
+DTSTART:20270305T000000Z
+DTEND:20270305T020000Z
+SUMMARY:Hrushka\, Wendy Lucas
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1934
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1934
+END:VEVENT
+END:VCALENDAR

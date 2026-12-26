@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8d06b53b029343f959b87bd31fbfc48cf0108d6d@pushpin.city
+DTSTAMP:20270113T000000Z
+DTSTART:20270114T000000Z
+DTEND:20270114T020000Z
+SUMMARY:One in a Million
+LOCATION:Amherst Cinema\, 28 Amity St\, Amherst\, MA 01002
+DESCRIPTION:https://amherstcinema.org/films-and-events/one-million
+URL:https://amherstcinema.org/films-and-events/one-million
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:077f478a9ebe8f10473f7399a66d6b58eb439080@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+SUMMARY:Ivan’s Childhood / The Steamroller and the Violin
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:https://harvardfilmarchive.org/calendar/ivans-childhood-2027-03
+URL:https://harvardfilmarchive.org/calendar/ivans-childhood-2027-03
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e24905cee4ee4cefd5dc1dec8d0880b90b71bbfb@pushpin.city
+DTSTAMP:20270122T000000Z
+DTSTART:20270123T045500Z
+DTEND:20270123T065500Z
+SUMMARY:Psycho II
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/psycho-ii/
+URL:https://nitehawkcinema.com/williamsburg/movies/psycho-ii/
+END:VEVENT
+END:VCALENDAR

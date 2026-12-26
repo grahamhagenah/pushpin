@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Hutghi's at the Nook
+X-WR-CALDESC:What’s coming up at Hutghi's at the Nook\, from Pushpin West
+ ern Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:9b3154a5692b872cf2131a2827a6f1ffe7b0e7be@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+SUMMARY:DJ Lucas / Woody / 22BB / Lil Souf & EAGZ580 / Feat. Slip n Slush o
+ n the DECKS - New Years Eveeeeeee - 8pm - $10.00
+LOCATION:Hutghi's at the Nook\, 8 Franklin St\, Westfield\, MA 01085
+DESCRIPTION:Thursday December 31st - DJ Lucas / Woody / 22BB / Lil Souf & E
+ AGZ580 / Feat. Slip n Slush on the DECKS - New Years Eveeeeeee - 8pm - $10
+ .00 - tickets are will call\, just give a name at the door!\nhttps://m3pn8
+ 7-t7.myshopify.com/products/thursday-december-31st-dj-lucas-woody-22bb-lil
+ -souf-eagz580-feat-slop-and-slush-on-the-decks-new-years-eveeeeeee-8pm-10-
+ 00\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://m3pn87-t7.myshopify.com/products/thursday-december-31st-dj-luca
+ s-woody-22bb-lil-souf-eagz580-feat-slop-and-slush-on-the-decks-new-years-e
+ veeeeeee-8pm-10-00
+END:VEVENT
+BEGIN:VEVENT
+UID:f7a3a7392299a32e8862a6c664285ee0e030843e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T000000Z
+DTEND:20270102T020000Z
+SUMMARY:Zac Amico / Dan Berry / Alix Paquin / Damien Therrian
+LOCATION:Hutghi's at the Nook\, 8 Franklin St\, Westfield\, MA 01085
+DESCRIPTION:7pm — $20.00\nhttps://m3pn87-t7.myshopify.com/products/friday
+ -january-1st-zac-amico-dan-berry-alix-paquin-damien-therrian\nFrom Pushpin
+  Western Mass: https://pushpin.city/westernma/
+URL:https://m3pn87-t7.myshopify.com/products/friday-january-1st-zac-amico-d
+ an-berry-alix-paquin-damien-therrian
+END:VEVENT
+BEGIN:VEVENT
+UID:17ff91c773c6bdbe4b2bc2f9f4326e12f35ef734@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Emo Night feat. Pretend Heros
+LOCATION:Hutghi's at the Nook\, 8 Franklin St\, Westfield\, MA 01085
+DESCRIPTION:https://m3pn87-t7.myshopify.com/products/saturday-january-9th-e
+ mo-night-feat-pretend-heros\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://m3pn87-t7.myshopify.com/products/saturday-january-9th-emo-night
+ -feat-pretend-heros
+END:VEVENT
+BEGIN:VEVENT
+UID:f62eddf5b0fd95d7a89644c6e28b65da9518b039@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T001500Z
+DTEND:20270116T021500Z
+SUMMARY:Abyecta / Burn Kit / Abductors / Herbert & The Boys / Commonwealth
+LOCATION:Hutghi's at the Nook\, 8 Franklin St\, Westfield\, MA 01085
+DESCRIPTION:KICK OFF 2027 LOUD IN WESTFIELD!\nhttps://m3pn87-t7.myshopify.c
+ om/products/friday-january-15th-abyecta-burn-kit-abductors-herbert-the-boy
+ s-commonwealth\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://m3pn87-t7.myshopify.com/products/friday-january-15th-abyecta-bu
+ rn-kit-abductors-herbert-the-boys-commonwealth
+END:VEVENT
+BEGIN:VEVENT
+UID:09ddc130fa7d2300f2576a931769a359b628947f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Myq Kaplan / KMOY / Ghost Tones / Hardcar
+LOCATION:Hutghi's at the Nook\, 8 Franklin St\, Westfield\, MA 01085
+DESCRIPTION:Ticket price includes Shopify service charge. All tickets are w
+ ill call\, you will just need to provide a name at the door.\nhttps://m3pn
+ 87-t7.myshopify.com/products/saturday-february-6th-myq-kaplan-kmoy-ghost-t
+ ones-hardcar\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://m3pn87-t7.myshopify.com/products/saturday-february-6th-myq-kapl
+ an-kmoy-ghost-tones-hardcar
+END:VEVENT
+BEGIN:VEVENT
+UID:28cb416b72ad2f0b394c0e35c0291fa976fd8bee@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:Mephiskapheles / Skarmy of Darkness / Soularites / Mega Infinity
+LOCATION:Hutghi's at the Nook\, 8 Franklin St\, Westfield\, MA 01085
+DESCRIPTION:7pm - All Ages - Tickets are willcall\, you will not receive a 
+ ticket or code\, just provide your name.\nhttps://m3pn87-t7.myshopify.com/
+ products/saturday-march-13th-mephiskapheles-skarmy-of-darkness-soularites-
+ mega-infinity\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://m3pn87-t7.myshopify.com/products/saturday-march-13th-mephiskaph
+ eles-skarmy-of-darkness-soularites-mega-infinity
+END:VEVENT
+BEGIN:VEVENT
+UID:53c00b36755d0de37f7c4182cf12c106c8a406d6@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:The Toasters / Valley Moonstompers Society / PWRUP / Irish Lasagne
+LOCATION:Hutghi's at the Nook\, 8 Franklin St\, Westfield\, MA 01085
+DESCRIPTION:Ticket price includes Shopify service charge. All tickets are w
+ ill call\, you will just need to provide a name at the door.\nhttps://m3pn
+ 87-t7.myshopify.com/products/wednesday-march-17th-the-toasters-valley-moon
+ stompers-society-pwrup-irish-lasagne\nFrom Pushpin Western Mass: https://p
+ ushpin.city/westernma/
+URL:https://m3pn87-t7.myshopify.com/products/wednesday-march-17th-the-toast
+ ers-valley-moonstompers-society-pwrup-irish-lasagne
+END:VEVENT
+END:VCALENDAR

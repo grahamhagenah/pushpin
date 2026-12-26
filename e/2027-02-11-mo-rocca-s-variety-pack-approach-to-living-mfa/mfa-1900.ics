@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:542f1a03db008845dcd992d3045e9463de30a59e@pushpin.city
+DTSTAMP:20270211T000000Z
+DTSTART:20270212T000000Z
+DTEND:20270212T020000Z
+SUMMARY:Mo Rocca’s Variety Pack Approach to Living
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/the-ruth-and-carl-j-shapiro-celebrity
+ -lectures/mo-roccas-variety-pack-approach-to-living?event=178931
+URL:https://www.mfa.org/event/the-ruth-and-carl-j-shapiro-celebrity-lecture
+ s/mo-roccas-variety-pack-approach-to-living?event=178931
+END:VEVENT
+END:VCALENDAR

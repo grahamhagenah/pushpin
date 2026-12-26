@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00208c99eaed92844435e266d2b416a9915b5b65@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T203000Z
+DTEND:20270123T223000Z
+SUMMARY:Clue
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/movie-party-clue
+URL:https://drafthouse.com/boston/show/movie-party-clue
+END:VEVENT
+END:VCALENDAR

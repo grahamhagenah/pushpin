@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:57b4e6f8c077f98d8ab531d180b066a43bf6e4e7@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART:20270109T045500Z
+DTEND:20270109T065500Z
+SUMMARY:Beyond the Black Rainbow
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/beyond-the-black
+ -rainbow/
+URL:https://nitehawkcinema.com/williamsburg/movies/beyond-the-black-rainbow
+ /
+END:VEVENT
+END:VCALENDAR

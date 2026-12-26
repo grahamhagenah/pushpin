@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aba12b990476156c545a9e0835f5412b73d28c52@pushpin.city
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Love Letters: Starring Mayor Sarno and Brenda Garton
+LOCATION:52 Sumner\, 52 Sumner Ave\, Springfield\, MA 01108
+DESCRIPTION:https://52sumner.com/events-and-tickets/
+URL:https://52sumner.com/events-and-tickets/
+END:VEVENT
+END:VCALENDAR

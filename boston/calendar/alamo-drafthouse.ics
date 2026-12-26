@@ -1,0 +1,1440 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Alamo Drafthouse
+X-WR-CALDESC:What’s coming up at Alamo Drafthouse\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:fe80fa540f3afc2cd234acf842ef3253dc1c9239@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T120000Z
+DTEND:20261226T140000Z
+SUMMARY:Dune: Part Three
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 7am\, 10:30am\, 11:15am\, 2:15pm\, 2:30pm\, 6pm\, 7pm\, 
+ 9:45pm\, 10:10pm\nThe epic finale is a little spicy\nhttps://drafthouse.co
+ m/boston/show/dress-up-screening-dune-part-three\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://drafthouse.com/boston/show/dress-up-screening-dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:9f6917d7f5b829565889ad76eca0fca359c89f33@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T123000Z
+DTEND:20261226T143000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 7:30am\, 8am\, 10:30am\, 11:30am\, 2:45pm\, 3pm\, 3:30pm
+ \, 6pm\, 6:30pm\, 6:45pm\, 9:30pm\, 10:20pm\, 10:30pm\, 10:35pm\nThe gang'
+ s all here. We mean all of them.\nhttps://drafthouse.com/boston/show/aveng
+ ers-doomsday\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:0754934a532081f6d3560e5beae2e83f08fea8d3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T131500Z
+DTEND:20261226T151500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 8:15am\, 11:30am\, 2:45pm\, 6:15pm\, 9:55pm\nThis Christ
+ mas\, the game plays you\nhttps://drafthouse.com/boston/show/jumanji-open-
+ world\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:aa465e49b503ae1dcfc31a051fe817dd6afb6e82@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T140000Z
+DTEND:20261226T160000Z
+SUMMARY:Mr. Irrelevant
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 9am\, 12:30pm\, 4pm\, 7:15pm\, 10:30pm\nThe underdog sto
+ ry of the last pick in the NFL's 1983 draft\, John Tuggle\nhttps://draftho
+ use.com/boston/show/mr-irrelevant\nFrom Pushpin Boston: https://pushpin.ci
+ ty/
+URL:https://drafthouse.com/boston/show/mr-irrelevant
+END:VEVENT
+BEGIN:VEVENT
+UID:c158791aff71d03da1dcd2d656174f72be9cbd7d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T140000Z
+DTEND:20261226T160000Z
+SUMMARY:Werwulf
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 9am\, 12:15pm\, 3:30pm\, 6:45pm\, 7:20pm\, 10:40pm\nThy 
+ soule is cursid. Thy entertainment is guaranteed.\nhttps://drafthouse.com/
+ boston/show/werwulf\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:af1b05665cc8d8154a1b0cde5e44d933ab39ac28@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T141500Z
+DTEND:20261226T161500Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 9:15am\, 11:45am\, 12:15pm\, 3:15pm\, 6:15pm\, 9:15pm\nJ
+ ulianne Moore and Paul Giamatti are off the hook\nhttps://drafthouse.com/b
+ oston/show/the-debut\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:e9f9abd34749952ac27321d58bf1c08f72ed8819@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T154500Z
+DTEND:20261226T174500Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:45am\, 2:50pm\nhttps://drafthouse.com/boston/show/the
+ -hunger-games-sunrise-on-the-reaping\nFrom Pushpin Boston: https://pushpin
+ .city/
+URL:https://drafthouse.com/boston/show/the-hunger-games-sunrise-on-the-reap
+ ing
+END:VEVENT
+BEGIN:VEVENT
+UID:60831c132cef958fbfd7d090c46fe081515bf392@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T120000Z
+DTEND:20261227T140000Z
+SUMMARY:Dune: Part Three
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 7am\, 10:30am\, 11:20am\, 2:15pm\, 2:25pm\, 6pm\, 7pm\, 
+ 9:45pm\, 10:10pm\nThe epic finale is a little spicy\nhttps://drafthouse.co
+ m/boston/show/dune-part-three\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:877bae6c97754ee09c3985008fe7da9d0b43b5b9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T123000Z
+DTEND:20261227T143000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 7:30am\, 8am\, 10:30am\, 11:45am\, 2:30pm\, 3pm\, 3:30pm
+ \, 6pm\, 6:30pm\, 6:45pm\, 9:15pm\, 10:20pm\, 10:35pm\nThe gang's all here
+ . We mean all of them.\nhttps://drafthouse.com/boston/show/avengers-doomsd
+ ay\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:9896a7a7b637ac25c568718d7dacb34810ea17c4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T131500Z
+DTEND:20261227T151500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 8:15am\, 11:30am\, 2:40pm\, 6pm\, 10pm\nThis Christmas\,
+  the game plays you\nhttps://drafthouse.com/boston/show/jumanji-open-world
+ \nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:ce804f3d44ba5887e87cbd612f93dd09eff8695a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T140000Z
+DTEND:20261227T160000Z
+SUMMARY:Mr. Irrelevant
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 9am\, 12:30pm\, 4pm\, 7:15pm\, 10:30pm\nThe underdog sto
+ ry of the last pick in the NFL's 1983 draft\, John Tuggle\nhttps://draftho
+ use.com/boston/show/mr-irrelevant\nFrom Pushpin Boston: https://pushpin.ci
+ ty/
+URL:https://drafthouse.com/boston/show/mr-irrelevant
+END:VEVENT
+BEGIN:VEVENT
+UID:70d8ad85bf8a8a3aa46aefa47eeea9eee18444b9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T140000Z
+DTEND:20261227T160000Z
+SUMMARY:Werwulf
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 9am\, 12:15pm\, 3:30pm\, 6:45pm\, 7:15pm\, 10:25pm\, 10:
+ 40pm\nThy soule is cursid. Thy entertainment is guaranteed.\nhttps://draft
+ house.com/boston/show/werwulf\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:1f61d5535d2d7560100dbd774278f8f6f79c0f70@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T141500Z
+DTEND:20261227T161500Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 9:15am\, 11:35am\, 12:15pm\, 3:15pm\, 6:15pm\, 9:15pm\nJ
+ ulianne Moore and Paul Giamatti are off the hook\nhttps://drafthouse.com/b
+ oston/show/the-debut\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:7271ba141c1cf994257501d1db8b6ec5b88e2c40@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T154000Z
+DTEND:20261227T174000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:40am\, 2:45pm\nhttps://drafthouse.com/boston/show/the
+ -hunger-games-sunrise-on-the-reaping\nFrom Pushpin Boston: https://pushpin
+ .city/
+URL:https://drafthouse.com/boston/show/the-hunger-games-sunrise-on-the-reap
+ ing
+END:VEVENT
+BEGIN:VEVENT
+UID:9cd1b523dc7c8d8c83bfd0bde1370974bee26b26@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T151500Z
+DTEND:20261228T171500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:15am\, 10:45am\, 11am\, 2:45pm\, 3pm\, 5:15pm\, 6pm\,
+  6:45pm\, 9:15pm\, 9:30pm\, 10:15pm\, 10:35pm\nThe gang's all here. We mea
+ n all of them.\nhttps://drafthouse.com/boston/show/avengers-doomsday\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:b76255e98cc115348d4730bf5c38a0ac817df1e3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T153000Z
+DTEND:20261228T173000Z
+SUMMARY:Dune: Part Three
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:30am\, 11:15am\, 2:15pm\, 7pm\, 9:40pm\, 10pm\nThe ep
+ ic finale is a little spicy\nhttps://drafthouse.com/boston/show/dune-part-
+ three\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:cb80fab97cd171b7121f4145f79688ab4e7fcc05@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T154500Z
+DTEND:20261228T174500Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:45am\, 3pm\nhttps://drafthouse.com/boston/show/the-hu
+ nger-games-sunrise-on-the-reaping\nFrom Pushpin Boston: https://pushpin.ci
+ ty/
+URL:https://drafthouse.com/boston/show/the-hunger-games-sunrise-on-the-reap
+ ing
+END:VEVENT
+BEGIN:VEVENT
+UID:2084637c54e0f08db1103848cd4bd1b160305a04@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T164500Z
+DTEND:20261228T184500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\, 10pm\nThis Christmas\, the game
+  plays you\nhttps://drafthouse.com/boston/show/jumanji-open-world\nFrom Pu
+ shpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:9916870df2530e6f943c62789316b10b74c7cdc8@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T171500Z
+DTEND:20261228T191500Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:15pm\, 6:15pm\, 9:15pm\nJulianne Moore and P
+ aul Giamatti are off the hook\nhttps://drafthouse.com/boston/show/the-debu
+ t\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:a38e78a19145ce60c1016b98d601b23ecff7e93f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T171500Z
+DTEND:20261228T191500Z
+SUMMARY:Werwulf
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:30pm\, 6:45pm\, 10:40pm\nThy soule is cursid
+ . Thy entertainment is guaranteed.\nhttps://drafthouse.com/boston/show/wer
+ wulf\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:05d8af06978b64449244b3fcdb9408520bcaaf8f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T173000Z
+DTEND:20261228T193000Z
+SUMMARY:Mr. Irrelevant
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:30pm\, 4pm\, 7:15pm\, 10:30pm\nThe underdog story of 
+ the last pick in the NFL's 1983 draft\, John Tuggle\nhttps://drafthouse.co
+ m/boston/show/mr-irrelevant\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/mr-irrelevant
+END:VEVENT
+BEGIN:VEVENT
+UID:d9e77d07e492c7486d7e5a788c5dd7b5055eb0b9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T193000Z
+DTEND:20261228T213000Z
+SUMMARY:When Harry Met Sally...
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Ring in the new year with the timeless rom-com\nhttps://draftho
+ use.com/boston/show/when-harry-met-sally\nFrom Pushpin Boston: https://pus
+ hpin.city/
+URL:https://drafthouse.com/boston/show/when-harry-met-sally
+END:VEVENT
+BEGIN:VEVENT
+UID:fd1f19ab3867588548ba08f336b3bb65ebec558f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T230000Z
+DTEND:20261229T010000Z
+SUMMARY:The Shining
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Stanley Kubrick’s deft symphony of terror\nhttps://drafthouse
+ .com/boston/show/the-shining\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-shining
+END:VEVENT
+BEGIN:VEVENT
+UID:839d520c3cf8a66545eea3d342ae6408029bc7f2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T000000Z
+DTEND:20261229T020000Z
+SUMMARY:The Apartment
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-apartment\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-apartment
+END:VEVENT
+BEGIN:VEVENT
+UID:12a348157309dc446e377023208439040f1b2131@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T153000Z
+DTEND:20261229T173000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:30am\, 11am\, 11:30am\, 2:45pm\, 3pm\, 3:15pm\, 6pm\,
+  6:30pm\, 9:30pm\, 9:55pm\, 10:15pm\, 10:35pm\nThe gang's all here. We mea
+ n all of them.\nhttps://drafthouse.com/boston/show/avengers-doomsday\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:09daefc61ac8ca46fc7546767ecc030b1050c82f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T154500Z
+DTEND:20261229T174500Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:45am\, 3pm\nhttps://drafthouse.com/boston/show/the-hu
+ nger-games-sunrise-on-the-reaping\nFrom Pushpin Boston: https://pushpin.ci
+ ty/
+URL:https://drafthouse.com/boston/show/the-hunger-games-sunrise-on-the-reap
+ ing
+END:VEVENT
+BEGIN:VEVENT
+UID:c8353e6bcb1fc26fa833256ddce7c31ff505bea5@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T160000Z
+DTEND:20261229T180000Z
+SUMMARY:Dune: Part Three
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11am\, 11:15am\, 2:15pm\, 2:45pm\, 6:30pm\, 7pm\, 10:15p
+ m\nThe epic finale is a little spicy\nhttps://drafthouse.com/boston/show/d
+ une-part-three\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:6b8463d89b04792d015055a80fa8cecc9161088e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T164500Z
+DTEND:20261229T184500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\, 10pm\nThis Christmas\, the game
+  plays you\nhttps://drafthouse.com/boston/show/jumanji-open-world\nFrom Pu
+ shpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:d7de3af9b2ec097730b1680557b86f9db05eb452@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T171500Z
+DTEND:20261229T191500Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:15pm\, 6:15pm\, 9:15pm\nJulianne Moore and P
+ aul Giamatti are off the hook\nhttps://drafthouse.com/boston/show/the-debu
+ t\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:3eebd18e5328ebcfe9da01833142709241a30734@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T171500Z
+DTEND:20261229T191500Z
+SUMMARY:Werwulf
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:30pm\, 6:45pm\, 10:40pm\nThy soule is cursid
+ . Thy entertainment is guaranteed.\nhttps://drafthouse.com/boston/show/wer
+ wulf\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:a15ececd25a084946d1f271f8c491c43e250501d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T173000Z
+DTEND:20261229T193000Z
+SUMMARY:Mr. Irrelevant
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:30pm\, 4pm\, 7:15pm\, 10:30pm\nThe underdog story of 
+ the last pick in the NFL's 1983 draft\, John Tuggle\nhttps://drafthouse.co
+ m/boston/show/mr-irrelevant\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/mr-irrelevant
+END:VEVENT
+BEGIN:VEVENT
+UID:2794259e6b21884526cb31f659023d74dd9696e0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+SUMMARY:Always Lalisa
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Following LISA's debut solo album and acting debut\nhttps://dra
+ fthouse.com/boston/show/fan-event-always-lalisa-fan-encore-party-screening
+ \nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/fan-event-always-lalisa-fan-encore-p
+ arty-screening
+END:VEVENT
+BEGIN:VEVENT
+UID:960fa952576378456b3adbf907ea903187dc341f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+SUMMARY:The Shining
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Stanley Kubrick’s deft symphony of terror\nhttps://drafthouse
+ .com/boston/show/the-shining\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-shining
+END:VEVENT
+BEGIN:VEVENT
+UID:4f4c7dc57cf10a3140f5c0771f439c6fd01bbb22@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T153000Z
+DTEND:20261230T173000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:30am\, 11am\, 12pm\, 2:45pm\, 3pm\, 4pm\, 6pm\, 6:45p
+ m\, 8pm\, 9:30pm\, 9:45pm\, 10:35pm\nThe gang's all here. We mean all of t
+ hem.\nhttps://drafthouse.com/boston/show/avengers-doomsday\nFrom Pushpin B
+ oston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:69534d366be86e6973dac64f2a5e0eb3b14f40a4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T153000Z
+DTEND:20261230T173000Z
+SUMMARY:Dune: Part Three
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:30am\, 11:15am\, 2:15pm\, 7pm\, 9:40pm\, 10pm\nThe ep
+ ic finale is a little spicy\nhttps://drafthouse.com/boston/show/dune-part-
+ three\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:64a47750e3d8c2d30d30b439b57dcded6d3087ba@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T155000Z
+DTEND:20261230T175000Z
+SUMMARY:The Hunger Games: Sunrise on the Reaping
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 10:50am\, 3pm\nhttps://drafthouse.com/boston/show/the-hu
+ nger-games-sunrise-on-the-reaping\nFrom Pushpin Boston: https://pushpin.ci
+ ty/
+URL:https://drafthouse.com/boston/show/the-hunger-games-sunrise-on-the-reap
+ ing
+END:VEVENT
+BEGIN:VEVENT
+UID:97d76b84b0a97c8b024494f79c0a31ad98712e1a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T164500Z
+DTEND:20261230T184500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\, 10pm\nThis Christmas\, the game
+  plays you\nhttps://drafthouse.com/boston/show/jumanji-open-world\nFrom Pu
+ shpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:43bea742c17cd54e1a15bc2ad6a8a47fbb58479c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T171500Z
+DTEND:20261230T191500Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:15pm\, 6:15pm\, 9:15pm\nJulianne Moore and P
+ aul Giamatti are off the hook\nhttps://drafthouse.com/boston/show/the-debu
+ t\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:8b405a3821500fa4752477f5a70c05b71ebabeae@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T171500Z
+DTEND:20261230T191500Z
+SUMMARY:Werwulf
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:30pm\, 6:45pm\, 10:40pm\nThy soule is cursid
+ . Thy entertainment is guaranteed.\nhttps://drafthouse.com/boston/show/wer
+ wulf\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:dcdd7e99eaff4e7e64d6ef37b4b97c2b4c5cd93c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T173000Z
+DTEND:20261230T193000Z
+SUMMARY:Mr. Irrelevant
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:30pm\, 4pm\, 7:15pm\, 10:30pm\nThe underdog story of 
+ the last pick in the NFL's 1983 draft\, John Tuggle\nhttps://drafthouse.co
+ m/boston/show/mr-irrelevant\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/mr-irrelevant
+END:VEVENT
+BEGIN:VEVENT
+UID:02057bf85a1d0bedb19e43d098f523f269362037@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T230000Z
+DTEND:20261231T010000Z
+SUMMARY:The Shining
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Stanley Kubrick’s deft symphony of terror\nhttps://drafthouse
+ .com/boston/show/the-shining\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-shining
+END:VEVENT
+BEGIN:VEVENT
+UID:664eb511bfc3f0a0ca776a746e24ac083330e96b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T000000Z
+DTEND:20261231T020000Z
+SUMMARY:When Harry Met Sally...
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Ring in the new year with the timeless rom-com\nhttps://draftho
+ use.com/boston/show/when-harry-met-sally\nFrom Pushpin Boston: https://pus
+ hpin.city/
+URL:https://drafthouse.com/boston/show/when-harry-met-sally
+END:VEVENT
+BEGIN:VEVENT
+UID:16ea9dd26044f25ed7b135777461b96839606b11@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T160000Z
+DTEND:20261231T180000Z
+SUMMARY:Dune: Part Three
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11am\, 3:30pm\, 7:15pm\nThe epic finale is a little spic
+ y\nhttps://drafthouse.com/boston/show/dune-part-three\nFrom Pushpin Boston
+ : https://pushpin.city/
+URL:https://drafthouse.com/boston/show/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:d70a39d03135007522e7c17b9714f56efa1f14d7@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T164500Z
+DTEND:20261231T184500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:45am\, 2:45pm\, 6:30pm\nThe gang's all here. We mean 
+ all of them.\nhttps://drafthouse.com/boston/show/avengers-doomsday\nFrom P
+ ushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:2f79683ddbe6df30ba194c988c32c8504d6bbeb1@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T164500Z
+DTEND:20261231T184500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\nThis Christmas\, the game plays 
+ you\nhttps://drafthouse.com/boston/show/jumanji-open-world\nFrom Pushpin B
+ oston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:d20d78c2272efc3354d49ac931ae39488e56ee5d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12pm\, 3pm\, 6pm\nJulianne Moore and Paul Giamatti are o
+ ff the hook\nhttps://drafthouse.com/boston/show/the-debut\nFrom Pushpin Bo
+ ston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:72ada2fd6f17786cd4d425834dd00108a2dd9292@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T171500Z
+DTEND:20261231T191500Z
+SUMMARY:Werwulf
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:30pm\, 6:45pm\nThy soule is cursid. Thy ente
+ rtainment is guaranteed.\nhttps://drafthouse.com/boston/show/werwulf\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:2689417b5c83522c15091815a1e0afb72f3a7e50@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T210000Z
+DTEND:20261231T230000Z
+SUMMARY:Mars Attacks!
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Tim Burton's star-studded alien invasion comedy\nhttps://drafth
+ ouse.com/boston/show/mars-attacks\nFrom Pushpin Boston: https://pushpin.ci
+ ty/
+URL:https://drafthouse.com/boston/show/mars-attacks
+END:VEVENT
+BEGIN:VEVENT
+UID:158db49614e9f8cdc847de368143715b2a555a5c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T160000Z
+DTEND:20270101T180000Z
+SUMMARY:Dune: Part Three
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11am\, 3:15pm\, 7pm\, 10:45pm\nThe epic finale is a litt
+ le spicy\nhttps://drafthouse.com/boston/show/dune-part-three\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:59f5ca9df5b9519e5bc820d7d54d9c63c74be5a6@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T163000Z
+DTEND:20270101T183000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 6:30pm\, 10:15pm\nThe gang's all here
+ . We mean all of them.\nhttps://drafthouse.com/boston/show/avengers-doomsd
+ ay\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:1c7b17b73faf95d02ceb2edadaa959036dc4c0e7@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T164500Z
+DTEND:20270101T184500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:45am\, 3:15pm\, 6:30pm\, 9:45pm\nThis Christmas\, the
+  game plays you\nhttps://drafthouse.com/boston/show/jumanji-open-world\nFr
+ om Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:35fd25334b5d964eaf10777a6faea35d10053b34@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T170000Z
+DTEND:20270101T190000Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12pm\, 3pm\, 6pm\, 9pm\nJulianne Moore and Paul Giamatti
+  are off the hook\nhttps://drafthouse.com/boston/show/the-debut\nFrom Push
+ pin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:0d38ecf593906f760f1eb7033b9feba25c07692f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T171500Z
+DTEND:20270101T191500Z
+SUMMARY:Werwulf
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:30pm\, 6:45pm\, 10pm\nThy soule is cursid. T
+ hy entertainment is guaranteed.\nhttps://drafthouse.com/boston/show/werwul
+ f\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:37caa3e9677fedf31fc06b95fb3bf3b731422645@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T200000Z
+DTEND:20270101T220000Z
+SUMMARY:Megalopolis
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Francis Ford Coppola & Adam Driver build a better future\nhttps
+ ://drafthouse.com/boston/show/special-event-megalopolis-new-years-day-cele
+ bration\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/special-event-megalopolis-new-years-
+ day-celebration
+END:VEVENT
+BEGIN:VEVENT
+UID:8ee2b0a8c5810024a4bdfa28e6571429b9940883@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T031500Z
+DTEND:20270102T051500Z
+SUMMARY:The Warriors
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-warriors\nFrom Pushpin B
+ oston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-warriors
+END:VEVENT
+BEGIN:VEVENT
+UID:bebcbd49993bf8d000c69d0cf632b54940299a5e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:Dune: Part Three
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11am\, 3:15pm\, 7pm\, 10:40pm\nThe epic finale is a litt
+ le spicy\nhttps://drafthouse.com/boston/show/dune-part-three\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:7e015d46f60f658ed18292a69b8a29e37a5a39b8@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T163000Z
+DTEND:20270102T183000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 6:30pm\, 10:15pm\nThe gang's all here
+ . We mean all of them.\nhttps://drafthouse.com/boston/show/avengers-doomsd
+ ay\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:52ebc0a654ca4731d24886a1bcbd1ea14638029e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T164500Z
+DTEND:20270102T184500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\, 9:30pm\nThis Christmas\, the ga
+ me plays you\nhttps://drafthouse.com/boston/show/jumanji-open-world\nFrom 
+ Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:bb75a70005bf80b00f3d18a19a445d98b880f05c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12pm\, 3pm\, 6pm\, 9pm\nJulianne Moore and Paul Giamatti
+  are off the hook\nhttps://drafthouse.com/boston/show/the-debut\nFrom Push
+ pin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:167e4447a6ff5e709c2bdadd69bf69c9e4206d50@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T171500Z
+DTEND:20270102T191500Z
+SUMMARY:Werwulf
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:30pm\, 6:45pm\, 10pm\nThy soule is cursid. T
+ hy entertainment is guaranteed.\nhttps://drafthouse.com/boston/show/werwul
+ f\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:9a21880b90715022801044fcc40ebfe49bf0357c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T203000Z
+DTEND:20270102T223000Z
+SUMMARY:Invasion of the Body Snatchers (1978)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Philip Kaufman’s paranoid panic\, newly restored\nhttps://dra
+ fthouse.com/boston/show/guest-selects-invasion-of-the-body-snatchers-1978\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/guest-selects-invasion-of-the-body-s
+ natchers-1978
+END:VEVENT
+BEGIN:VEVENT
+UID:7f34eb462f9edfbf56a805e5ac1776a7a12d4f10@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T234500Z
+DTEND:20270103T014500Z
+SUMMARY:Dire Duplicity
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:The latest film from Neil Breen.\nhttps://drafthouse.com/boston
+ /show/dire-duplicity\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/dire-duplicity
+END:VEVENT
+BEGIN:VEVENT
+UID:83f16f4a28b187c425a9c9201dcf321bcba82610@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T023000Z
+DTEND:20270103T043000Z
+SUMMARY:Streets of Fire
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Walter Hill's rock 'n' roll fable\nhttps://drafthouse.com/bosto
+ n/show/streets-of-fire\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/streets-of-fire
+END:VEVENT
+BEGIN:VEVENT
+UID:f2dc544761476bd40413a32082c435b2a9a6ba46@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T160000Z
+DTEND:20270103T180000Z
+SUMMARY:Dune: Part Three
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11am\, 3:15pm\, 7pm\nThe epic finale is a little spicy\n
+ https://drafthouse.com/boston/show/dune-part-three\nFrom Pushpin Boston: h
+ ttps://pushpin.city/
+URL:https://drafthouse.com/boston/show/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:9909c133c8f0642655d198d4529584c85a0c11ac@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T163000Z
+DTEND:20270103T183000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 6:30pm\nThe gang's all here. We mean 
+ all of them.\nhttps://drafthouse.com/boston/show/avengers-doomsday\nFrom P
+ ushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:7d1ab56de8735c2f0696e6b3bb2f5f7c956ebd35@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T164500Z
+DTEND:20270103T184500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\nThis Christmas\, the game plays 
+ you\nhttps://drafthouse.com/boston/show/jumanji-open-world\nFrom Pushpin B
+ oston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:6aea693bc366fc0ecc8d948b92648cb3c52a1c8e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12pm\, 3pm\, 6pm\nJulianne Moore and Paul Giamatti are o
+ ff the hook\nhttps://drafthouse.com/boston/show/the-debut\nFrom Pushpin Bo
+ ston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:1fa9060df16a925cdaa63003c0da12bc37e10ff0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T171500Z
+DTEND:20270103T191500Z
+SUMMARY:Werwulf
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 12:15pm\, 3:30pm\, 6:45pm\nThy soule is cursid. Thy ente
+ rtainment is guaranteed.\nhttps://drafthouse.com/boston/show/werwulf\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:2ce4c3602fe5352d5976478cce80b3db93d7c414@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T213000Z
+DTEND:20270103T233000Z
+SUMMARY:Best in Show
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Some pets deserve a little more respect than others\nhttps://dr
+ afthouse.com/boston/show/best-in-show\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://drafthouse.com/boston/show/best-in-show
+END:VEVENT
+BEGIN:VEVENT
+UID:c0baf20fcffcea17eea8ca0325151e8cca9b5836@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270104T001500Z
+DTEND:20270104T021500Z
+SUMMARY:Perfect Blue (Subtitled)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:The groundbreaking\, must-see psychological thriller from filmm
+ aker Satoshi Kon\nhttps://drafthouse.com/boston/show/perfect-blue\nFrom Pu
+ shpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/perfect-blue
+END:VEVENT
+BEGIN:VEVENT
+UID:95a8f50bfacf1d201970658f39d6b898016cb15b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270105T001500Z
+DTEND:20270105T021500Z
+SUMMARY:The Warriors
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-warriors\nFrom Pushpin B
+ oston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-warriors
+END:VEVENT
+BEGIN:VEVENT
+UID:190a7f4c90003e363758c6d7f7a2a77ddca0e174@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270105T013000Z
+DTEND:20270105T033000Z
+SUMMARY:Artificial
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:The robots are coming. The billionaires are already here.\nhttp
+ s://drafthouse.com/boston/show/livestream-q-a-artificial\nFrom Pushpin Bos
+ ton: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/livestream-q-a-artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:61cacc7a8e39bf5d115c4c50fa650f26f3b74967@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270106T020000Z
+DTEND:20270106T040000Z
+SUMMARY:SEGA's Stranger Than Heaven
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:A free premiere event for SEGA's next big game\nhttps://draftho
+ use.com/boston/show/fan-event-segas-stranger-than-heaven-free-fan-streamin
+ g-event\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/fan-event-segas-stranger-than-heaven
+ -free-fan-streaming-event
+END:VEVENT
+BEGIN:VEVENT
+UID:fb9bb6806931c6c312edeed64671b0364cc05150@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270106T231500Z
+DTEND:20270107T011500Z
+SUMMARY:Streets of Fire
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Walter Hill's rock 'n' roll fable\nhttps://drafthouse.com/bosto
+ n/show/streets-of-fire\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/streets-of-fire
+END:VEVENT
+BEGIN:VEVENT
+UID:04464e3c62b41bac463c40cc7181c619065ac483@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270107T193000Z
+DTEND:20270107T213000Z
+SUMMARY:Artificial
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 2:30pm\, 6pm\nThe robots are coming. The billionaires ar
+ e already here.\nhttps://drafthouse.com/boston/show/artificial\nFrom Pushp
+ in Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:0a4e897ab0b6c861b222ce6ae0db9518413cbd76@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270108T001500Z
+DTEND:20270108T021500Z
+SUMMARY:Chronovisor
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/chronovisor\nFrom Pushpin Bo
+ ston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/chronovisor
+END:VEVENT
+BEGIN:VEVENT
+UID:8f0a6ae2ecfbfaad646da337457915c46994fdea@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270108T193000Z
+DTEND:20270108T213000Z
+SUMMARY:Artificial
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 2:30pm\, 6pm\nThe robots are coming. The billionaires ar
+ e already here.\nhttps://drafthouse.com/boston/show/artificial\nFrom Pushp
+ in Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:a8598e6837304205522b0a50a14dc9b982c3b1a0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270108T204500Z
+DTEND:20270108T224500Z
+SUMMARY:The Napa Boys
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Life has its highs and its merlots\nhttps://drafthouse.com/bost
+ on/show/the-napa-boys\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-napa-boys
+END:VEVENT
+BEGIN:VEVENT
+UID:78f6cc8037dd554b4dbfa003d1836378b4ea5a61@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270109T024500Z
+DTEND:20270109T044500Z
+SUMMARY:Murder Party
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/murder-party\nFrom Pushpin B
+ oston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/murder-party
+END:VEVENT
+BEGIN:VEVENT
+UID:1ae9278e240adaac33386f081a88838a17cdd2ba@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270109T171500Z
+DTEND:20270109T191500Z
+SUMMARY:The Getaway (1972)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:A recently-released ex-con and his wife go on the run after a h
+ eist goes awry\nhttps://drafthouse.com/boston/show/the-getaway-1972\nFrom 
+ Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-getaway-1972
+END:VEVENT
+BEGIN:VEVENT
+UID:b2d472cb603725e7624d3c7eb0ca591a46d2addf@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270109T193000Z
+DTEND:20270109T213000Z
+SUMMARY:Artificial
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 2:30pm\, 6pm\nThe robots are coming. The billionaires ar
+ e already here.\nhttps://drafthouse.com/boston/show/artificial\nFrom Pushp
+ in Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:fc072000e58d5be33765ab8a7b211b1df7c02653@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270109T203000Z
+DTEND:20270109T223000Z
+SUMMARY:Extreme Prejudice
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:A Texas Ranger and drug kingpin go from childhood friends to ad
+ versaries\nhttps://drafthouse.com/boston/show/extreme-prejudice\nFrom Push
+ pin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/extreme-prejudice
+END:VEVENT
+BEGIN:VEVENT
+UID:41fa4b55032b368d0de43ea98cfefb9198991b1c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270110T193000Z
+DTEND:20270110T213000Z
+SUMMARY:Artificial
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 2:30pm\, 6pm\nThe robots are coming. The billionaires ar
+ e already here.\nhttps://drafthouse.com/boston/show/artificial\nFrom Pushp
+ in Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:4583c98847cefcab70443bfd7926996892c817ec@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270111T000000Z
+DTEND:20270111T020000Z
+SUMMARY:Nirvanna The Band The Show The Movie
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Nothing can prepare you for this movie\nhttps://drafthouse.com/
+ boston/show/drafthouse-recommends-nirvanna-the-band-the-show-the-movie-the
+ -commentary-track\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/drafthouse-recommends-nirvanna-the-b
+ and-the-show-the-movie-the-commentary-track
+END:VEVENT
+BEGIN:VEVENT
+UID:a6f876a07b5fad99075a7a4b64396144807c755d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270111T234500Z
+DTEND:20270112T014500Z
+SUMMARY:Southern Comfort
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:It's the land of hospitality... unless you don't belong there\n
+ https://drafthouse.com/boston/show/southern-comfort\nFrom Pushpin Boston: 
+ https://pushpin.city/
+URL:https://drafthouse.com/boston/show/southern-comfort
+END:VEVENT
+BEGIN:VEVENT
+UID:5494137d4c9b26793d34bb53a83da0b034897646@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270113T001500Z
+DTEND:20270113T021500Z
+SUMMARY:Pulse (2001)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/terror-tuesday-pulse-2001\nF
+ rom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/terror-tuesday-pulse-2001
+END:VEVENT
+BEGIN:VEVENT
+UID:b90ae89b8bd15fc9e53552ed3330d71e0661f893@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270114T001500Z
+DTEND:20270114T021500Z
+SUMMARY:Society
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Brian Yuzna's directorial debut exposes the true horrors of bei
+ ng rich\nhttps://drafthouse.com/boston/show/society\nFrom Pushpin Boston: 
+ https://pushpin.city/
+URL:https://drafthouse.com/boston/show/society
+END:VEVENT
+BEGIN:VEVENT
+UID:c271ab0c2ae70b4df43f37129a25054d68fb8c05@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270114T200000Z
+DTEND:20270114T220000Z
+SUMMARY:Bunker
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 3pm\, 6:15pm\nAn architect's marriage becomes strained a
+ s he builds a bunker for a billionaire\nhttps://drafthouse.com/boston/show
+ /bunker\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/bunker
+END:VEVENT
+BEGIN:VEVENT
+UID:7cca6421412b22dbf53336c5cec3e8dbbdccf5f9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270114T234500Z
+DTEND:20270115T014500Z
+SUMMARY:Get Carter (1971)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:A gangster investigates the death of his brother under mysterio
+ us circumstances\nhttps://drafthouse.com/boston/show/get-carter-1971\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/get-carter-1971
+END:VEVENT
+BEGIN:VEVENT
+UID:ff01790b26f6aafabd99963dc1388b1d21d867a2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270115T200000Z
+DTEND:20270115T220000Z
+SUMMARY:Bunker
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 3pm\, 6:15pm\nAn architect's marriage becomes strained a
+ s he builds a bunker for a billionaire\nhttps://drafthouse.com/boston/show
+ /bunker\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/bunker
+END:VEVENT
+BEGIN:VEVENT
+UID:731a30b455a364df3cfa03e20b1ba34e042e3867@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T024500Z
+DTEND:20270116T044500Z
+SUMMARY:Blue Ruin
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/blue-ruin\nFrom Pushpin Bost
+ on: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/blue-ruin
+END:VEVENT
+BEGIN:VEVENT
+UID:0161725b75d236dec8f6d0cf1c8580366d714ab4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
+SUMMARY:Hard Times
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Charles Bronson bare-knuckle brawls his way through the Big Eas
+ y\nhttps://drafthouse.com/boston/show/hard-times\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://drafthouse.com/boston/show/hard-times
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc8256ab31c66d18bf079956f144208c53482d0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T194500Z
+DTEND:20270116T214500Z
+SUMMARY:Jurassic Park
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Spielberg's rampaging dinosaur masterpiece proves life finds a 
+ way\nhttps://drafthouse.com/boston/show/jurassic-park\nFrom Pushpin Boston
+ : https://pushpin.city/
+URL:https://drafthouse.com/boston/show/jurassic-park
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c5a0b1b80cd2e37b0467631317c4ed43700c3d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T200000Z
+DTEND:20270116T220000Z
+SUMMARY:Bunker
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 3pm\, 6:15pm\nAn architect's marriage becomes strained a
+ s he builds a bunker for a billionaire\nhttps://drafthouse.com/boston/show
+ /bunker\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/bunker
+END:VEVENT
+BEGIN:VEVENT
+UID:d59ca05e83c3f51db735cb46c81c1d6a49f42cc4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T200000Z
+DTEND:20270117T220000Z
+SUMMARY:Bunker
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 3pm\, 6:15pm\nAn architect's marriage becomes strained a
+ s he builds a bunker for a billionaire\nhttps://drafthouse.com/boston/show
+ /bunker\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/bunker
+END:VEVENT
+BEGIN:VEVENT
+UID:3d209cb09d1c3e1465bf41f633cb2f6b7730a68a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T204500Z
+DTEND:20270117T224500Z
+SUMMARY:The Long Riders
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:The Keach's\, Carradine's\, Quaid's\, and Guest's depict the sa
+ ga of Jesse James\nhttps://drafthouse.com/boston/show/the-long-riders\nFro
+ m Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-long-riders
+END:VEVENT
+BEGIN:VEVENT
+UID:c4d86d95299368f4d3dff12428a232b20f26253b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T233000Z
+DTEND:20270118T013000Z
+SUMMARY:Anna Karenina (2012)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:You can't ask why about love\nhttps://drafthouse.com/boston/sho
+ w/sad-girl-cinema-club-anna-karenina-2012\nFrom Pushpin Boston: https://pu
+ shpin.city/
+URL:https://drafthouse.com/boston/show/sad-girl-cinema-club-anna-karenina-2
+ 012
+END:VEVENT
+BEGIN:VEVENT
+UID:e77b66ef4fbcfd816c9a809d20f3d85f4496f929@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270118T201500Z
+DTEND:20270118T221500Z
+SUMMARY:Steel Magnolias
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Big hair\, big laughs\, and a few tears\nhttps://drafthouse.com
+ /boston/show/steel-magnolias\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/steel-magnolias
+END:VEVENT
+BEGIN:VEVENT
+UID:49e6175c214b8f070175012db87697e78b4450d3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270118T233000Z
+DTEND:20270119T013000Z
+SUMMARY:Just Mercy
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:A powerful biopic about civil rights attorney Bryan Stevenson.\
+ nhttps://drafthouse.com/boston/show/alamo-drafthouse-movie-book-club-just-
+ mercy\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/alamo-drafthouse-movie-book-club-jus
+ t-mercy
+END:VEVENT
+BEGIN:VEVENT
+UID:19c30f9f8a8bc6c5a0e46a9b6e528f6bec0e470d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270119T001500Z
+DTEND:20270119T021500Z
+SUMMARY:Cowboy Bebop: The Movie (Dubbed)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Are you living in the real world?\nhttps://drafthouse.com/bosto
+ n/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/special-event-cowboy-bebop-the-movie
+ -dubbed-25th-anniversary-in-4k
+END:VEVENT
+BEGIN:VEVENT
+UID:45d1cb1173267479760ed54fabb1370135b568fe@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270119T210000Z
+DTEND:20270119T230000Z
+SUMMARY:Cowboy Bebop: The Movie (Subtitled)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Are you living in the real world?\nhttps://drafthouse.com/bosto
+ n/show/special-event-cowboy-bebop-the-movie-subtitled-25th-anniversary-in-
+ 4k\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/special-event-cowboy-bebop-the-movie
+ -subtitled-25th-anniversary-in-4k
+END:VEVENT
+BEGIN:VEVENT
+UID:fbe706dc88ae31d99e8f66635faa2b99d5f1825c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270120T001500Z
+DTEND:20270120T021500Z
+SUMMARY:Trespass (1992)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Ices T and Cube fight Bill Paxton for hidden gold!\nhttps://dra
+ fthouse.com/boston/show/trespass\nFrom Pushpin Boston: https://pushpin.cit
+ y/
+URL:https://drafthouse.com/boston/show/trespass
+END:VEVENT
+BEGIN:VEVENT
+UID:3ac7b144ce3865c286aa9c46ffb137edb801f0ad@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270120T210000Z
+DTEND:20270120T230000Z
+SUMMARY:Cowboy Bebop: The Movie (Dubbed)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Are you living in the real world?\nhttps://drafthouse.com/bosto
+ n/show/special-event-cowboy-bebop-the-movie-dubbed-25th-anniversary-in-4k\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/special-event-cowboy-bebop-the-movie
+ -dubbed-25th-anniversary-in-4k
+END:VEVENT
+BEGIN:VEVENT
+UID:f52096b134679988204f8b9aa150fd05b955629f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270120T233000Z
+DTEND:20270121T013000Z
+SUMMARY:Tangles
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Based on the graphic memoir of a woman caring for her mother wi
+ th Alzheimer's\nhttps://drafthouse.com/boston/show/advance-screening-tangl
+ es-early-access\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/advance-screening-tangles-early-acce
+ ss
+END:VEVENT
+BEGIN:VEVENT
+UID:7aced508c34cdf17d5bf084f31d041cdfa2abbee@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270121T003000Z
+DTEND:20270121T023000Z
+SUMMARY:Bad Channels Shorts Program
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:If animation is a drug\, get ready to overdose\nhttps://draftho
+ use.com/boston/show/weird-wednesday-bad-channels-shorts-program\nFrom Push
+ pin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/weird-wednesday-bad-channels-shorts-
+ program
+END:VEVENT
+BEGIN:VEVENT
+UID:eff793f6766295f1f6c710b718f85fb20e582c32@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270121T210000Z
+DTEND:20270121T230000Z
+SUMMARY:Tangles
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 4pm\, 7pm\nBased on the graphic memoir of a woman caring
+  for her mother with Alzheimer's\nhttps://drafthouse.com/boston/show/tangl
+ es\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/tangles
+END:VEVENT
+BEGIN:VEVENT
+UID:ae2d57cc17369c36256722785e3ab416ec00348c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270122T021500Z
+DTEND:20270122T041500Z
+SUMMARY:Ugly Cry
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:An actor's “ugly cry" leads her down the dark and dangerous p
+ ath to perfection.\nhttps://drafthouse.com/boston/show/ugly-cry\nFrom Push
+ pin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/ugly-cry
+END:VEVENT
+BEGIN:VEVENT
+UID:cfce951e29097ee9d342e873eb2cb3dbfcfacd72@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270122T200000Z
+DTEND:20270122T220000Z
+SUMMARY:Tangles
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 3pm\, 6pm\nBased on the graphic memoir of a woman caring
+  for her mother with Alzheimer's\nhttps://drafthouse.com/boston/show/tangl
+ es\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/tangles
+END:VEVENT
+BEGIN:VEVENT
+UID:ea70373a0e986f681a5179ffe4f7fb2dd19ccf95@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270122T233000Z
+DTEND:20270123T013000Z
+SUMMARY:Alien
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/alien\nFrom Pushpin Boston: 
+ https://pushpin.city/
+URL:https://drafthouse.com/boston/show/alien
+END:VEVENT
+BEGIN:VEVENT
+UID:956e9bc650c0adf52e5b0c5557c1c67b18df38f7@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T024500Z
+DTEND:20270123T044500Z
+SUMMARY:Green Room
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Jeremy Saulnier's punks vs. Nazis survivalist thriller\nhttps:/
+ /drafthouse.com/boston/show/green-room\nFrom Pushpin Boston: https://pushp
+ in.city/
+URL:https://drafthouse.com/boston/show/green-room
+END:VEVENT
+BEGIN:VEVENT
+UID:ab26c35aea08b7baad31ab7ce90924d460455489@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:Tales From the Crypt Marathon
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Four fiendish tales to keep you up all night\nhttps://drafthous
+ e.com/boston/show/free-victory-screening-tales-from-the-crypt-marathon\nFr
+ om Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/free-victory-screening-tales-from-th
+ e-crypt-marathon
+END:VEVENT
+BEGIN:VEVENT
+UID:96547494967e5758e8bcaf6fd7eed0ab272c17e0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T200000Z
+DTEND:20270123T220000Z
+SUMMARY:Tangles
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 3pm\, 6pm\nBased on the graphic memoir of a woman caring
+  for her mother with Alzheimer's\nhttps://drafthouse.com/boston/show/tangl
+ es\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/tangles
+END:VEVENT
+BEGIN:VEVENT
+UID:009d34499207d7c310248e54860195e9ac952336@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T203000Z
+DTEND:20270123T223000Z
+SUMMARY:Clue
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:With a surprise ending for each screening!\nhttps://drafthouse.
+ com/boston/show/movie-party-clue\nFrom Pushpin Boston: https://pushpin.cit
+ y/
+URL:https://drafthouse.com/boston/show/movie-party-clue
+END:VEVENT
+BEGIN:VEVENT
+UID:ce9a732ce0de0529289c1883dca5382a6118b764@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
+SUMMARY:The Driver
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:A getaway driver becomes the latest assignment for a tenacious 
+ detective\nhttps://drafthouse.com/boston/show/the-driver\nFrom Pushpin Bos
+ ton: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/the-driver
+END:VEVENT
+BEGIN:VEVENT
+UID:faea633356e30392a1a7b58138d913cc88a07045@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T200000Z
+DTEND:20270124T220000Z
+SUMMARY:Tangles
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:Times: 3pm\, 6pm\nBased on the graphic memoir of a woman caring
+  for her mother with Alzheimer's\nhttps://drafthouse.com/boston/show/tangl
+ es\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/tangles
+END:VEVENT
+BEGIN:VEVENT
+UID:ed1e30b12ce0ec2c0db2f094da60f2eb9c953193@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T233000Z
+DTEND:20270125T013000Z
+SUMMARY:The Green Knight
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:A visually stunning take on epic fantasy and the Arthurian lege
+ nds from A24\nhttps://drafthouse.com/boston/show/a24-x-alamo-cinema-club-m
+ andatory-bundle-the-green-knight\nFrom Pushpin Boston: https://pushpin.cit
+ y/
+URL:https://drafthouse.com/boston/show/a24-x-alamo-cinema-club-mandatory-bu
+ ndle-the-green-knight
+END:VEVENT
+BEGIN:VEVENT
+UID:16aaab7f89ffd510741437eb07c4fff15170fb6f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270125T233000Z
+DTEND:20270126T013000Z
+SUMMARY:Happy Together
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:One of the most searing romances of the 1990s\nhttps://drafthou
+ se.com/boston/show/queer-film-theory-101-happy-together\nFrom Pushpin Bost
+ on: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/queer-film-theory-101-happy-together
+END:VEVENT
+BEGIN:VEVENT
+UID:9e0af6ef9efc9e174b0159f65c7dd311cbc1d1b4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270126T023000Z
+DTEND:20270126T043000Z
+SUMMARY:Mystery Voyage
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:A 1990s kung fu fantasia from Hong Kong\nhttps://drafthouse.com
+ /boston/show/special-event-mystery-voyage-january-2027\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://drafthouse.com/boston/show/special-event-mystery-voyage-january
+ -2027
+END:VEVENT
+END:VCALENDAR

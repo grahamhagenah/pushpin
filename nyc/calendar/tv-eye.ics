@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · TV Eye
+X-WR-CALDESC:What’s coming up at TV Eye\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:1ab2fffbca205b6b77f958a98e89636c15160952@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Otay:Onii & HIRS + Fed Ash
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:https://dice.fm/event/6aff9eb24163d60001e57a01\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6aff9eb24163d60001e57a01
+END:VEVENT
+BEGIN:VEVENT
+UID:b329ebf61ed423ee3ff162caad79e20717ae3df0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T040000Z
+DTEND:20270124T060000Z
+SUMMARY:Music For The Masses: Dark 80s New Wave Nite
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:https://dice.fm/event/6b2ad890fe35470001d74f66\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b2ad890fe35470001d74f66
+END:VEVENT
+BEGIN:VEVENT
+UID:40f713e7518c126770d4ff91b9e01360cc401bf1@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270228T000000Z
+DTEND:20270228T020000Z
+SUMMARY:Teenage Wrist  'A Different Shine' Winter 2027
+LOCATION:TV Eye\, 1647 Weirfield St\, Ridgewood\, NY 11385
+DESCRIPTION:https://dice.fm/event/6aee58ac13b4df0001de7d4e\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6aee58ac13b4df0001de7d4e
+END:VEVENT
+END:VCALENDAR

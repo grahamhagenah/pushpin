@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · MFA
+X-WR-CALDESC:What’s coming up at MFA\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:783e2409a4049f26b26394f8d656c3b6a23b2689@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270118T150000Z
+DTEND:20270118T170000Z
+SUMMARY:MLK Day
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/open-house/mlk-day?event=152991\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/event/open-house/mlk-day?event=152991
+END:VEVENT
+BEGIN:VEVENT
+UID:ab231f10026020e4a2e97afefd3d1ae46b3f8073@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270121T230000Z
+DTEND:20270122T010000Z
+SUMMARY:Art in Tune
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/programs/music/art-in-tune?event=10078\nFro
+ m Pushpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/programs/music/art-in-tune?event=10078
+END:VEVENT
+BEGIN:VEVENT
+UID:9ab30429120dc76b7ad10088ef8865fc7773b35b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+SUMMARY:Joan Jonas in Conversation with Carmen Hermo
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/smfa-at-tufts-leo-and-betty-beckwith-
+ lecture/joan-jonas-in-conversation-with-carmen-hermo?event=183671\nFrom Pu
+ shpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/event/smfa-at-tufts-leo-and-betty-beckwith-lecture/
+ joan-jonas-in-conversation-with-carmen-hermo?event=183671
+END:VEVENT
+BEGIN:VEVENT
+UID:4f05b02cf75030f34268ec35cbc7b853fe3f3b89@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270205T230000Z
+DTEND:20270206T010000Z
+SUMMARY:First Fridays
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/special-event/mfa-first-fridays?event
+ =182476\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/event/special-event/mfa-first-fridays?event=182476
+END:VEVENT
+BEGIN:VEVENT
+UID:df9b277edf3595933d3657982873fc500037386a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270207T150000Z
+DTEND:20270207T170000Z
+SUMMARY:Lunar New Year
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/special-event/lunar-new-year?event=15
+ 2996\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/event/special-event/lunar-new-year?event=152996
+END:VEVENT
+BEGIN:VEVENT
+UID:7a7b1e0fe675acee6667141e9b3de3f73a03559d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270212T000000Z
+DTEND:20270212T020000Z
+SUMMARY:Mo Rocca’s Variety Pack Approach to Living
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/the-ruth-and-carl-j-shapiro-celebrity
+ -lectures/mo-roccas-variety-pack-approach-to-living?event=178931\nFrom Pus
+ hpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/event/the-ruth-and-carl-j-shapiro-celebrity-lecture
+ s/mo-roccas-variety-pack-approach-to-living?event=178931
+END:VEVENT
+BEGIN:VEVENT
+UID:7e38852f432d9f67ec0f92d0dd73c3f93178b6aa@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270218T220000Z
+DTEND:20270219T000000Z
+SUMMARY:UNIQLO Free Third Thursday
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/special-event/uniqlo-free-third-thurs
+ day-february-2027?event=184286\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/event/special-event/uniqlo-free-third-thursday-febr
+ uary-2027?event=184286
+END:VEVENT
+BEGIN:VEVENT
+UID:83a3a59a449f0933b1265a6501c6facde14b2ae0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270226T000000Z
+DTEND:20270226T020000Z
+SUMMARY:Back to Boston: An Evening with Rachel Dratch
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/the-ruth-and-carl-j-shapiro-celebrity
+ -lectures/back-to-boston-an-evening-with-rachel-dratch?event=178921\nFrom 
+ Pushpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/event/the-ruth-and-carl-j-shapiro-celebrity-lecture
+ s/back-to-boston-an-evening-with-rachel-dratch?event=178921
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b100e998575c353ae7e2ad5b6a39ba295a36c7@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270228T190000Z
+DTEND:20270228T210000Z
+SUMMARY:The Katarina String Quartet Plays the “Kneisel\, Grün”
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/music/the-katarina-string-quartet-pla
+ ys-the-kneisel-grun?event=183691\nFrom Pushpin Boston: https://pushpin.cit
+ y/
+URL:https://www.mfa.org/event/music/the-katarina-string-quartet-plays-the-k
+ neisel-grun?event=183691
+END:VEVENT
+BEGIN:VEVENT
+UID:ba9f0cc5cacacd72433bbb249ff02e0361f2d66f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270314T140000Z
+DTEND:20270314T160000Z
+SUMMARY:Nowruz
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/special-event/nowruz?event=153001\nFr
+ om Pushpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/event/special-event/nowruz?event=153001
+END:VEVENT
+BEGIN:VEVENT
+UID:4533294169d77565a51e49a52b8796602a3f7bf3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270318T210000Z
+DTEND:20270318T230000Z
+SUMMARY:UNIQLO Free Third Thursday
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/special-event/uniqlo-free-third-thurs
+ day-march-2027?event=184296\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.mfa.org/event/special-event/uniqlo-free-third-thursday-marc
+ h-2027?event=184296
+END:VEVENT
+END:VCALENDAR

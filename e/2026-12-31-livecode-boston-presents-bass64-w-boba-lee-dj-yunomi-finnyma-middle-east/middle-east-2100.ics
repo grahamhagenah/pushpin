@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6deb5421fb0d577b76d8682ea5cebf726396bea7@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+SUMMARY:Livecode Boston Presents: BASS64 w/ Boba Lee\, DJ Yunomi\, Finnymax
+ \, MOD.OP\,
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/livecode-boston-presents-bass64
+ -w-middle-east-zuzu-tickets/15110843?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/livecode-boston-presents-bass64-w-middl
+ e-east-zuzu-tickets/15110843?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

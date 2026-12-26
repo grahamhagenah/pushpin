@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2300466b1319a15437ec5a720d6d9a7a07f3a85@pushpin.city
+DTSTAMP:20270320T000000Z
+DTSTART:20270321T000000Z
+DTEND:20270321T020000Z
+SUMMARY:Jake Swamp and the Pine
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1722442
+URL:https://www.sinclaircambridge.com/events/detail/1722442
+END:VEVENT
+END:VCALENDAR

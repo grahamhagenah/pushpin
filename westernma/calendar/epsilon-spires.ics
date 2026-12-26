@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Epsilon Spires
+X-WR-CALDESC:What’s coming up at Epsilon Spires\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:6520ecbd6866df445623d9c1ce3e882a28d0fcad@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
+SUMMARY:A Ghost Story for Christmas!
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:Get Cozy and Enjoy two chilling Christmas stories for a cold wi
+ nter's night... The Signalman adapted from the Charles Dickens story and L
+ ost Hearts by M.R. James. Mulled Wine and Holiday Treats provided to warm 
+ up your bones!\nhttps://www.epsilonspires.org/event-info/a-ghost-story-for
+ -christmas\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.epsilonspires.org/event-info/a-ghost-story-for-christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:1f85e40a4419ffae52bfc246e5cf247d476799c9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Fellini SATYRICON (1969)
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:NEW DATE! OUR MAXIMALIST MYTHOLOGIES FINALE! Maestro Fellini co
+ nstructs a weird old world that feels like science fiction. A vibrant spec
+ tacle of chaotic excess\, this outrageous arthouse classic takes you on a 
+ phantasmagoric odyssey through ancient Rome during Nero’s reign.\nhttps:
+ //www.epsilonspires.org/event-info/fellini-satyricon-1969\nFrom Pushpin We
+ stern Mass: https://pushpin.city/westernma/
+URL:https://www.epsilonspires.org/event-info/fellini-satyricon-1969
+END:VEVENT
+BEGIN:VEVENT
+UID:7660ca1a1436082601c07b7a8965a9062ab96de4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+SUMMARY:Samara Lubelski & Bill Nace Duo
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:Samara Lubelski & Bill Nace duo\, Stella Silbert & Vic Rawlings
+  duo + Oscar Shaw Opens!\nhttps://www.epsilonspires.org/event-info/samara-
+ lubelski-bill-nace-duo\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.epsilonspires.org/event-info/samara-lubelski-bill-nace-duo
+END:VEVENT
+BEGIN:VEVENT
+UID:707d00768da2e5642567d103a99e7bbbc504869c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270118T000000Z
+DTEND:20270118T020000Z
+SUMMARY:HEAVEN IN THE MOVIES: Guitarmy of One + DJ Dutch + Stiff Curls!
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:A special Lovelights event! Come dressed all in white\, wearing
+  your best halo and dance to live music in character as a heavenly creatur
+ e straight out of Old Hollywood! Delectable goodies will surely be there w
+ aiting for us when our time comes: nectar of the gods\, ambrosia salad & t
+ ender pavlova...\nhttps://www.epsilonspires.org/event-info/heaven-in-the-m
+ ovies-guitarmy-of-one-dj-dutch-stiff-curls\nFrom Pushpin Western Mass: htt
+ ps://pushpin.city/westernma/
+URL:https://www.epsilonspires.org/event-info/heaven-in-the-movies-guitarmy-
+ of-one-dj-dutch-stiff-curls
+END:VEVENT
+BEGIN:VEVENT
+UID:459d87517c35ca516e52e6a886419c57f99948af@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270129T000000Z
+DTEND:20270129T020000Z
+SUMMARY:Avant Pro Musica Presents: Stephen Kent + Alberto Tovar
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:In his first Vermont appearance\, Internationally renowned didj
+ eridu player Stephen Kent explores sonic possibilities using circular brea
+ thing\, shifting overtones\, resonant drones and intricate rhythmic textur
+ es. Alberto Tovar brings tololoche\, double bass and musical saw into surp
+ rising dialogue.\nhttps://www.epsilonspires.org/event-info/avant-pro-music
+ a-presents-stephen-kent-alberto-tovar\nFrom Pushpin Western Mass: https://
+ pushpin.city/westernma/
+URL:https://www.epsilonspires.org/event-info/avant-pro-musica-presents-step
+ hen-kent-alberto-tovar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · The Jungle
+X-WR-CALDESC:What’s coming up at The Jungle\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:df6337ae2bfa0cb709a0d26dd3e776e5a867e476@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+SUMMARY:Soloonar\, Mmoron\, Capo Regime
+LOCATION:The Jungle\, 6 Sanborn Ct\, Somerville\, MA 02143
+DESCRIPTION:Bar & kitchen open at 4 pm Live music at 5pm\nhttps://www.event
+ brite.com/e/soloonarmmoroncapo-regime-tickets-2007163846095\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.eventbrite.com/e/soloonarmmoroncapo-regime-tickets-20071638
+ 46095
+END:VEVENT
+BEGIN:VEVENT
+UID:9197557992ef39b98438e910b03b39bae90b9fec@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T010000Z
+DTEND:20261228T030000Z
+SUMMARY:12\, 27 Closed at 8pm
+LOCATION:The Jungle\, 6 Sanborn Ct\, Somerville\, MA 02143
+DESCRIPTION:Bar & kitchen open at 5pm Live music at 6pm\nhttps://www.eventb
+ rite.com/e/1227-closed-at-8pm-tickets-2007049197177\nFrom Pushpin Boston: 
+ https://pushpin.city/
+URL:https://www.eventbrite.com/e/1227-closed-at-8pm-tickets-2007049197177
+END:VEVENT
+BEGIN:VEVENT
+UID:5db408cea744b6849398bc0b63aeff74ce59af54@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T230000Z
+DTEND:20261230T010000Z
+SUMMARY:Lars Wicklund\, Amanda Thonn\, JOHN MERCER KANE
+LOCATION:The Jungle\, 6 Sanborn Ct\, Somerville\, MA 02143
+DESCRIPTION:Bar & kitchen open at 5pm Live music at 6pm\nhttps://www.eventb
+ rite.com/e/lars-wicklund-amanda-thonn-john-mercer-kane-tickets-20053219078
+ 08\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.eventbrite.com/e/lars-wicklund-amanda-thonn-john-mercer-kan
+ e-tickets-2005321907808
+END:VEVENT
+BEGIN:VEVENT
+UID:3e0679951a2d460e0bc36c2aea669974ccdcb40b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+SUMMARY:New Year's Eve Show
+LOCATION:The Jungle\, 6 Sanborn Ct\, Somerville\, MA 02143
+DESCRIPTION:Limited number of additional tickets will be released for sale 
+ at the door.\nhttps://www.eventbrite.com/e/new-years-eve-show-tickets-2001
+ 417240844\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.eventbrite.com/e/new-years-eve-show-tickets-2001417240844
+END:VEVENT
+END:VCALENDAR

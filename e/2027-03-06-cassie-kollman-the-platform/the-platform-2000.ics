@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b0667e16804cbc245b77ad96541a57a3f5f004e0@pushpin.city
+DTSTAMP:20270306T000000Z
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:Cassie Kollman
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/cassie-kollman-f
+ y27/
+URL:https://www.theplatformkendall.org/productions/cassie-kollman-fy27/
+END:VEVENT
+END:VCALENDAR

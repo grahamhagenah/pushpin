@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6f96fbff33ad202ac1a0495f6999e4b1afb6bbd3@pushpin.city
+DTSTAMP:20270112T000000Z
+DTSTART:20270113T003000Z
+DTEND:20270113T023000Z
+SUMMARY:Point 01 Percent
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/1/12/point-01-percent
+URL:https://www.lilypadinman.com/home/2027/1/12/point-01-percent
+END:VEVENT
+END:VCALENDAR

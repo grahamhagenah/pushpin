@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea42461a0648804da0654fcae1344d1e4e69ddfd@pushpin.city
+DTSTAMP:20270323T000000Z
+DTSTART:20270323T163000Z
+DTEND:20270323T183000Z
+SUMMARY:Gallery Talk: Elements of Chinese Art: Materials and Making
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:https://harvardartmuseums.org/event/4276
+URL:https://harvardartmuseums.org/event/4276
+END:VEVENT
+END:VCALENDAR

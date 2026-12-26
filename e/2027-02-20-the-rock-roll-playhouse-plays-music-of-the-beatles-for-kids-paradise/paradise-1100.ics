@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1eb174fa135df665598f8eb8961117a4905b3b41@pushpin.city
+DTSTAMP:20270220T000000Z
+DTSTART:20270220T160000Z
+DTEND:20270220T180000Z
+SUMMARY:The Rock & Roll Playhouse Plays Music of The Beatles for Kids
+LOCATION:Paradise\, 967 Commonwealth Ave\, Boston\, MA 02215
+DESCRIPTION:https://www.ticketmaster.com/the-rock-roll-playhouse-plays-musi
+ c-boston-massachusetts-02-20-2027/event/01006582E8ADEF2B
+URL:https://www.ticketmaster.com/the-rock-roll-playhouse-plays-music-boston
+ -massachusetts-02-20-2027/event/01006582E8ADEF2B
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8b695281f9a0864f7f72eef971d5e14b7b53a32@pushpin.city
+DTSTAMP:20270118T000000Z
+DTSTART:20270119T001500Z
+DTEND:20270119T021500Z
+SUMMARY:Cowboy Bebop: The Movie (Dubbed)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/special-event-cowboy-bebop-t
+ he-movie-dubbed-25th-anniversary-in-4k
+URL:https://drafthouse.com/boston/show/special-event-cowboy-bebop-the-movie
+ -dubbed-25th-anniversary-in-4k
+END:VEVENT
+END:VCALENDAR

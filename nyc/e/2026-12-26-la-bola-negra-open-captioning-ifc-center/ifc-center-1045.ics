@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3a8978892a9a28c369f11fe4ebea4a40d992ee2@pushpin.city
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T154500Z
+DTEND:20261226T174500Z
+SUMMARY:La Bola Negra (Open Captioning)
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/la-bola-negra-open-captioning/
+URL:https://www.ifccenter.com/films/la-bola-negra-open-captioning/
+END:VEVENT
+END:VCALENDAR

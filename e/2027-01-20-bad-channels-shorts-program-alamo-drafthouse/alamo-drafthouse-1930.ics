@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8f64a2e11a380efdb9ea29348cabc457bbb1c8a2@pushpin.city
+DTSTAMP:20270120T000000Z
+DTSTART:20270121T003000Z
+DTEND:20270121T023000Z
+SUMMARY:Bad Channels Shorts Program
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/weird-wednesday-bad-channels
+ -shorts-program
+URL:https://drafthouse.com/boston/show/weird-wednesday-bad-channels-shorts-
+ program
+END:VEVENT
+END:VCALENDAR

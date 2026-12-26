@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:261f16ebee811bbb3a7720a7406c4b27690ce4cf@pushpin.city
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T230000Z
+DTEND:20270115T010000Z
+SUMMARY:New England Cryptids with Ronny LeBlanc
+LOCATION:Brighton Library\, 40 Academy Hill Rd\, Brighton\, MA 02135
+DESCRIPTION:https://bpl.bibliocommons.com/events/6b19bdd5a2cc91003a554c9f
+URL:https://bpl.bibliocommons.com/events/6b19bdd5a2cc91003a554c9f
+END:VEVENT
+END:VCALENDAR

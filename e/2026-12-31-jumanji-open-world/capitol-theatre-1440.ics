@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:54e3dfc3f7c86b9e62b49010246f1a64e1a46ecc@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T194000Z
+DTEND:20261231T214000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Capitol Theatre\, 204 Massachusetts Ave\, Arlington\, MA 02474
+DESCRIPTION:https://www.capitoltheatreusa.com/movie/jumanji-open-world/
+URL:https://www.capitoltheatreusa.com/movie/jumanji-open-world/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3575d848d415e6482119514bd4590d63f1f8f0a9@pushpin.city
+DTSTAMP:20270119T000000Z
+DTSTART:20270120T014500Z
+DTEND:20270120T034500Z
+SUMMARY:The Dragon Is the Frame + Mundane History
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62491
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62491
+END:VEVENT
+END:VCALENDAR

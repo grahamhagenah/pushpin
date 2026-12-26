@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0deb5419d2b0ec9d5d60d741d9b6ab2591a12a9f@pushpin.city
+DTSTAMP:20270311T000000Z
+DTSTART:20270312T010000Z
+DTEND:20270312T030000Z
+SUMMARY:Mr. Brock of Modest Mouse
+LOCATION:Royale\, 279 Tremont St\, Boston\, MA 02116
+DESCRIPTION:https://www.axs.com/events/1736966/mr-brock-of-modest-mouse-tic
+ kets
+URL:https://www.axs.com/events/1736966/mr-brock-of-modest-mouse-tickets
+END:VEVENT
+END:VCALENDAR

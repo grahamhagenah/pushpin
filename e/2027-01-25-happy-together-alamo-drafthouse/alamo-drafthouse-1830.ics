@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:81ffebea0e654f679b7247e4e5e97aa1b170e101@pushpin.city
+DTSTAMP:20270125T000000Z
+DTSTART:20270125T233000Z
+DTEND:20270126T013000Z
+SUMMARY:Happy Together
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/queer-film-theory-101-happy-
+ together
+URL:https://drafthouse.com/boston/show/queer-film-theory-101-happy-together
+END:VEVENT
+END:VCALENDAR

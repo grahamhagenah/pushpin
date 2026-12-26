@@ -1,0 +1,347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Quad Cinema
+X-WR-CALDESC:What’s coming up at Quad Cinema\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a71453c6b1ccd8fbac32778c0ea174f2bef921a9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T171000Z
+DTEND:20261226T191000Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:10pm\, 4pm\nhttps://quadcinema.com/film/magic-hour/\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:45833855238a67aad74bee51ad6ffb0802cbf5eb@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T174000Z
+DTEND:20261226T194000Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:40pm\, 2:45pm\, 5:45pm\, 8pm\nhttps://quadcinema.com/
+ film/you-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:cf55e9f10b3046d1113dcf4abb0bda03609782cd@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T175000Z
+DTEND:20261226T195000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:50pm\, 3:55pm\, 6:10pm\, 9pm\nhttps://quadcinema.com/
+ film/the-only-living-pickpocket-in-new-york/\nFrom Pushpin NYC: https://pu
+ shpin.city/nyc/
+URL:https://quadcinema.com/film/the-only-living-pickpocket-in-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:975ec917cdd913d6d8bb43b15dec470fcf3b9fdf@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T181500Z
+DTEND:20261226T201500Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 1:15pm\, 6pm\, 8:45pm\nhttps://quadcinema.com/film/minot
+ aur/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f7961ec0813dc13effc30b069e0bf969ffcbb63@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T194000Z
+DTEND:20261226T214000Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 2:40pm\, 5:35pm\, 8:30pm\nhttps://quadcinema.com/film/fj
+ ord/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f5e13d6ea5fde423fb29f089c04b7913bed9bfa@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T172500Z
+DTEND:20261227T192500Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:25pm\, 3:45pm\, 6:30pm\nhttps://quadcinema.com/film/y
+ ou-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:e460a77b8e05927ab02f4f590676409d49d17fef@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T173000Z
+DTEND:20261227T193000Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:30pm\, 5:20pm\nhttps://quadcinema.com/film/magic-hour
+ /\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:b15fda07252dd2b95d284fcee6b010d643af2696@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T174000Z
+DTEND:20261227T194000Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:40pm\, 3:35pm\, 6:45pm\nhttps://quadcinema.com/film/f
+ jord/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b60351ab980abc2836f9a89b14cbcb707cfb279@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T174500Z
+DTEND:20261227T194500Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:45pm\, 2:45pm\, 4:45pm\, 7:15pm\nhttps://quadcinema.c
+ om/film/the-only-living-pickpocket-in-new-york/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://quadcinema.com/film/the-only-living-pickpocket-in-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e00f95d6b2f26e7583b64fb738cdf0cf0d85405@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T193000Z
+DTEND:20261227T213000Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 2:30pm\, 7pm\nhttps://quadcinema.com/film/minotaur/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:2e1f7bc3dc0278c71b8feebb79061c5cb4d6b360@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T172500Z
+DTEND:20261228T192500Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:25pm\, 3:45pm\, 6:30pm\nhttps://quadcinema.com/film/y
+ ou-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:61eceb3fc6f5b1a57f774c067df465c6e1c8afad@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T173000Z
+DTEND:20261228T193000Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:30pm\, 5:20pm\nhttps://quadcinema.com/film/magic-hour
+ /\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e15ad78e857804137df1ab0725a7568b79dfede@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T174000Z
+DTEND:20261228T194000Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:40pm\, 3:35pm\, 6:45pm\nhttps://quadcinema.com/film/f
+ jord/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:17a8ff50011e9909215127c59f04eae2160b593e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T174500Z
+DTEND:20261228T194500Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:45pm\, 2:45pm\, 4:45pm\, 7:15pm\nhttps://quadcinema.c
+ om/film/the-only-living-pickpocket-in-new-york/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://quadcinema.com/film/the-only-living-pickpocket-in-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:171f389cf2612953f8df327920b275e025d5868f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T193000Z
+DTEND:20261228T213000Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 2:30pm\, 7pm\nhttps://quadcinema.com/film/minotaur/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:a113a1d258465d8ce8d4b623721d3c9c51376491@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T172500Z
+DTEND:20261229T192500Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:25pm\, 3:45pm\, 6:30pm\nhttps://quadcinema.com/film/y
+ ou-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:83b237cddb968e611511fa34cdcb28c58ccb04aa@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T173000Z
+DTEND:20261229T193000Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:30pm\, 5:20pm\nhttps://quadcinema.com/film/magic-hour
+ /\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:56ec2bf34e0089c0cc903962418f53d511b1b006@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T174000Z
+DTEND:20261229T194000Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:40pm\, 3:35pm\, 6:45pm\nhttps://quadcinema.com/film/f
+ jord/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:28ec28f7cf449c529aa6e85c8dafd4d96614099b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T174500Z
+DTEND:20261229T194500Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:45pm\, 2:45pm\, 4:45pm\, 7:15pm\nhttps://quadcinema.c
+ om/film/the-only-living-pickpocket-in-new-york/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://quadcinema.com/film/the-only-living-pickpocket-in-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:65454f2d3661d4f6e101f9150c89376e5a4d8695@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 2:30pm\, 7pm\nhttps://quadcinema.com/film/minotaur/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:223e26e5986d8fd79ba76a436986a8296c439a81@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T172500Z
+DTEND:20261230T192500Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:25pm\, 3:45pm\, 6:30pm\nhttps://quadcinema.com/film/y
+ ou-can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:4948460cd5cf53e0d7bb51a6bd5a091040823faa@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T173000Z
+DTEND:20261230T193000Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:30pm\, 5:20pm\nhttps://quadcinema.com/film/magic-hour
+ /\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:3bbf4f921de7cd6195f9c0385dcc148c1404d920@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T174000Z
+DTEND:20261230T194000Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:40pm\, 3:35pm\, 6:45pm\nhttps://quadcinema.com/film/f
+ jord/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:76d408f93e2e05ee7301bd1726abf0f1501f5085@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T174500Z
+DTEND:20261230T194500Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:45pm\, 2:45pm\, 4:45pm\, 7:15pm\nhttps://quadcinema.c
+ om/film/the-only-living-pickpocket-in-new-york/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://quadcinema.com/film/the-only-living-pickpocket-in-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:36960816786428009df52c70e2d285e7c3fd1f82@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T193000Z
+DTEND:20261230T213000Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 2:30pm\, 7pm\nhttps://quadcinema.com/film/minotaur/\nFro
+ m Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:69648d56b2dd046485fde109e90865933255b08a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T171000Z
+DTEND:20261231T191000Z
+SUMMARY:You Can See Everything
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:10pm\, 3:30pm\, 6pm\nhttps://quadcinema.com/film/you-
+ can-see-everything/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:717a4a8628cf3a6a47617fd5c4a8ba321e718c12@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T171500Z
+DTEND:20261231T191500Z
+SUMMARY:Magic Hour
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:15pm\, 5pm\nhttps://quadcinema.com/film/magic-hour/\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/magic-hour/
+END:VEVENT
+BEGIN:VEVENT
+UID:58c12064022d76080841474f32dca25212a2d114@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T172000Z
+DTEND:20261231T192000Z
+SUMMARY:Fjord
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:20pm\, 3:10pm\, 6:30pm\nhttps://quadcinema.com/film/f
+ jord/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/fjord/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0e2c188fa834707f357eb48360d3517a5637baf@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T173000Z
+DTEND:20261231T193000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 12:30pm\, 2:30pm\, 4:30pm\, 7pm\nhttps://quadcinema.com/
+ film/the-only-living-pickpocket-in-new-york/\nFrom Pushpin NYC: https://pu
+ shpin.city/nyc/
+URL:https://quadcinema.com/film/the-only-living-pickpocket-in-new-york/
+END:VEVENT
+BEGIN:VEVENT
+UID:bc96e9ee44c405ea3b3beb428f0f323cab1af416@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T191500Z
+DTEND:20261231T211500Z
+SUMMARY:Minotaur
+LOCATION:Quad Cinema\, 34 W 13th St\, New York\, NY 10011
+DESCRIPTION:Times: 2:15pm\, 6:45pm\nhttps://quadcinema.com/film/minotaur/\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://quadcinema.com/film/minotaur/
+END:VEVENT
+END:VCALENDAR

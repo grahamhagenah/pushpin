@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f42ad884feb7ec822c3959b24364bceaa622ec5c@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Fellini SATYRICON (1969)
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:https://www.epsilonspires.org/event-info/fellini-satyricon-1969
+URL:https://www.epsilonspires.org/event-info/fellini-satyricon-1969
+END:VEVENT
+END:VCALENDAR

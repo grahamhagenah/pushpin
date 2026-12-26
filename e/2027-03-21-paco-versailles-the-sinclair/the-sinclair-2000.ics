@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:df8767a769537a14c6284b1ab38a61aafef0d8bc@pushpin.city
+DTSTAMP:20270321T000000Z
+DTSTART:20270322T000000Z
+DTEND:20270322T020000Z
+SUMMARY:Paco Versailles
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1622978
+URL:https://www.sinclaircambridge.com/events/detail/1622978
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a466156239a715414cf07a6bfdaf7cda4c0412da@pushpin.city
+DTSTAMP:20270307T000000Z
+DTSTART:20270307T200000Z
+DTEND:20270307T220000Z
+SUMMARY:Screendance Roadshow
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/screendance-road
+ show-playing-favorites/
+URL:https://www.theplatformkendall.org/productions/screendance-roadshow-pla
+ ying-favorites/
+END:VEVENT
+END:VCALENDAR

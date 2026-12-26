@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00e462199cb954e86763ad2fe59780dd3a88e620@pushpin.city
+DTSTAMP:20270120T000000Z
+DTSTART:20270121T021500Z
+DTEND:20270121T041500Z
+SUMMARY:Spookies
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/spookies/
+URL:https://nitehawkcinema.com/prospectpark/movies/spookies/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa433675286a8aef45b59d2bef21037029f03edb@pushpin.city
+DTSTAMP:20270125T000000Z
+DTSTART:20270126T000000Z
+DTEND:20270126T020000Z
+SUMMARY:Enongo
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/enongo/
+URL:https://nitehawkcinema.com/prospectpark/movies/enongo/
+END:VEVENT
+END:VCALENDAR

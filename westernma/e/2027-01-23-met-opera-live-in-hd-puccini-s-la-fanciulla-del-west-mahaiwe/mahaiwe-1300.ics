@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f56998031cf80a71a1edce149fe377b60f9a803d@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T180000Z
+DTEND:20270123T200000Z
+SUMMARY:Met Opera Live in HD: Puccini’s La Fanciulla del West
+LOCATION:Mahaiwe\, 14 Castle Street\, Great Barrington\, MA
+DESCRIPTION:https://mahaiwe.org/event/met-opera-live-in-hd-puccinis-la-fanc
+ iulla-del-west/
+URL:https://mahaiwe.org/event/met-opera-live-in-hd-puccinis-la-fanciulla-de
+ l-west/
+END:VEVENT
+END:VCALENDAR

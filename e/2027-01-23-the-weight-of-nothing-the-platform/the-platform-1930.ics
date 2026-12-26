@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2c93f8a834802b93fea769fe12eddf39203c510b@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270124T003000Z
+DTEND:20270124T023000Z
+SUMMARY:The Weight of Nothing
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/the-weight-of-no
+ thing-fy27/
+URL:https://www.theplatformkendall.org/productions/the-weight-of-nothing-fy
+ 27/
+END:VEVENT
+END:VCALENDAR

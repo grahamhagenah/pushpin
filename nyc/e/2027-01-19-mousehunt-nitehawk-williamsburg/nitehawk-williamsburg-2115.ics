@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38923bc8bfb7fc319f42e9dcd61c2be17ae0fc53@pushpin.city
+DTSTAMP:20270119T000000Z
+DTSTART:20270120T021500Z
+DTEND:20270120T041500Z
+SUMMARY:Mousehunt
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/mousehunt/
+URL:https://nitehawkcinema.com/williamsburg/movies/mousehunt/
+END:VEVENT
+END:VCALENDAR

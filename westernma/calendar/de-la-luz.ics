@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · De La Luz
+X-WR-CALDESC:What’s coming up at De La Luz\, from Pushpin Western Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:bde3a0f383a2ef9393bacfc694f439a8949acf53@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270115T000000Z
+DTEND:20270115T020000Z
+SUMMARY:Delvon Lamarr Organ Trio
+LOCATION:De La Luz\, 114 Race St\, Holyoke\, MA 01040
+DESCRIPTION:Soundstage\nB3 with a Memphis strut\nhttps://delaluz.org/events
+ /delvon-lamarr-organ-trio\nFrom Pushpin Western Mass: https://pushpin.city
+ /westernma/
+URL:https://delaluz.org/events/delvon-lamarr-organ-trio
+END:VEVENT
+BEGIN:VEVENT
+UID:021820c4ac7c3965dfa41fa31d989121a1dc3ee8@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:Harold López-Nussa
+LOCATION:De La Luz\, 114 Race St\, Holyoke\, MA 01040
+DESCRIPTION:Soundstage\nhttps://delaluz.org/events/harold-lopez-nussa\nFrom
+  Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://delaluz.org/events/harold-lopez-nussa
+END:VEVENT
+BEGIN:VEVENT
+UID:c53d8549d83ffcfcb71a9ac54c957aa7a93987d4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270118T140000Z
+DTEND:20270118T160000Z
+SUMMARY:MLK Breakfast
+LOCATION:De La Luz\, 114 Race St\, Holyoke\, MA 01040
+DESCRIPTION:Soundstage\nWith Dr. Lisa Green\, Elder Terrence Haynes and Voi
+ ces of Praise\nhttps://delaluz.org/events/mlk-breakfast\nFrom Pushpin West
+ ern Mass: https://pushpin.city/westernma/
+URL:https://delaluz.org/events/mlk-breakfast
+END:VEVENT
+BEGIN:VEVENT
+UID:487fcf950a6717272d4fcba80f3fae51b1458812@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+SUMMARY:Avery Sharpe Trio
+LOCATION:De La Luz\, 114 Race St\, Holyoke\, MA 01040
+DESCRIPTION:Soundstage\nAvery Sharpe is recording a live album and we'd lik
+ e you to be part of it.\nhttps://delaluz.org/events/avery-sharpe-trio\nFro
+ m Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://delaluz.org/events/avery-sharpe-trio
+END:VEVENT
+BEGIN:VEVENT
+UID:8059c26ca1e714375b57cdd8eea3d0946aed8a3e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270213T000000Z
+DTEND:20270213T020000Z
+SUMMARY:Big Yellow Taxi
+LOCATION:De La Luz\, 114 Race St\, Holyoke\, MA 01040
+DESCRIPTION:Soundstage\nDinner\, a table for two\, and "A Case of You."\nht
+ tps://delaluz.org/events/big-yellow-taxi\nFrom Pushpin Western Mass: https
+ ://pushpin.city/westernma/
+URL:https://delaluz.org/events/big-yellow-taxi
+END:VEVENT
+BEGIN:VEVENT
+UID:a423c8201d21c80c5c29130a0012bba77a3bb879@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:Gadan Featuring Enda Scahill
+LOCATION:De La Luz\, 114 Race St\, Holyoke\, MA 01040
+DESCRIPTION:Soundstage\nWe Banjo 3 founder Enda Scahill brings banjo fire t
+ o Gadan’s spirited mix of Irish tunes\, bluegrass and Appalachian folk.\
+ nhttps://delaluz.org/events/gadan-featuring-enda-scahill\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://delaluz.org/events/gadan-featuring-enda-scahill
+END:VEVENT
+BEGIN:VEVENT
+UID:6bb7d580efc75cf6720b8296702117cce2aeb3c5@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270326T230000Z
+DTEND:20270327T010000Z
+SUMMARY:Red Baraat
+LOCATION:De La Luz\, 114 Race St\, Holyoke\, MA 01040
+DESCRIPTION:Soundstage\nA Punjabi wedding beat\, New York brass\, and a par
+ ty that refuses to stay in one lane.\nhttps://delaluz.org/events/red-baraa
+ t\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://delaluz.org/events/red-baraat
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fc5ac7e6ac5a442a89dc0ae5cdaa678bb267691c@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270105T010000Z
+DTEND:20270105T030000Z
+SUMMARY:Werwulf
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/werwulf/HO00001812
+URL:https://www.phoenixmovies.net/movies/werwulf/HO00001812
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:79cdde8e89cec93b7d06fe65bb62d48686f35ccf@pushpin.city
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:WHAMMER JAMMER - Boston's own Tribute to The J.Geils Band
+LOCATION:52 Sumner\, 52 Sumner Ave\, Springfield\, MA 01108
+DESCRIPTION:https://www.eventbrite.com/e/whammer-jammer-bostons-own-tribute
+ -to-the-jgeils-band-tickets-2002353004739
+URL:https://www.eventbrite.com/e/whammer-jammer-bostons-own-tribute-to-the-
+ jgeils-band-tickets-2002353004739
+END:VEVENT
+END:VCALENDAR

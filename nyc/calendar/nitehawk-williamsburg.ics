@@ -1,0 +1,822 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Nitehawk Williamsburg
+X-WR-CALDESC:What’s coming up at Nitehawk Williamsburg\, from Pushpin NYC
+ .
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a3ebb4d85dc4e0696c3a868040d52b5376ec55b4@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Every time a bell rings\, an angel gets its wings\nhttps://nite
+ hawkcinema.com/williamsburg/movies/its-a-wonderful-life/\nFrom Pushpin NYC
+ : https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:cfad4015b02f62357691a43a7613216c55ed8120@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T161500Z
+DTEND:20261226T181500Z
+SUMMARY:Jingle All the Way
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two Dads\, One Toy\, No Prisoners\nhttps://nitehawkcinema.com/w
+ illiamsburg/movies/jingle-all-the-way/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/jingle-all-the-way/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc171d7d049132b28b2c05d9149765f6a230dd08@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T163000Z
+DTEND:20261226T183000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 4:15pm\, 8:45pm\nNow a ruthless Emper
+ or\, Paul must face the consequences of his reign\nhttps://nitehawkcinema.
+ com/williamsburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpi
+ n.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:bd21e4ce1f746c42baebf3d65bdf87204afc4754@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T183000Z
+DTEND:20261226T203000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 1:30pm\, 6pm\, 7pm\, 9:45pm\nA harrowing tale of devotio
+ n\, damnation and the devil within\nhttps://nitehawkcinema.com/williamsbur
+ g/movies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:d1ebc8e047b4e288f3ac75c3267c6369bf44c119@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 2pm\, 4:30pm\, 7:30pm\, 10pm\nA shy\, unassuming housewi
+ fe transforms into a zealous method actor during a community theater produ
+ ction\nhttps://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:66f4ec70bb273b00cc0fe56b57f4e7cbb8f51d27@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T160000Z
+DTEND:20261227T180000Z
+SUMMARY:It's a Wonderful Life
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Every time a bell rings\, an angel gets its wings\nhttps://nite
+ hawkcinema.com/williamsburg/movies/its-a-wonderful-life/\nFrom Pushpin NYC
+ : https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/its-a-wonderful-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb96b1ec244c2d21462e5e174b00c6e18ec599a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T161500Z
+DTEND:20261227T181500Z
+SUMMARY:Jingle All the Way
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Two Dads\, One Toy\, No Prisoners\nhttps://nitehawkcinema.com/w
+ illiamsburg/movies/jingle-all-the-way/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/jingle-all-the-way/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc202f1a1e936377c783f7c03f16fd8601147e46@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T163000Z
+DTEND:20261227T183000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 4:15pm\, 8:45pm\nNow a ruthless Emper
+ or\, Paul must face the consequences of his reign\nhttps://nitehawkcinema.
+ com/williamsburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpi
+ n.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:65007b913e9066b4dce8d13f15ab2dc548cbb82f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T183000Z
+DTEND:20261227T203000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 1:30pm\, 6pm\, 7pm\, 9:45pm\nA harrowing tale of devotio
+ n\, damnation and the devil within\nhttps://nitehawkcinema.com/williamsbur
+ g/movies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:4e7c4fc716b202e2b7a98dd330aa59527f2fe0a5@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 2pm\, 4:30pm\, 7:30pm\, 10pm\nA shy\, unassuming housewi
+ fe transforms into a zealous method actor during a community theater produ
+ ction\nhttps://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:30f271abad8e800f7b28ff2521299739238ea906@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T203000Z
+DTEND:20261228T223000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6:30pm\, 9:45pm\nA harrowing tale of devotion\,
+  damnation and the devil within\nhttps://nitehawkcinema.com/williamsburg/m
+ ovies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:cbc66e29ae974540975dd0bf3a0f0d676aa2577c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T204500Z
+DTEND:20261228T224500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6:15pm\, 9:15pm\nNow a ruthless Emperor\, Paul 
+ must face the consequences of his reign\nhttps://nitehawkcinema.com/willia
+ msburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b94992f1308e2f0f4659b1f0d7a9aaf5a0177a2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261228T210000Z
+DTEND:20261228T230000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 4pm\, 7:05pm\, 9:30pm\nA shy\, unassuming housewife tran
+ sforms into a zealous method actor during a community theater production\n
+ https://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb5c9ade7ea746da4a5e9e19fe42e2abb65a74b7@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T203000Z
+DTEND:20261229T223000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6:30pm\, 9:45pm\nA harrowing tale of devotion\,
+  damnation and the devil within\nhttps://nitehawkcinema.com/williamsburg/m
+ ovies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:cfdca6fd6b0983e515813e3992d924776ffa3148@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T204500Z
+DTEND:20261229T224500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6:15pm\, 9:15pm\nNow a ruthless Emperor\, Paul 
+ must face the consequences of his reign\nhttps://nitehawkcinema.com/willia
+ msburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ea9f49e99a2748e3ba25527e63910f7ed51e721@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261229T210000Z
+DTEND:20261229T230000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 4pm\, 7:05pm\, 9:30pm\nA shy\, unassuming housewife tran
+ sforms into a zealous method actor during a community theater production\n
+ https://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:b81ec1ec2dcb9b7b7a6e63e0447c0068a9397387@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T203000Z
+DTEND:20261230T223000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6:30pm\, 9:45pm\nA harrowing tale of devotion\,
+  damnation and the devil within\nhttps://nitehawkcinema.com/williamsburg/m
+ ovies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:34267de2bdbd229b9a78aa1bb6c85fd35ed166b7@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T204500Z
+DTEND:20261230T224500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6:15pm\, 9:15pm\nNow a ruthless Emperor\, Paul 
+ must face the consequences of his reign\nhttps://nitehawkcinema.com/willia
+ msburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:961dac6b7ad7ab8306c2567ffb38882740ae9887@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261230T210000Z
+DTEND:20261230T230000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 4pm\, 7:05pm\, 9:30pm\nA shy\, unassuming housewife tran
+ sforms into a zealous method actor during a community theater production\n
+ https://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:03dd470976c2b1b8d45dc9767cf6aed995834b89@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:Home Alone 2: Lost in New York
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:First\, he was home alone\, now he’s lost in New York\nhttps:
+ //nitehawkcinema.com/williamsburg/movies/home-alone-2-lost-in-new-york/\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/home-alone-2-lost-in-new
+ -york/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b13e61200a25c7370aa3e3b3900699a23928897@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T172000Z
+DTEND:20261231T192000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 12:20pm\, 2:45pm\, 5:45pm\, 8:15pm\nA shy\, unassuming h
+ ousewife transforms into a zealous method actor during a community theater
+  production\nhttps://nitehawkcinema.com/williamsburg/movies/the-debut/\nFr
+ om Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:95057baa64e618f3beb7c476a33c034952fecdd5@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T173500Z
+DTEND:20261231T193500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 12:35pm\, 3:55pm\, 7:15pm\nNow a ruthless Emperor\, Paul
+  must face the consequences of his reign\nhttps://nitehawkcinema.com/willi
+ amsburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:27fb6788956f7b7b71c786114a17c0093bd5a4a8@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T200000Z
+DTEND:20261231T220000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3pm\, 5:15pm\, 8pm\nA harrowing tale of devotion\, damna
+ tion and the devil within\nhttps://nitehawkcinema.com/williamsburg/movies/
+ werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:3c63d7643be537cdd7f5fa851d387a94cf105395@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T180000Z
+DTEND:20270101T200000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 1pm\, 4pm\, 7:30pm\, 10pm\nA shy\, unassuming housewife 
+ transforms into a zealous method actor during a community theater producti
+ on\nhttps://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pushpi
+ n NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:1703ec098ece916786449f5d0f9d54dbd3cb7a0c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T181500Z
+DTEND:20270101T201500Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 1:15pm\, 4:45pm\, 6:45pm\, 9:45pm\nA harrowing tale of d
+ evotion\, damnation and the devil within\nhttps://nitehawkcinema.com/willi
+ amsburg/movies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:9556549e4f4c2d0bac7750309c039e362c4214d3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T183000Z
+DTEND:20270101T203000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 1:30pm\, 3:30pm\, 6:30pm\, 9:30pm\nNow a ruthless Empero
+ r\, Paul must face the consequences of his reign\nhttps://nitehawkcinema.c
+ om/williamsburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:8a0235e8143e6b9fd5f515c80164b9ca0a3c1c8f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:The Wizard of Oz
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:1939 · 102 min · G\nhttps://nitehawkcinema.com/williamsburg/m
+ ovies/the-wizard-of-oz/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-wizard-of-oz/
+END:VEVENT
+BEGIN:VEVENT
+UID:9178dbbd87e273838a8a9ebeec9c45d69ce742be@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T161500Z
+DTEND:20270102T181500Z
+SUMMARY:My Cousin Vinny
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A comedy of trail and error\nhttps://nitehawkcinema.com/william
+ sburg/movies/my-cousin-vinny/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/my-cousin-vinny/
+END:VEVENT
+BEGIN:VEVENT
+UID:2cb645d156bad13ee5aee318148a5fa5cc98b77b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T163000Z
+DTEND:20270102T183000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 4:15pm\, 8:45pm\nNow a ruthless Emper
+ or\, Paul must face the consequences of his reign\nhttps://nitehawkcinema.
+ com/williamsburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpi
+ n.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7a1c8da053e5ab396c38d7d2a89cbe70b5872f7@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T183000Z
+DTEND:20270102T203000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 1:30pm\, 6pm\, 7pm\, 9:45pm\nA harrowing tale of devotio
+ n\, damnation and the devil within\nhttps://nitehawkcinema.com/williamsbur
+ g/movies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffdb112f17b79c6eb2706626130e71f9018100c6@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 2pm\, 4:30pm\, 7:30pm\, 10pm\nA shy\, unassuming housewi
+ fe transforms into a zealous method actor during a community theater produ
+ ction\nhttps://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:34ff57b89abbd98b14f2aa2f9f7c9b2da3472273@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T160000Z
+DTEND:20270103T180000Z
+SUMMARY:The Wizard of Oz
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:1939 · 102 min · G\nhttps://nitehawkcinema.com/williamsburg/m
+ ovies/the-wizard-of-oz/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-wizard-of-oz/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9e7404f618ca5e2343710a511855a0d4d7ffe4f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T161500Z
+DTEND:20270103T181500Z
+SUMMARY:My Cousin Vinny
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A comedy of trail and error\nhttps://nitehawkcinema.com/william
+ sburg/movies/my-cousin-vinny/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/my-cousin-vinny/
+END:VEVENT
+BEGIN:VEVENT
+UID:8039aae7561e5146be96a4c3ffc15a081fc51a1b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T163000Z
+DTEND:20270103T183000Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 11:30am\, 2:45pm\, 4:15pm\, 8:45pm\nNow a ruthless Emper
+ or\, Paul must face the consequences of his reign\nhttps://nitehawkcinema.
+ com/williamsburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpi
+ n.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e06d8380df781556719783d8fbbbe640aceffab@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T183000Z
+DTEND:20270103T203000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 1:30pm\, 6pm\, 7pm\, 9:45pm\nA harrowing tale of devotio
+ n\, damnation and the devil within\nhttps://nitehawkcinema.com/williamsbur
+ g/movies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:1078f0995c9b6c68a757afce982e0720b5a4b158@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270103T190000Z
+DTEND:20270103T210000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 2pm\, 4:30pm\, 7:30pm\, 10pm\nA shy\, unassuming housewi
+ fe transforms into a zealous method actor during a community theater produ
+ ction\nhttps://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pus
+ hpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:c1b6a6c6373ffd3e301a2be40931f79d44ab672a@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270104T203000Z
+DTEND:20270104T223000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6:30pm\, 9:30pm\nA harrowing tale of devotion\,
+  damnation and the devil within\nhttps://nitehawkcinema.com/williamsburg/m
+ ovies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:2f891af02658b562eab557c7428aa661dec67f12@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270104T204500Z
+DTEND:20270104T224500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6:15pm\, 9:15pm\nNow a ruthless Emperor\, Paul 
+ must face the consequences of his reign\nhttps://nitehawkcinema.com/willia
+ msburg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe2a0c1e45c2ac1acb1e5a88b50390d90626b67@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270104T210000Z
+DTEND:20270104T230000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 4pm\, 7:05pm\, 9:45pm\nA shy\, unassuming housewife tran
+ sforms into a zealous method actor during a community theater production\n
+ https://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:457ef78c7602308fee5560c8a2ae689a18cdbedb@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270105T204500Z
+DTEND:20270105T224500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6pm\, 9pm\nNow a ruthless Emperor\, Paul must f
+ ace the consequences of his reign\nhttps://nitehawkcinema.com/williamsburg
+ /movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:fe17b34eea1e82e6b0d1e36383810a8edf39a4b9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270105T210000Z
+DTEND:20270105T230000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 4pm\, 6:30pm\, 9:30pm\nA shy\, unassuming housewife tran
+ sforms into a zealous method actor during a community theater production\n
+ https://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:4495ee2c07f0697fe16cec4860178bc0ac2c9435@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270105T210000Z
+DTEND:20270105T230000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 4pm\, 6:45pm\, 9:15pm\nA harrowing tale of devotion\, da
+ mnation and the devil within\nhttps://nitehawkcinema.com/williamsburg/movi
+ es/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:9e629bb0f30de8d86543e1a6cdc6d28c5b94d063@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270106T000000Z
+DTEND:20270106T020000Z
+SUMMARY:Teenage Sh*t: The Story of Reagan Youth
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:The new raw\, unflinching documentary about Reagan Youth\nhttps
+ ://nitehawkcinema.com/williamsburg/movies/teenage-sht-the-story-of-reagan-
+ youth/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/teenage-sht-the-story-of
+ -reagan-youth/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c5cb39835dc046f1a47edd58558d0fe4ebef7b0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270106T203000Z
+DTEND:20270106T223000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:30pm\, 6:30pm\, 9:15pm\nA harrowing tale of devotion\,
+  damnation and the devil within\nhttps://nitehawkcinema.com/williamsburg/m
+ ovies/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d0c5db584100562d96cef9d853b682dbe4dd970@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270106T204500Z
+DTEND:20270106T224500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6:15pm\, 9pm\nNow a ruthless Emperor\, Paul mus
+ t face the consequences of his reign\nhttps://nitehawkcinema.com/williamsb
+ urg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:898e760b9d8f3f7a74784f6c7077c0168cc7ed23@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270106T210000Z
+DTEND:20270106T230000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 4pm\, 7:05pm\, 9:45pm\nA shy\, unassuming housewife tran
+ sforms into a zealous method actor during a community theater production\n
+ https://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:2321244d6eb1a47efe87d6f88894f4a34d03b889@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270107T204500Z
+DTEND:20270107T224500Z
+SUMMARY:Dune: Part Three
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 3:45pm\, 6pm\, 9:15pm\nNow a ruthless Emperor\, Paul mus
+ t face the consequences of his reign\nhttps://nitehawkcinema.com/williamsb
+ urg/movies/dune-part-three/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/dune-part-three/
+END:VEVENT
+BEGIN:VEVENT
+UID:92904b3dc6c9b5e903cdfc2ce31d42df670d80c2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270107T210000Z
+DTEND:20270107T230000Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 4pm\, 6:45pm\, 9:30pm\nA shy\, unassuming housewife tran
+ sforms into a zealous method actor during a community theater production\n
+ https://nitehawkcinema.com/williamsburg/movies/the-debut/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:a5f76068ef586ac76aab647bdd392bf08cacdcac@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270107T210000Z
+DTEND:20270107T230000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Times: 4pm\, 6:30pm\, 9:45pm\nA harrowing tale of devotion\, da
+ mnation and the devil within\nhttps://nitehawkcinema.com/williamsburg/movi
+ es/werwulf/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+BEGIN:VEVENT
+UID:dee7810d3d71b7e443bab4587a278dee2846fcef@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+SUMMARY:Carry the Darkness
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A troubled metalhead teen is blamed for the atrocities of a mal
+ evolent entity\nhttps://nitehawkcinema.com/williamsburg/movies/carry-the-d
+ arkness/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/carry-the-darkness/
+END:VEVENT
+BEGIN:VEVENT
+UID:2cb8e4aa3e1e70b32c367026ef34e495efd2fa76@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270109T045500Z
+DTEND:20270109T065500Z
+SUMMARY:Beyond the Black Rainbow
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Beyond science\, beyond sanity\, beyond control\nhttps://niteha
+ wkcinema.com/williamsburg/movies/beyond-the-black-rainbow/\nFrom Pushpin N
+ YC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/beyond-the-black-rainbow
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:0e48b66a0c23a27a1d50ad452937cfa8c69826f5@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
+SUMMARY:The Hustler
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:1961 · 134 min · NR\nhttps://nitehawkcinema.com/williamsburg/
+ movies/the-hustler/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-hustler/
+END:VEVENT
+BEGIN:VEVENT
+UID:3bc21b4bf64e7bc129af2eb0b362bb50010b9eff@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270110T161500Z
+DTEND:20270110T181500Z
+SUMMARY:Hey Arnold! The Movie
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A big problem calls for a big head\nhttps://nitehawkcinema.com/
+ williamsburg/movies/hey-arnold-the-movie/\nFrom Pushpin NYC: https://pushp
+ in.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/hey-arnold-the-movie/
+END:VEVENT
+BEGIN:VEVENT
+UID:5d936ad620d429e031f18772775d02e257766c68@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270112T023000Z
+DTEND:20270112T043000Z
+SUMMARY:Freeway
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Her life is no fairy tale\nhttps://nitehawkcinema.com/williamsb
+ urg/movies/freeway-vsg/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/freeway-vsg/
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb2e9de540c4c6662fa6f8e8332af54b67089a1@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:Return to Oz
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:An all-new adventure down the yellow brick road\nhttps://niteha
+ wkcinema.com/williamsburg/movies/return-to-oz/\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/return-to-oz/
+END:VEVENT
+BEGIN:VEVENT
+UID:a89588b4bd74fff7b3eb0cd707e61a8ed47b9581@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270113T233000Z
+DTEND:20270114T013000Z
+SUMMARY:Trash Baby
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:After a chance encounter with the local trailer park queen\, a 
+ young girl finds herself in an unlikely friendship\nhttps://nitehawkcinema
+ .com/williamsburg/movies/trash-baby/\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/trash-baby/
+END:VEVENT
+BEGIN:VEVENT
+UID:604a0e76597fc9d6e6381b4ef996a71ebafaac15@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270115T023000Z
+DTEND:20270115T043000Z
+SUMMARY:ABBA: The Movie
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:The wittily witless ABBA: THE MOVIE!!\nhttps://nitehawkcinema.c
+ om/williamsburg/movies/abba-the-movie/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/abba-the-movie/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b982d15c270039c5ed2279e6ba8e1b1a28a783d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T045500Z
+DTEND:20270116T065500Z
+SUMMARY:Fade to Black
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:The theater is dark. Eric’s mind is darker.\nhttps://nitehawk
+ cinema.com/williamsburg/movies/fade-to-black/\nFrom Pushpin NYC: https://p
+ ushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/fade-to-black/
+END:VEVENT
+BEGIN:VEVENT
+UID:cecd54ad60d8d0a9797badecc7073c3df595da79@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T160000Z
+DTEND:20270116T180000Z
+SUMMARY:Psycho
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A boy’s best friend is his mother\nhttps://nitehawkcinema.com
+ /williamsburg/movies/psycho/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/psycho/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f1c941085ba11631d5108438116d0f06c91c251@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270116T161500Z
+DTEND:20270116T181500Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:China\, 1920. One master\, four wives.\nhttps://nitehawkcinema.
+ com/williamsburg/movies/raise-the-red-lantern/\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/raise-the-red-lantern/
+END:VEVENT
+BEGIN:VEVENT
+UID:9d4cd715bf82033840211b6d45e710c6a2f06a59@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T160000Z
+DTEND:20270117T180000Z
+SUMMARY:Psycho
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A boy’s best friend is his mother\nhttps://nitehawkcinema.com
+ /williamsburg/movies/psycho/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/psycho/
+END:VEVENT
+BEGIN:VEVENT
+UID:e0c5605c52b1cd5345d55ff843d6fd7fb502ceb3@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T161500Z
+DTEND:20270117T181500Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:China\, 1920. One master\, four wives.\nhttps://nitehawkcinema.
+ com/williamsburg/movies/raise-the-red-lantern/\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/raise-the-red-lantern/
+END:VEVENT
+BEGIN:VEVENT
+UID:9c0022511f5dea3e7df9972702991cc7b733ebaa@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270120T021500Z
+DTEND:20270120T041500Z
+SUMMARY:Mousehunt
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:1997 · 98 min · PG\nhttps://nitehawkcinema.com/williamsburg/m
+ ovies/mousehunt/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/mousehunt/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7886a79fd1e9eae53cabdccc180e0ac02154138@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270121T023000Z
+DTEND:20270121T043000Z
+SUMMARY:The Color of Money
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:The Hustler isn’t what he used to be\, but he has the next be
+ st thing: a kid who is\nhttps://nitehawkcinema.com/williamsburg/movies/the
+ -color-of-money/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-color-of-money/
+END:VEVENT
+BEGIN:VEVENT
+UID:9efdc1308a58b4abef5c98c1d719acee4ce29c5b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270123T045500Z
+DTEND:20270123T065500Z
+SUMMARY:Psycho II
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:Just when you thought it was safe to go back to the shower!\nht
+ tps://nitehawkcinema.com/williamsburg/movies/psycho-ii/\nFrom Pushpin NYC:
+  https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/psycho-ii/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ac74e120ab9e2e3a4e50f6c57e6c5f603b4143e@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270126T000000Z
+DTEND:20270126T020000Z
+SUMMARY:Cabaret Boys
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:A fringe therapist takes the world by storm with a galaxy-brain
+ ed new approach to self-help\nhttps://nitehawkcinema.com/williamsburg/movi
+ es/cabaret-boys/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://nitehawkcinema.com/williamsburg/movies/cabaret-boys/
+END:VEVENT
+END:VCALENDAR

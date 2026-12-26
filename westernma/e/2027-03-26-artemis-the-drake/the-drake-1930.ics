@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e63e47e50bc1eaef8b5fd3da77b1f619726ea019@pushpin.city
+DTSTAMP:20270326T000000Z
+DTSTART:20270326T233000Z
+DTEND:20270327T013000Z
+SUMMARY:ARTEMIS
+LOCATION:The Drake\, 44 N Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.thedrakeamherst.org/events/artemis
+URL:https://www.thedrakeamherst.org/events/artemis
+END:VEVENT
+END:VCALENDAR

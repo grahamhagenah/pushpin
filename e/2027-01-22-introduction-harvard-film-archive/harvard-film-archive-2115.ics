@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8df31dea2aead207a0603c7389ca50ef5519235b@pushpin.city
+DTSTAMP:20270122T000000Z
+DTSTART:20270123T021500Z
+DTEND:20270123T041500Z
+SUMMARY:Introduction
+LOCATION:Harvard Film Archive\, 24 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:https://harvardfilmarchive.org/calendar/introduction-2027-01
+URL:https://harvardfilmarchive.org/calendar/introduction-2027-01
+END:VEVENT
+END:VCALENDAR

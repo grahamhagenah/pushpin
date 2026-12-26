@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · HOPE Center for the Arts
+X-WR-CALDESC:What’s coming up at HOPE Center for the Arts\, from Pushpin 
+ Western Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:22e8f1ec2b8635959a4144a016682e57afc040e2@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+SUMMARY:The 65th
+LOCATION:HOPE Center for the Arts\, 150 Bridge St\, Springfield\, MA 01103
+DESCRIPTION:Join us for a special fundraising screening of The 65th\, the a
+ ward-winning short film starring Anthony Ramos (Hamilton\, In the Heights)
+ \, on Saturday\, January 23\, 2027\, at the HOPE Center for the Arts in do
+ wntown Springfield.\nhttps://hopecenterforthearts.org/events/the-65th/\nFr
+ om Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://hopecenterforthearts.org/events/the-65th/
+END:VEVENT
+END:VCALENDAR

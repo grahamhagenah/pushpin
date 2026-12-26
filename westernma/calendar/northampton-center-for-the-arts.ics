@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Northampton Center for the Arts
+X-WR-CALDESC:What’s coming up at Northampton Center for the Arts\, from P
+ ushpin Western Mass.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:29b63eb78471cb220472e14c831e1b3df2593f9d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:First Night Northampton
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/first-night\nFrom Pushpin Western Mass
+ : https://pushpin.city/westernma/
+URL:https://www.nohoarts.org/first-night
+END:VEVENT
+BEGIN:VEVENT
+UID:dcbfb7769dc0381b6edc211cd3c822879662462d@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270108T220000Z
+DTEND:20270109T000000Z
+SUMMARY:Arts Night Out at 33
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/arts-night-out-at-33-hawley\nFrom Push
+ pin Western Mass: https://pushpin.city/westernma/
+URL:https://www.nohoarts.org/arts-night-out-at-33-hawley
+END:VEVENT
+BEGIN:VEVENT
+UID:344c0ba1717abc0cafebcae8985fc7484133be90@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270122T003000Z
+DTEND:20270122T023000Z
+SUMMARY:Pioneer Valley Jazz Shares: Tropos
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/tropos\nFrom Pushpin Western Mass: htt
+ ps://pushpin.city/westernma/
+URL:https://www.nohoarts.org/tropos
+END:VEVENT
+BEGIN:VEVENT
+UID:10375ff5b31082e5df30c508d5b1702ba408cd5c@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270124T200000Z
+DTEND:20270124T220000Z
+SUMMARY:Hansel and Gretel Preview & Aria Concert
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/hansel-and-gretel\nFrom Pushpin Wester
+ n Mass: https://pushpin.city/westernma/
+URL:https://www.nohoarts.org/hansel-and-gretel
+END:VEVENT
+BEGIN:VEVENT
+UID:7c8625d2ebbd5c11d1df8bcb9b0753d87b150ff5@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270131T013000Z
+DTEND:20270131T033000Z
+SUMMARY:The Passion: Dance Weekender
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/the-passion-dance-weekender\nFrom Push
+ pin Western Mass: https://pushpin.city/westernma/
+URL:https://www.nohoarts.org/the-passion-dance-weekender
+END:VEVENT
+BEGIN:VEVENT
+UID:846069d81fb2375158347c26df1ad15df8a9957b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270131T190000Z
+DTEND:20270131T210000Z
+SUMMARY:Full Circle Tap Dance
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/full-circle-tap-dance\nFrom Pushpin We
+ stern Mass: https://pushpin.city/westernma/
+URL:https://www.nohoarts.org/full-circle-tap-dance
+END:VEVENT
+BEGIN:VEVENT
+UID:a5a0015d73a7e48e80c69619c559c08453d48ded@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+SUMMARY:Youth Performance Festival 2027
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/youth-performance-festival\nFrom Pushp
+ in Western Mass: https://pushpin.city/westernma/
+URL:https://www.nohoarts.org/youth-performance-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:2f9f7f4c09195224a8610034e4b4680e43afb501@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270221T210000Z
+DTEND:20270221T230000Z
+SUMMARY:Flamenco Celebration of Jimi Hendrix with the Juanito Pascual Trio
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/flamenco-celebration-of-jimi-hendrix\n
+ From Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.nohoarts.org/flamenco-celebration-of-jimi-hendrix
+END:VEVENT
+BEGIN:VEVENT
+UID:58bd2c857d862361dfcc46e97ff55287dbf20939@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270226T003000Z
+DTEND:20270226T023000Z
+SUMMARY:A World of Piano
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/jazz-piano-2027\nFrom Pushpin Western 
+ Mass: https://pushpin.city/westernma/
+URL:https://www.nohoarts.org/jazz-piano-2027
+END:VEVENT
+END:VCALENDAR

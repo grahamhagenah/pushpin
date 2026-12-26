@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:90911cb69de1465f44498997423e5b4f979be6f5@pushpin.city
+DTSTAMP:20270306T000000Z
+DTSTART:20270307T003000Z
+DTEND:20270307T023000Z
+SUMMARY:Faculty Concert Series: Gilles Vonsattel Plays Beethoven's Piano So
+ natas
+LOCATION:UMass Amherst\, 151 Presidents Drive\, Amherst\, MA 01003
+DESCRIPTION:https://events.umass.edu/event/faculty-concert-series-gilles-vo
+ nsattel-plays-beethovens-piano-sonatas
+URL:https://events.umass.edu/event/faculty-concert-series-gilles-vonsattel-
+ plays-beethovens-piano-sonatas
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4247069f87e2af0d8b26d717a1c83c8b8f259b59@pushpin.city
+DTSTAMP:20270313T000000Z
+DTSTART:20270313T190000Z
+DTEND:20270313T210000Z
+SUMMARY:Scott Silven: Wonders
+LOCATION:ArtsEmerson\, 559 Washington St\, Boston\, MA 02111
+DESCRIPTION:https://artsemerson.org/event/scott-silven-wonders-3/
+URL:https://artsemerson.org/event/scott-silven-wonders-3/
+END:VEVENT
+END:VCALENDAR

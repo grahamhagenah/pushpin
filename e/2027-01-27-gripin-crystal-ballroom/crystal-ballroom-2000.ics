@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:554fe1359bd2bb4ec350b45e3a11e380875843e1@pushpin.city
+DTSTAMP:20270127T000000Z
+DTSTART:20270128T010000Z
+DTEND:20270128T030000Z
+SUMMARY:Gripin
+LOCATION:Crystal Ballroom\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.ticketmaster.com/gripin-somerville-massachusetts-01
+ -27-2027/event/010065959BAF7D9E
+URL:https://www.ticketmaster.com/gripin-somerville-massachusetts-01-27-2027
+ /event/010065959BAF7D9E
+END:VEVENT
+END:VCALENDAR

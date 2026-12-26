@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c390270f16a0cc77d36cf57d8f7407b158a7c967@pushpin.city
+DTSTAMP:20270106T000000Z
+DTSTART:20270107T014500Z
+DTEND:20270107T034500Z
+SUMMARY:Shutter Island
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/shutter-island/
+URL:https://nitehawkcinema.com/prospectpark/movies/shutter-island/
+END:VEVENT
+END:VCALENDAR

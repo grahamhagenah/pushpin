@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:703712b2c51a812e728a296b87962fde040a848b@pushpin.city
+DTSTAMP:20270312T000000Z
+DTSTART:20270313T003000Z
+DTEND:20270313T023000Z
+SUMMARY:inspirations//exhalations: Joan La Barbara\, Meredith Monk\, Kristi
+ n Norderval\, and Pamela Z
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/inspirations-exhalations/
+URL:https://roulette.org/event/inspirations-exhalations/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3af47dc1fdb6a4a73bdb8f7ad603202de0b60fcd@pushpin.city
+DTSTAMP:20270121T000000Z
+DTSTART:20270121T230000Z
+DTEND:20270122T010000Z
+SUMMARY:Art in Tune
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/programs/music/art-in-tune?event=10078
+URL:https://www.mfa.org/programs/music/art-in-tune?event=10078
+END:VEVENT
+END:VCALENDAR

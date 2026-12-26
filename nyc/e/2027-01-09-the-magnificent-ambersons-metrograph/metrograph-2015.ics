@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:54e2f8991f1b4454a8d5eb923f1d953673675c57@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270110T011500Z
+DTEND:20270110T031500Z
+SUMMARY:The Magnificent Ambersons
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999000406-the-magnificent-amberson
+ s/
+URL:https://metrograph.com/film/9999000406-the-magnificent-ambersons/
+END:VEVENT
+END:VCALENDAR

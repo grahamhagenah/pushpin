@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c22cb9a28d7e36fd1a8c621ab4e7eb3c065e8f92@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:Tales From the Crypt Marathon
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/free-victory-screening-tales
+ -from-the-crypt-marathon
+URL:https://drafthouse.com/boston/show/free-victory-screening-tales-from-th
+ e-crypt-marathon
+END:VEVENT
+END:VCALENDAR

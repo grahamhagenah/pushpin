@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:756c987cb898a6946f316c9bd6b6c1ef6e62f0bd@pushpin.city
+DTSTAMP:20261226T000000Z
+DTSTART:20261227T033000Z
+DTEND:20261227T053000Z
+SUMMARY:Zion Rodman and Friends
+LOCATION:Toad\, 1912 Massachusetts Ave\, Cambridge\, MA 02140
+DESCRIPTION:https://www.mccarthystoad.com/calendar
+URL:https://www.mccarthystoad.com/calendar
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa528a620543d88ffb80d57236020856a2637d25@pushpin.city
+DTSTAMP:20270306T000000Z
+DTSTART:20270306T170000Z
+DTEND:20270306T190000Z
+SUMMARY:Vermont Scholastic Art & Writing Awards Ceremony
+LOCATION:Brattleboro Museum & Art Center\, 10 Vernon St\, Brattleboro\, VT 
+ 05301
+DESCRIPTION:https://www.brattleboromuseum.org/event/scholastic-awards-cerem
+ ony/
+URL:https://www.brattleboromuseum.org/event/scholastic-awards-ceremony/
+END:VEVENT
+END:VCALENDAR

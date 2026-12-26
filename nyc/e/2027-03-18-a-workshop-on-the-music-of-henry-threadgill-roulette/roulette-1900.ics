@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0754165e123b815bafc487c8fc76203fd96cbd8e@pushpin.city
+DTSTAMP:20270318T000000Z
+DTSTART:20270318T230000Z
+DTEND:20270319T010000Z
+SUMMARY:A Workshop on the Music of Henry Threadgill
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/henry-threadgill-workshop/
+URL:https://roulette.org/event/henry-threadgill-workshop/
+END:VEVENT
+END:VCALENDAR

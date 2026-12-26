@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e4b880736c24cf78504debf78b89cc2e0fddaf6@pushpin.city
+DTSTAMP:20261227T000000Z
+DTSTART:20261227T154500Z
+DTEND:20261227T174500Z
+SUMMARY:Possible Love
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/possible-love/
+URL:https://www.ifccenter.com/films/possible-love/
+END:VEVENT
+END:VCALENDAR

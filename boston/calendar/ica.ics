@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · ICA
+X-WR-CALDESC:What’s coming up at ICA\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:fff5b1a6005b02f613b504820caed86feba82408@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:90 YEARS Exhibition Tour
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:Engage with nine decades of ICA history during a guided tour of
+  90 YEARS. Led by a Graduate Student Lecturer\, deepen your understanding 
+ of exhibition artists and themes through guided close looking and discussi
+ on.\nhttps://www.icaboston.org/events/90-years-exhibition-tour/\nFrom Push
+ pin Boston: https://pushpin.city/
+URL:https://www.icaboston.org/events/90-years-exhibition-tour/
+END:VEVENT
+BEGIN:VEVENT
+UID:6045e6938be042385d9cc85c96591794455e5491@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Gallery Talk: Cynthia Daignault with Jeffrey De Blois on Cynthia Da
+ ignault: Valley
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:Join exhibiting artist Cynthia Daignault and Jeffrey De Blois\,
+  Mannion Family Curator\, for a conversation exploring Cynthia Daignault: 
+ Valley. Learn from the artist about her process of “long-form painting
+ ” and the undertaking of creating one painting a day for this monumental
+  96-panel installation.\nhttps://www.icaboston.org/events/gallery-talk-cyn
+ thia-daignault-with-jeffrey-de-blois/\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://www.icaboston.org/events/gallery-talk-cynthia-daignault-with-je
+ ffrey-de-blois/
+END:VEVENT
+BEGIN:VEVENT
+UID:bd7bbee85d1992689de925b74b5caf325009f457@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Andrew Schneider: NOWISWHENWEARE (the stars)
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:Every point in space occurs once at each moment in time.\nhttps
+ ://www.icaboston.org/events/andrew-schneider-nowiswhenweare-the-stars/\nFr
+ om Pushpin Boston: https://pushpin.city/
+URL:https://www.icaboston.org/events/andrew-schneider-nowiswhenweare-the-st
+ ars/
+END:VEVENT
+BEGIN:VEVENT
+UID:9a171d04960c939eaf1a4001db22e536cacad200@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:First Fridays: Red Hot Vol. 7
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:Feel the heat at our 7th annual Red Hot party with Salsa y Cont
+ rol! Learn to burn your way across the dance floor with salsa lessons and 
+ performances throughout the night. Need a break from the heat? Head up to 
+ our galleries to cool down while viewing our 90 YEARS exhibition.\nhttps:/
+ /www.icaboston.org/events/first-fridays-red-hot/\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://www.icaboston.org/events/first-fridays-red-hot/
+END:VEVENT
+BEGIN:VEVENT
+UID:da3cfd41e4e12d1dc75d1eca22cd63d0fd9ea49b@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:The Lives of Things Exhibition Tour
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:Join a Graduate Student Lecturer for a tour of The Lives of Thi
+ ngs and discover highlights from the ICA’s collection. Together\, you’
+ ll explore select artworks through guided close looking and lively convers
+ ation.\nhttps://www.icaboston.org/events/the-lives-of-things-exhibition-to
+ ur/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.icaboston.org/events/the-lives-of-things-exhibition-tour/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7976c9df736d31cfa463b35353d256009106e25@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ogemdi Ude: MAJOR
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:MAJOR is a dance theater project exploring the physicality\, hi
+ story\, sociopolitics\, and interiority of majorette dance\, a form that o
+ riginated in the American South within Historically Black Colleges and Uni
+ versities in the 1960s. These Black femme teams accompanied by marching ba
+ nds created a movement style that requires master showmanship with allegia
+ nce to count\, undulation\, groove\, and sensual yet strong performativity
+ .\nhttps://www.icaboston.org/events/ogemdi-ude-major/\nFrom Pushpin Boston
+ : https://pushpin.city/
+URL:https://www.icaboston.org/events/ogemdi-ude-major/
+END:VEVENT
+BEGIN:VEVENT
+UID:9ab705af96fb62bcf8be8bee19596fb3653e9b38@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Gallery Talk: Jeffrey De Blois on Jennifer Tee: Wayfinding
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:What is a Tampan? Is that really made of tulip petals? In this 
+ conversation with exhibition curator Jeffrey De Blois\, get curious about 
+ Jennifer Tee: Wayfinding\, a new exhibition featuring the work of Amsterda
+ m-based interdisciplinary artist Jennifer Tee. Learn more about the ideas 
+ of belonging\, transcendence\, and human and non-human relationships to na
+ ture explored in Tee’s material-rich works.\nhttps://www.icaboston.org/e
+ vents/gallery-talk-jeffrey-de-blois-on-jennifer-tee-wayfinding/\nFrom Push
+ pin Boston: https://pushpin.city/
+URL:https://www.icaboston.org/events/gallery-talk-jeffrey-de-blois-on-jenni
+ fer-tee-wayfinding/
+END:VEVENT
+BEGIN:VEVENT
+UID:eaaa567a57cee928b111a274d27a89a2c2d291d9@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Motherhood\, an Artist Lecture by Suzanne Bocanegra Starring Judah 
+ Lang
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:Motherhood is the fifth in a series of pieces that transform th
+ e artist lecture into a personal\, deeply researched\, theatrical event. C
+ ombining personal memoir and cultural history with art historical analysis
+ \, Motherhood explores the ways society values – or undervalues – the 
+ creation\, nurturing and education of children\, and the way social and po
+ litical institutions shape our ideas about the value of motherhood. Presen
+ ted as a slide lecture with actor Judah Lang performing as the artist\, Mo
+ therhood touches on a wide range of topics including foundling homes\, fem
+ inism\, mother and child paintings\, party planning through the ages\, Sus
+ an B. Anthony\, and nuns. And in the words of Bocanegra\, “It will also 
+ be funny.”\nhttps://www.icaboston.org/events/motherhood-an-artist-lectur
+ e-by-suzanne-bocanegra-starring-judah-lang/\nFrom Pushpin Boston: https://
+ pushpin.city/
+URL:https://www.icaboston.org/events/motherhood-an-artist-lecture-by-suzann
+ e-bocanegra-starring-judah-lang/
+END:VEVENT
+BEGIN:VEVENT
+UID:c6a11c52a1b6ab3969a3cd444f88aec38ccb2f62@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Yasuaki Shimizu
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:Musical boundaries are no barrier to Yasuaki Shimizu\, whose fo
+ rty-year career spans an impressively broad range of genres. He is recogni
+ zed for his crossover albums\, film soundtracks\, and high-profile install
+ ations and collaborations. His peerless back catalog reached a wider audie
+ nce following the 2015 reissue of his band Mariah’s 1983 classic Utakata
+  no Hibi\, a masterful hybrid of Japanese folk and pop idioms. Also reissu
+ ed in 2017\, cult favorite Kakashi playfully weaves together minimal dub a
+ nd musique concrète. In 2018 Shimizu took these reissued albums on a six-
+ nation European tour that included the Roskilde Festival\, one of the cont
+ inent’s largest music events.\nhttps://www.icaboston.org/events/yasuaki-
+ shimizu/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.icaboston.org/events/yasuaki-shimizu/
+END:VEVENT
+END:VCALENDAR

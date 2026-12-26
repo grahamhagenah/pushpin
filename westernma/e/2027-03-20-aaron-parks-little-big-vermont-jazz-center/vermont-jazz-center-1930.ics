@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8f6243a65ab1ad9cbcd2b1cb74341298cc29418c@pushpin.city
+DTSTAMP:20270320T000000Z
+DTSTART:20270320T233000Z
+DTEND:20270321T013000Z
+SUMMARY:Aaron Parks Little Big
+LOCATION:Vermont Jazz Center\, 72 Cotton Mill Hill\, Brattleboro\, VT 05301
+DESCRIPTION:https://vtjazz.org/calendar/aaron-parks/
+URL:https://vtjazz.org/calendar/aaron-parks/
+END:VEVENT
+END:VCALENDAR

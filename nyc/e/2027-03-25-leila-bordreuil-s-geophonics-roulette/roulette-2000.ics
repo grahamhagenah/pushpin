@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c398b264fa71256e3a5765f32f9e14d438ad945b@pushpin.city
+DTSTAMP:20270325T000000Z
+DTSTART:20270326T000000Z
+DTEND:20270326T020000Z
+SUMMARY:Leila Bordreuil’s Geophonics
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/leila-bordreuils-geophonics/
+URL:https://roulette.org/event/leila-bordreuils-geophonics/
+END:VEVENT
+END:VCALENDAR

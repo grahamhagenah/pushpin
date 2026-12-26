@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:900212544eb0dec35adc12bd598bbc270cb76162@pushpin.city
+DTSTAMP:20270114T000000Z
+DTSTART:20270114T234500Z
+DTEND:20270115T014500Z
+SUMMARY:Get Carter (1971)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/get-carter-1971
+URL:https://drafthouse.com/boston/show/get-carter-1971
+END:VEVENT
+END:VCALENDAR

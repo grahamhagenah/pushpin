@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:989f2e82e0d292c9e2fa0f487ccde1f5249b4872@pushpin.city
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T230000Z
+DTEND:20261229T010000Z
+SUMMARY:The Shining
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-shining
+URL:https://drafthouse.com/boston/show/the-shining
+END:VEVENT
+END:VCALENDAR

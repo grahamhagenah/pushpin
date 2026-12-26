@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a5d05050ff7fe1dfbd64352e1c392384c640105@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART:20270301T003000Z
+DTEND:20270301T023000Z
+SUMMARY:Gaelic Storm
+LOCATION:Academy of Music\, 274 Main St\, Northampton\, MA 01060
+DESCRIPTION:https://aomtheatre.com/aom_event/gaelic-storm/
+URL:https://aomtheatre.com/aom_event/gaelic-storm/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6f65e752670a1bc6cbee86d53ed96095345cd85@pushpin.city
+DTSTAMP:20270311T000000Z
+DTSTART:20270311T053000Z
+DTEND:20270311T073000Z
+SUMMARY:Gallery Talk: Activation of Moholy-Nagy’s Light Prop for an Elect
+ ric Stage
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:https://harvardartmuseums.org/event/4206
+URL:https://harvardartmuseums.org/event/4206
+END:VEVENT
+END:VCALENDAR

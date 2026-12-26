@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:36735e375e78de43b2e48ba31816d1b8af7c425a@pushpin.city
+DTSTAMP:20270125T000000Z
+DTSTART:20270126T010000Z
+DTEND:20270126T030000Z
+SUMMARY:Mishmash and No Comply Present: Tim and Eric's Billion Dollar Movie
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:https://www.thetriplex.org/movie/tim-and-erics-billion-dollar-m
+ ovie
+URL:https://www.thetriplex.org/movie/tim-and-erics-billion-dollar-movie
+END:VEVENT
+END:VCALENDAR

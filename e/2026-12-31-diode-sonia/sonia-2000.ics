@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:334ee8bd1c177554ca81e0f551e7c839e9da059e@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+SUMMARY:Diode
+LOCATION:Sonia\, 10 Brookline St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/diode-sonia-tickets/14429194?pl
+ =mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/diode-sonia-tickets/14429194?pl=mideast
+ club&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

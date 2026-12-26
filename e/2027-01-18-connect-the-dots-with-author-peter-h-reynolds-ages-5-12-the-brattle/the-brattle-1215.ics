@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3eadf0c0f320a523648625e55688315541b0ea2d@pushpin.city
+DTSTAMP:20270118T000000Z
+DTSTART:20270118T171500Z
+DTEND:20270118T191500Z
+SUMMARY:Connect “The Dots” with Author Peter H. Reynolds (Ages 5-12+)
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/special_events/connect-the-dots-with-au
+ thor-peter-h-reynolds-ages-5-12/
+URL:https://brattlefilm.org/special_events/connect-the-dots-with-author-pet
+ er-h-reynolds-ages-5-12/
+END:VEVENT
+END:VCALENDAR

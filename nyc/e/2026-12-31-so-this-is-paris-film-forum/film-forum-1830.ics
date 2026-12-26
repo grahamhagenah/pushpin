@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bdd3a962947cb73cfdef6dd9bb80dc339554e619@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T233000Z
+DTEND:20270101T013000Z
+SUMMARY:So This Is Paris
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/so-this-is-paris-silent-lubitsch
+URL:https://filmforum.org/film/so-this-is-paris-silent-lubitsch
+END:VEVENT
+END:VCALENDAR

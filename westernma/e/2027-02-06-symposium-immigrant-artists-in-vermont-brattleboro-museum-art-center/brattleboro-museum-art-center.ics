@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e4d839a7532d54a646dcefcd6fe02f5c4f63052@pushpin.city
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Symposium: Immigrant Artists in Vermont
+LOCATION:Brattleboro Museum & Art Center\, 10 Vernon St\, Brattleboro\, VT 
+ 05301
+DESCRIPTION:https://www.brattleboromuseum.org/event/symposium-immigrant-art
+ ists-in-vermont/
+URL:https://www.brattleboromuseum.org/event/symposium-immigrant-artists-in-
+ vermont/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6980183521374e02ef68009e3bac2a84038f5ed1@pushpin.city
+DTSTAMP:20270303T000000Z
+DTSTART:20270304T011500Z
+DTEND:20270304T031500Z
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/gill-aharon-trio-2027
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027
+END:VEVENT
+END:VCALENDAR

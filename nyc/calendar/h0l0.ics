@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · H0L0
+X-WR-CALDESC:What’s coming up at H0L0\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:e2a0deac32e305d8c111438f52be0daeb4eeb5a6@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+SUMMARY:ReSolute New Year's Eve and Day Extravaganza
+LOCATION:H0L0\, 1090 Wyckoff Ave\, Ridgewood\, NY 11385
+DESCRIPTION:https://dice.fm/event/6b04898719da47000157fc52\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b04898719da47000157fc52
+END:VEVENT
+BEGIN:VEVENT
+UID:14fce5b2891a6846ada062a8f5574417773d7a9f@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270117T030000Z
+DTEND:20270117T050000Z
+SUMMARY:Kein Klub: 1morning\, Kasra V\, Lovie ++
+LOCATION:H0L0\, 1090 Wyckoff Ave\, Ridgewood\, NY 11385
+DESCRIPTION:https://dice.fm/event/6b1af2b8296fdc0001c00d41\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1af2b8296fdc0001c00d41
+END:VEVENT
+BEGIN:VEVENT
+UID:615f9fa2526537c1cea75f896df1514d0444a3e0@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270213T030000Z
+DTEND:20270213T050000Z
+SUMMARY:Sights & Sounds: Dam Swindle DJ-Kicks Showcase
+LOCATION:H0L0\, 1090 Wyckoff Ave\, Ridgewood\, NY 11385
+DESCRIPTION:https://dice.fm/event/6b23068f1ef9260001eedcb3\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b23068f1ef9260001eedcb3
+END:VEVENT
+BEGIN:VEVENT
+UID:207c306ddea1279310e14a991bcdeab7662d2d81@pushpin.city
+DTSTAMP:20261226T120043Z
+DTSTART:20270221T030000Z
+DTEND:20270221T050000Z
+SUMMARY:Elsewhere x H0L0: Jacques Greene @ H0L0
+LOCATION:H0L0\, 1090 Wyckoff Ave\, Ridgewood\, NY 11385
+DESCRIPTION:https://dice.fm/event/6ae8ff1bc8929c000128c237\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ae8ff1bc8929c000128c237
+END:VEVENT
+END:VCALENDAR

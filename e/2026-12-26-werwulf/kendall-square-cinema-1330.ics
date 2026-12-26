@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:033b09386906821c2841e453ddfbc2bbbeccf866@pushpin.city
+DTSTAMP:20261226T000000Z
+DTSTART:20261226T183000Z
+DTEND:20261226T203000Z
+SUMMARY:Werwulf
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/2af17d9b-
+ d765-50aa-a70b-e400a0819464
+URL:https://booking.landmarktheatres.com/launch/ticketing/2af17d9b-d765-50a
+ a-a70b-e400a0819464
+END:VEVENT
+END:VCALENDAR

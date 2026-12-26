@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7c04241ef2c1a220fd806bc6155d9831124899ab@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T045500Z
+DTEND:20270116T065500Z
+SUMMARY:Fade to Black
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/fade-to-black/
+URL:https://nitehawkcinema.com/williamsburg/movies/fade-to-black/
+END:VEVENT
+END:VCALENDAR

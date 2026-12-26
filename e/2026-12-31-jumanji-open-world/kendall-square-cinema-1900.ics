@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e89c318d3d34700924bbee7c89c82fbaee195b5@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20270101T000000Z
+DTEND:20270101T020000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/a5018a62-
+ 516e-5430-910a-208cb4426903
+URL:https://booking.landmarktheatres.com/launch/ticketing/a5018a62-516e-543
+ 0-910a-208cb4426903
+END:VEVENT
+END:VCALENDAR

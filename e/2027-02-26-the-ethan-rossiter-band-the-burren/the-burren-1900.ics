@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca60d16a9bb42c4059a5206e06cb181656ad6114@pushpin.city
+DTSTAMP:20270226T000000Z
+DTSTART:20270227T000000Z
+DTEND:20270227T020000Z
+SUMMARY:The Ethan Rossiter Band
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=674
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=674
+END:VEVENT
+END:VCALENDAR

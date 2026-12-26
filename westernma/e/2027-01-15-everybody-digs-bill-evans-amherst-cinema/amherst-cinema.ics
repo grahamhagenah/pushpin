@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f30c8b421b5a839b0b59221dbbc15ee9fef8dd72@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Everybody Digs Bill Evans
+LOCATION:Amherst Cinema\, 28 Amity St\, Amherst\, MA 01002
+DESCRIPTION:https://amherstcinema.org/films-and-events/everybody-digs-bill-
+ evans
+URL:https://amherstcinema.org/films-and-events/everybody-digs-bill-evans
+END:VEVENT
+END:VCALENDAR

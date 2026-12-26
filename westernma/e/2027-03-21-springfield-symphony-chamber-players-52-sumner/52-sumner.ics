@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c3934c1b6a2a933a4fafb701a8ffabd29109bcd8@pushpin.city
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Springfield Symphony Chamber Players
+LOCATION:52 Sumner\, 52 Sumner Ave\, Springfield\, MA 01108
+DESCRIPTION:https://52sumner.com/events-and-tickets/
+URL:https://52sumner.com/events-and-tickets/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03877d8c2c197fcb1144f57f0b451f0bda9972c1@pushpin.city
+DTSTAMP:20270111T000000Z
+DTSTART:20270112T023000Z
+DTEND:20270112T043000Z
+SUMMARY:Freeway
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/freeway-vsg/
+URL:https://nitehawkcinema.com/williamsburg/movies/freeway-vsg/
+END:VEVENT
+END:VCALENDAR

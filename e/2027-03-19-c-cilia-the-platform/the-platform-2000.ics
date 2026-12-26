@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:74908a81ed1aaa70f3df08b9fa3c6aacbf8223a3@pushpin.city
+DTSTAMP:20270319T000000Z
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+SUMMARY:Cécilia
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/cecilia/
+URL:https://www.theplatformkendall.org/productions/cecilia/
+END:VEVENT
+END:VCALENDAR

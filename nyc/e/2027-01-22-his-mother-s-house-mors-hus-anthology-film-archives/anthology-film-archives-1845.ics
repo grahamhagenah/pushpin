@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a2c373c8283823dac0a065bc8382a74a9fbe99b9@pushpin.city
+DTSTAMP:20270122T000000Z
+DTSTART:20270122T234500Z
+DTEND:20270123T014500Z
+SUMMARY:His Mother’s House / Mors Hus
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62549
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62549
+END:VEVENT
+END:VCALENDAR

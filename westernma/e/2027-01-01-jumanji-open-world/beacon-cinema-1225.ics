@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42c6e9ea72ab3190cae6b03a04a5c61960e63a05@pushpin.city
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T172500Z
+DTEND:20270101T192500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/jumanji:-open-world/HO0000
+ 1817
+URL:https://www.phoenixmovies.net/movies/jumanji:-open-world/HO00001817
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca0d0ac03eb5a1ec9b1c6b32a73796670e13e306@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270125T010000Z
+DTEND:20270125T030000Z
+SUMMARY:Observando El Cielo + Berlin – From Dawn to Dusk
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62489
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62489
+END:VEVENT
+END:VCALENDAR

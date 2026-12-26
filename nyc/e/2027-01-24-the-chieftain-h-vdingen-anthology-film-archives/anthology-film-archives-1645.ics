@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b47d88d3240b1fd2e3d6061998ec4d7fb7d94bd9@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T214500Z
+DTEND:20270124T234500Z
+SUMMARY:The Chieftain / Høvdingen
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62561
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62561
+END:VEVENT
+END:VCALENDAR

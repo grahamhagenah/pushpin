@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:74b122a761b85d2ec50c388a701ed63e33e67362@pushpin.city
+DTSTAMP:20270119T000000Z
+DTSTART:20270120T001500Z
+DTEND:20270120T021500Z
+SUMMARY:Trespass (1992)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/trespass
+URL:https://drafthouse.com/boston/show/trespass
+END:VEVENT
+END:VCALENDAR

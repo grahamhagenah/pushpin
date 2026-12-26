@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c472d93c14be1b6bff9a5bd01f6a90992e44c1e3@pushpin.city
+DTSTAMP:20270211T000000Z
+DTSTART:20270212T003000Z
+DTEND:20270212T023000Z
+SUMMARY:Global Music Series: Rumbo Tumba
+LOCATION:The Foundry\, 2 Harris St\, West Stockbridge\, MA 01266
+DESCRIPTION:https://thefoundryws.com/event/global-music-series-rumbo-tumba/
+URL:https://thefoundryws.com/event/global-music-series-rumbo-tumba/
+END:VEVENT
+END:VCALENDAR

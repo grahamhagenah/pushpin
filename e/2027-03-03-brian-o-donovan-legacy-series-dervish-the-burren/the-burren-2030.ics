@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c17fc5e9876cd943d6edf1ed014c61ab8219e47b@pushpin.city
+DTSTAMP:20270303T000000Z
+DTSTART:20270304T013000Z
+DTEND:20270304T033000Z
+SUMMARY:Brian O'Donovan Legacy Series: Dervish
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=994
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=994
+END:VEVENT
+END:VCALENDAR

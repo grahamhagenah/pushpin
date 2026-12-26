@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39d1abe1d928eb354eb9a5d9a77fa1ebe6dfc4cd@pushpin.city
+DTSTAMP:20261231T000000Z
+DTSTART:20261231T163000Z
+DTEND:20261231T183000Z
+SUMMARY:La Gradiva
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/la-gradiva/
+URL:https://www.ifccenter.com/films/la-gradiva/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8c58a39cfed92e4719147ddf9dd37a0c4640ce9@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:Singin' in the Rain
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/singin-in-the-ra
+ in/
+URL:https://nitehawkcinema.com/prospectpark/movies/singin-in-the-rain/
+END:VEVENT
+END:VCALENDAR
