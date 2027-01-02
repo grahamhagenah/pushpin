@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:55c36b5e7d5bf91d4f3abd13581a5663fa6ec6d3@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270105T042000Z
+DTEND:20270105T062000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/avengers:-doomsday/HO00001
+ 744
+URL:https://www.phoenixmovies.net/movies/avengers:-doomsday/HO00001744
+END:VEVENT
+END:VCALENDAR

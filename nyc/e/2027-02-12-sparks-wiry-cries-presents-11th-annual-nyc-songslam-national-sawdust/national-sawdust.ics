@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95f68ddba1d76519f43e8f132b02da716253f53a@pushpin.city
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Sparks & Wiry Cries presents: 11th Annual NYC songSLAM
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/sparks-wiry-cries-present
+ s-11th-annual-nyc-songslam
+URL:https://www.nationalsawdust.org/event/sparks-wiry-cries-presents-11th-a
+ nnual-nyc-songslam
+END:VEVENT
+END:VCALENDAR

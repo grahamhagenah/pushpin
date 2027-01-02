@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:df18405e2078c5876f3f162a89c5630e979299d4@pushpin.city
+DTSTAMP:20270128T000000Z
+DTSTART:20270129T021500Z
+DTEND:20270129T041500Z
+SUMMARY:Dead on: Relentless II
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/dead-on-relentle
+ ss-ii/
+URL:https://nitehawkcinema.com/prospectpark/movies/dead-on-relentless-ii/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:04dc3438c3e576f379120f30b20b580ae45250ea@pushpin.city
+DTSTAMP:20270128T000000Z
+DTSTART:20270129T000000Z
+DTEND:20270129T020000Z
+SUMMARY:Cameron Winter at Carnegie Hall
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/cameron-winter-at-carnegie-h
+ all
+URL:https://drafthouse.com/boston/show/cameron-winter-at-carnegie-hall
+END:VEVENT
+END:VCALENDAR

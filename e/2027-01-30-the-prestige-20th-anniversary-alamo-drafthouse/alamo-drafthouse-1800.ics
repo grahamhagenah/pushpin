@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8f980c38271940e28dc7a41b51f7b9b642258c74@pushpin.city
+DTSTAMP:20270130T000000Z
+DTSTART:20270130T230000Z
+DTEND:20270131T010000Z
+SUMMARY:The Prestige: 20th Anniversary
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-prestige-20th-anniversar
+ y
+URL:https://drafthouse.com/boston/show/the-prestige-20th-anniversary
+END:VEVENT
+END:VCALENDAR

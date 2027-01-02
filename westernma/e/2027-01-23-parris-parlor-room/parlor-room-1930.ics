@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed4b7eb331c3a2dcc5b885c95977092528028d9a@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270124T003000Z
+DTEND:20270124T023000Z
+SUMMARY:PARRIS
+LOCATION:Parlor Room\, 32 Masonic St\, Northampton\, MA 01060
+DESCRIPTION:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a
+ 0SV500000DNGPZMA5
+URL:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a0SV50000
+ 0DNGPZMA5
+END:VEVENT
+END:VCALENDAR

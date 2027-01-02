@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e1f49f594f24eeec7646e4d04a593ac6c30718b@pushpin.city
+DTSTAMP:20270206T000000Z
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+SUMMARY:Western Mass Hip-Hop Showcase
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:https://sheatheater.org/d/23352/442-Records-Presents-Western-Ma
+ ss-Hip-Hop-Showcase
+URL:https://sheatheater.org/d/23352/442-Records-Presents-Western-Mass-Hip-H
+ op-Showcase
+END:VEVENT
+END:VCALENDAR

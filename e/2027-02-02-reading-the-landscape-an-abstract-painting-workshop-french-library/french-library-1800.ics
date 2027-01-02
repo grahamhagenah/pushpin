@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5348c749bd8856afaade014ee5ec24fa6edc41a@pushpin.city
+DTSTAMP:20270202T000000Z
+DTSTART:20270202T230000Z
+DTEND:20270203T010000Z
+SUMMARY:Reading the Landscape: An Abstract Painting Workshop
+LOCATION:French Library\, 53 Marlborough St\, Boston\, MA 02116
+DESCRIPTION:https://frenchlibrary.org/events/abstract-landscape-painting-wo
+ rkshop-with-marie-ganne-french-february-2027/
+URL:https://frenchlibrary.org/events/abstract-landscape-painting-workshop-w
+ ith-marie-ganne-french-february-2027/
+END:VEVENT
+END:VCALENDAR

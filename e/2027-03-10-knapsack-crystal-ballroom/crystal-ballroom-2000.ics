@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:493eaeaeb05cf8d75158978ccff449ceec1d12cb@pushpin.city
+DTSTAMP:20270310T000000Z
+DTSTART:20270311T010000Z
+DTEND:20270311T030000Z
+SUMMARY:Knapsack
+LOCATION:Crystal Ballroom\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.ticketmaster.com/knapsack-somerville-massachusetts-
+ 03-10-2027/event/0100656210227BE3
+URL:https://www.ticketmaster.com/knapsack-somerville-massachusetts-03-10-20
+ 27/event/0100656210227BE3
+END:VEVENT
+END:VCALENDAR

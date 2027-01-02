@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4312baa20d0fec2fa26f95b9998bcf17703b41e3@pushpin.city
+DTSTAMP:20270320T000000Z
+DTSTART:20270320T233000Z
+DTEND:20270321T013000Z
+SUMMARY:Disco Divas
+LOCATION:Symphony Hall Springfield\, 34 Court St\, Springfield\, MA 01103
+DESCRIPTION:https://www.symphonyhallspringfield.com/events/detail/disco-div
+ as
+URL:https://www.symphonyhallspringfield.com/events/detail/disco-divas
+END:VEVENT
+END:VCALENDAR

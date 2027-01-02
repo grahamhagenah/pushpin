@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5e1c77f826b8a90ab013cf1f0fef93735eb432da@pushpin.city
+DTSTAMP:20270302T000000Z
+DTSTART:20270303T000000Z
+DTEND:20270303T020000Z
+SUMMARY:Earth to Eve
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://therockwell.org/calendar/earth-to-eve/
+URL:https://therockwell.org/calendar/earth-to-eve/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef4b53c25ed79c0b182a57e12598542feeea1b38@pushpin.city
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T213000Z
+DTEND:20270106T233000Z
+SUMMARY:Club Kid
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/club-kid
+URL:https://www.imagescinema.org/movie/club-kid
+END:VEVENT
+END:VCALENDAR

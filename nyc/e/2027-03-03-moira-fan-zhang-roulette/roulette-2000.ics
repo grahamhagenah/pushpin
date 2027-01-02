@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fdd530b9c4b24f0d0a75d6e85e7c1274b193f0b7@pushpin.city
+DTSTAMP:20270303T000000Z
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+SUMMARY:Moira (Fan) Zhang
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/moira-fan-zhang/
+URL:https://roulette.org/event/moira-fan-zhang/
+END:VEVENT
+END:VCALENDAR

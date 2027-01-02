@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:126de223e10a58d77fcdc0fdf408fb9d93cf9130@pushpin.city
+DTSTAMP:20270111T000000Z
+DTSTART:20270111T223000Z
+DTEND:20270112T003000Z
+SUMMARY:CRLS Jazz Workshop
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/1/11/crls-jazz-workshop
+URL:https://www.lilypadinman.com/home/2027/1/11/crls-jazz-workshop
+END:VEVENT
+END:VCALENDAR

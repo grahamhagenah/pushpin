@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:09b1dc7a0f12f5903fbd2b562d3c5eddfe9d609e@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T234500Z
+DTEND:20270109T014500Z
+SUMMARY:Artificial
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/artificial
+URL:https://coolidge.org/films/artificial
+END:VEVENT
+END:VCALENDAR

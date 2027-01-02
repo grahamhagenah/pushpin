@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d8398effca0bdeb6696e060015e5da73b0ba52c@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T161500Z
+DTEND:20270104T181500Z
+SUMMARY:Maddie's Secret
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/maddies-secret/
+URL:https://www.ifccenter.com/films/maddies-secret/
+END:VEVENT
+END:VCALENDAR

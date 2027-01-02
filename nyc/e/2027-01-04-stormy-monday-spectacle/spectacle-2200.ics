@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5a1feb662dde3d2a14c8205ec2493462196b91a@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270105T030000Z
+DTEND:20270105T050000Z
+SUMMARY:Stormy Monday
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#stormy
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#stormy
+END:VEVENT
+END:VCALENDAR

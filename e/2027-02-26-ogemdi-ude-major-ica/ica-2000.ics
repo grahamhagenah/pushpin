@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:04f57c037b3d8e6b56d9235fc1a3e0e3f5734ded@pushpin.city
+DTSTAMP:20270226T000000Z
+DTSTART:20270227T010000Z
+DTEND:20270227T030000Z
+SUMMARY:Ogemdi Ude: MAJOR
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:https://www.icaboston.org/events/ogemdi-ude-major/
+URL:https://www.icaboston.org/events/ogemdi-ude-major/
+END:VEVENT
+END:VCALENDAR

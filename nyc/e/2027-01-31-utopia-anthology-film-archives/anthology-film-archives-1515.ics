@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6a0c8ee31c969cd822178d40acc7c30f049a0c53@pushpin.city
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T201500Z
+DTEND:20270131T221500Z
+SUMMARY:Utopia
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62594
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62594
+END:VEVENT
+END:VCALENDAR

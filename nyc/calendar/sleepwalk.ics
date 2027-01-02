@@ -1,0 +1,344 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Sleepwalk
+X-WR-CALDESC:What’s coming up at Sleepwalk\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ec9c5bc32a96cbb2f1cbb67410e2dcc96b1e8d3e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T033000Z
+DTEND:20270103T053000Z
+SUMMARY:Wil Milton: Open to Close Set
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b219cbad81c4e0001705d0d\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b219cbad81c4e0001705d0d
+END:VEVENT
+BEGIN:VEVENT
+UID:9159b6faa92fb0e62fee314216bbe61d154f6cec@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T000000Z
+DTEND:20270104T020000Z
+SUMMARY:Bad Cough\, dustmen\, Ryanrooney
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b2095cfd18f6b000148ccee\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b2095cfd18f6b000148ccee
+END:VEVENT
+BEGIN:VEVENT
+UID:4d8af35dd00f14c1a62a207d955242c32d3c93a5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T000000Z
+DTEND:20270106T020000Z
+SUMMARY:Pigeon / Transrectifier / Gian Perez
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b0de2c17bf22d0001dcf13a\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0de2c17bf22d0001dcf13a
+END:VEVENT
+BEGIN:VEVENT
+UID:145f45e3e2cc6c3c7fbde9535e28a2805d8fc6b9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T230000Z
+DTEND:20270107T010000Z
+SUMMARY:Date Nite: Vinyl Happy Hour
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b36d1c7d92bd10001a5c957\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b36d1c7d92bd10001a5c957
+END:VEVENT
+BEGIN:VEVENT
+UID:c1a3c5c0cd92adc5f295e882fcc525b93aa1b9f2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+SUMMARY:SAM ZALTA / FLAGRANT II / KITBA
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b175504bd3fba0001f4d02c\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b175504bd3fba0001f4d02c
+END:VEVENT
+BEGIN:VEVENT
+UID:55789f5079375e813c437bdaa8c4a47edc103873@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+SUMMARY:After April w./ Fuzzmonkey
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6aea2ae72c05400001269026\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6aea2ae72c05400001269026
+END:VEVENT
+BEGIN:VEVENT
+UID:6b8f12ad595ddae0ab8ba4f6ff679814709bb00a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Son of Jacob "THE ALBUM" Release Show w/ American Seraphim\, Peacef
+ ul Faces
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6ad294df849ebe00017c9178\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ad294df849ebe00017c9178
+END:VEVENT
+BEGIN:VEVENT
+UID:e2deeb38a213e8f063a51ca3c25de56657660cf0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T000000Z
+DTEND:20270112T020000Z
+SUMMARY:Trash Twin\, Systems Nominal\, Sinker
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b26e4ce2f25270001c8a420\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b26e4ce2f25270001c8a420
+END:VEVENT
+BEGIN:VEVENT
+UID:38f16697f521a1971736974a70a96ef975ba7785@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:Nate Rappaport (Album Release) + Jon Madof\, Ariell Bitton\, Anton 
+ Ponomarev + Tim Dahl
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b32d4a54330d30001acf4b0\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b32d4a54330d30001acf4b0
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d5aee4d7763642778aa20bede374b55f047269@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T230000Z
+DTEND:20270114T010000Z
+SUMMARY:Date Nite: Vinyl Happy Hour
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b36d303d92bd10001aadd43\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b36d303d92bd10001aadd43
+END:VEVENT
+BEGIN:VEVENT
+UID:78bf8611fce21816f688918ea8a554d46511a7ba@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T000000Z
+DTEND:20270114T020000Z
+SUMMARY:ANGELICA GIANNA / DEOSA / DEEP SKY OBJECTS
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b1755e6c75247000187d99a\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1755e6c75247000187d99a
+END:VEVENT
+BEGIN:VEVENT
+UID:c99ace25ed899e13e8df2a7aef85775d996f5f4a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T000000Z
+DTEND:20270115T020000Z
+SUMMARY:Cohort B / Iquan / Dinos
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b049f5e2faee50001bd38e0\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b049f5e2faee50001bd38e0
+END:VEVENT
+BEGIN:VEVENT
+UID:22cfe85a8995f4c83c6dc3a9a8e8b60ca4ec43dc@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Shofi (Album Release) / Nebulous Quartet / Jana Djenne
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b1759c059ed1300015f94c8\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1759c059ed1300015f94c8
+END:VEVENT
+BEGIN:VEVENT
+UID:e48553ed060534827a682db391418389c7e19833@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T033000Z
+DTEND:20270116T053000Z
+SUMMARY:LAST CHANCE DANCERS: THE VELVET ROPE - A Tribute to Janet Jackson
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b26e7fd2e8e9f0001ce307b\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b26e7fd2e8e9f0001ce307b
+END:VEVENT
+BEGIN:VEVENT
+UID:31dd705c85b0cf3f33f7315e1fbd6192cbaf4f69@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:New York Latin Indie: Brandon Margary / Faustino / Sonidochichadeli
+ co
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b26e2324bc6d200014deff7\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b26e2324bc6d200014deff7
+END:VEVENT
+BEGIN:VEVENT
+UID:73540f189393a051668f435b9799c17ba3435c99@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T033000Z
+DTEND:20270117T053000Z
+SUMMARY:NEVERENDER
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b04afd219da47000120bee2\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b04afd219da47000120bee2
+END:VEVENT
+BEGIN:VEVENT
+UID:cffefc2f78b2c377faa125721d35ccf052a43ed3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270119T000000Z
+DTEND:20270119T020000Z
+SUMMARY:Webb Crawford & Zosha Warpeha\, Dave Scanlon\, Worldwide Seagull
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b26fb5998cc490001a41af2\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b26fb5998cc490001a41af2
+END:VEVENT
+BEGIN:VEVENT
+UID:8ebba973593a5960e9764793f3cd73cdd1f73d70@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270120T230000Z
+DTEND:20270121T010000Z
+SUMMARY:Date Nite: Vinyl Happy Hour
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b36d4069189f7000118c562\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b36d4069189f7000118c562
+END:VEVENT
+BEGIN:VEVENT
+UID:7fdc61a1fada65db495a8a34076de88976e3a06d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+SUMMARY:Virginia In Good Company
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b1c3495c2e1ac0001a4664c\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1c3495c2e1ac0001a4664c
+END:VEVENT
+BEGIN:VEVENT
+UID:ed7df19296789ce3c4be9014a20b84d92945109e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T033000Z
+DTEND:20270123T053000Z
+SUMMARY:MIRROR WORSHIP
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b0de0cd6b57f0000179ec61\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0de0cd6b57f0000179ec61
+END:VEVENT
+BEGIN:VEVENT
+UID:d3bbe7a4457381ae49147d42d93b8612e4f68082@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270126T000000Z
+DTEND:20270126T020000Z
+SUMMARY:DORIS\, Sautéed Grabba\, Busboy
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b32d56766a7dd0001e00bef\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b32d56766a7dd0001e00bef
+END:VEVENT
+BEGIN:VEVENT
+UID:09bbb33d92f7380a9b2227ad4abedd5a4c482297@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270127T230000Z
+DTEND:20270128T010000Z
+SUMMARY:Date Nite: Vinyl Happy Hour
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b36db1b7c55440001127616\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b36db1b7c55440001127616
+END:VEVENT
+BEGIN:VEVENT
+UID:f7a81013ba31a448ca1b7f420c01413394f9561f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270128T000000Z
+DTEND:20270128T020000Z
+SUMMARY:Ty McHugh\, Michael Klics\, Amelia Bathke
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b32d68e165ff5000194d74a\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b32d68e165ff5000194d74a
+END:VEVENT
+BEGIN:VEVENT
+UID:4b84b4bb4aae76d180648f907b03356ff0e8a8d4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270131T000000Z
+DTEND:20270131T020000Z
+SUMMARY:HANK & CUPCAKES with TAMAR EISENMAN & JOSEPH KING
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b1afdb72e67ce0001eefdc2\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1afdb72e67ce0001eefdc2
+END:VEVENT
+BEGIN:VEVENT
+UID:2c803bef942675df1a1d41fbf388f2a043f42901@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270201T000000Z
+DTEND:20270201T020000Z
+SUMMARY:Wandering Years (duo)\, John Galm (of Snowing)\,  Aaberg
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b32d8004330d30001e36869\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b32d8004330d30001e36869
+END:VEVENT
+BEGIN:VEVENT
+UID:013438ead133ba778241a0961fd3660707ced27b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270203T230000Z
+DTEND:20270204T010000Z
+SUMMARY:Date Nite: Vinyl Happy Hour
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b36dce53ebd3a00016d390f\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b36dce53ebd3a00016d390f
+END:VEVENT
+BEGIN:VEVENT
+UID:72e9add4ed41e9f8c9ed58b724d27a12b40db062@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+SUMMARY:Mic Murphy\, The Late Crown\, 12090 A.D.
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b32d8ee66a7dd0001fe6810\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b32d8ee66a7dd0001fe6810
+END:VEVENT
+BEGIN:VEVENT
+UID:dc003feea524a7e0a6913921cd8ecbcec7449d2d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270206T000000Z
+DTEND:20270206T020000Z
+SUMMARY:The Meeks / CityBob / Skunk Parkley
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b26e6d34bc6d20001c66b4f\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b26e6d34bc6d20001c66b4f
+END:VEVENT
+BEGIN:VEVENT
+UID:3d7b9333187ab8e124340b1a7285a687face88dc@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270208T000000Z
+DTEND:20270208T020000Z
+SUMMARY:Jacob Shipley\, Assigned At Birth\, Sam Cronin
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6af2514ecc47980001e0a36e\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af2514ecc47980001e0a36e
+END:VEVENT
+BEGIN:VEVENT
+UID:4dadd78144f64a72b5b795e8593b1e9646afc104@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270210T230000Z
+DTEND:20270211T010000Z
+SUMMARY:Date Nite: Vinyl Happy Hour
+LOCATION:Sleepwalk\, 251 Bushwick Ave\, Brooklyn\, NY 11206
+DESCRIPTION:https://dice.fm/event/6b36ded43c4a010001da2f72\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b36ded43c4a010001da2f72
+END:VEVENT
+END:VCALENDAR

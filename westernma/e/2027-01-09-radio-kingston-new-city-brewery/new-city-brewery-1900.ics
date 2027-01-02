@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:233d73d4de8ce4fe75ef81c93f11cece32588e45@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Radio Kingston
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/radio-kingston
+URL:https://www.newcitybrewery.com/events-1/radio-kingston
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:73ae6780f1576c902763a0698237e7f7d817890e@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270124T003000Z
+DTEND:20270124T023000Z
+SUMMARY:Shea Presents:King Saison in the Shea's Lounge
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:https://sheatheater.org/d/23350/Shea-PresentsKing-Saison-in-the
+ -Sheas-Lounge
+URL:https://sheatheater.org/d/23350/Shea-PresentsKing-Saison-in-the-Sheas-L
+ ounge
+END:VEVENT
+END:VCALENDAR

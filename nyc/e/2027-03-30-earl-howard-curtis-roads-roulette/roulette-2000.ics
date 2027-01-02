@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c53a764bbf7728991d3d5b7385f5c06d53828ad7@pushpin.city
+DTSTAMP:20270330T000000Z
+DTSTART:20270331T000000Z
+DTEND:20270331T020000Z
+SUMMARY:Earl Howard // Curtis Roads
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/curtis-roads-earl-howard-new-electro
+ nic-music/
+URL:https://roulette.org/event/curtis-roads-earl-howard-new-electronic-musi
+ c/
+END:VEVENT
+END:VCALENDAR

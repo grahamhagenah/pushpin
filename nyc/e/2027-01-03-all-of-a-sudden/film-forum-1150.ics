@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b304dfc8b46ab698c02d658338c5fcd6eafdc660@pushpin.city
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T165000Z
+DTEND:20270103T185000Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/all-of-a-sudden
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+END:VCALENDAR

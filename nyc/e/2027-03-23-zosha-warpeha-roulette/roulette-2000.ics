@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f7268638f5fe7ab53b92b1bc6776eaefe6adde64@pushpin.city
+DTSTAMP:20270323T000000Z
+DTSTART:20270324T000000Z
+DTEND:20270324T020000Z
+SUMMARY:Zosha Warpeha
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/zosha-warpeha/
+URL:https://roulette.org/event/zosha-warpeha/
+END:VEVENT
+END:VCALENDAR

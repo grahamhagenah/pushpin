@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e6dcdc5d4fca6a0614f65eafc969f56f06693d2@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T030000Z
+DTEND:20270103T050000Z
+SUMMARY:Disco Fatale
+LOCATION:Middle East\, 472 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://www.ticketweb.com/event/disco-fatale-middle-east-zuzu-t
+ ickets/15138483?pl=mideastclub&REFID=clientsitewp
+URL:https://www.ticketweb.com/event/disco-fatale-middle-east-zuzu-tickets/1
+ 5138483?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

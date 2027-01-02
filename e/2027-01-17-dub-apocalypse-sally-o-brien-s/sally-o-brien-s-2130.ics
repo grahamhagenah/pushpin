@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c27f01c0a379039caf2a3b93e60dd6d904ec36c2@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270118T023000Z
+DTEND:20270118T043000Z
+SUMMARY:Dub Apocalypse
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:307b05a17592cc0ea3102edc6e5266f6433f00ef@pushpin.city
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T224500Z
+DTEND:20270201T004500Z
+SUMMARY:Betrayal / Løperjenten
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62559
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62559
+END:VEVENT
+END:VCALENDAR

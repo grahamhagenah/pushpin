@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f64707ef1ef7dd5a717466dae811d0cc1cd1c842@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270118T000000Z
+DTEND:20270118T020000Z
+SUMMARY:Funkrust Brass Band\, Conical Cacophony\, and Brassica and the Wild
+  Sprouts
+LOCATION:Purgatory\, 675 Central Ave\, Brooklyn\, NY 11207
+DESCRIPTION:https://dice.fm/event/6b0df4bc7bf22d00014349df
+URL:https://dice.fm/event/6b0df4bc7bf22d00014349df
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9ccaae6669f75347f4ede4847c91ccf9addfc2ef@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T234500Z
+DTEND:20270105T014500Z
+SUMMARY:The Debut
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/the-debut/
+URL:https://nitehawkcinema.com/prospectpark/movies/the-debut/
+END:VEVENT
+END:VCALENDAR

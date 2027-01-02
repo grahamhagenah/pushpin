@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a90516f280e5ec5b84ed2a66fbdeb89a21fcd3d0@pushpin.city
+DTSTAMP:20270107T000000Z
+DTSTART:20270108T015500Z
+DTEND:20270108T035500Z
+SUMMARY:Artificial
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/artificial/HO00001831
+URL:https://www.phoenixmovies.net/movies/artificial/HO00001831
+END:VEVENT
+END:VCALENDAR

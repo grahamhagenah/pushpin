@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e57d9243913f89329f75ca1f2d233700e1119762@pushpin.city
+DTSTAMP:20270106T000000Z
+DTSTART:20270107T003000Z
+DTEND:20270107T023000Z
+SUMMARY:Skye’s Queer Curiosities -Out Of Chaos
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:https://marigold.org/skyes-queer-curiosities-out-of-chaos/
+URL:https://marigold.org/skyes-queer-curiosities-out-of-chaos/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:36d2db3b7a796533c6deba66723cac63b0089f12@pushpin.city
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T234500Z
+DTEND:20270201T014500Z
+SUMMARY:Celluloid Confidential
+LOCATION:Capitol Theatre\, 204 Massachusetts Ave\, Arlington\, MA 02474
+DESCRIPTION:https://www.capitoltheatreusa.com/movie/celluloid-confidential/
+URL:https://www.capitoltheatreusa.com/movie/celluloid-confidential/
+END:VEVENT
+END:VCALENDAR

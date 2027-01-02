@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5695c4329fd5b3ff70882b6396aec96ae12ad4d@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270105T023000Z
+DTEND:20270105T043000Z
+SUMMARY:Werwulf
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+URL:https://nitehawkcinema.com/williamsburg/movies/werwulf/
+END:VEVENT
+END:VCALENDAR

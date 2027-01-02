@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cdf4129f4f544c9761445177323522cc9d5ed43a@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T201500Z
+DTEND:20270105T221500Z
+SUMMARY:Jumanji: Open World
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/jumanji-open-world
+URL:https://www.westnewtoncinema.com/movie/jumanji-open-world
+END:VEVENT
+END:VCALENDAR

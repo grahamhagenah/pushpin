@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1c01d3a3691cab1eab0ad02b74aa6fddd3fd636d@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T030000Z
+DTEND:20270116T050000Z
+SUMMARY:Children of Blood and Bone
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/children-of-blood-and-bone
+ /HO00001830
+URL:https://www.phoenixmovies.net/movies/children-of-blood-and-bone/HO00001
+ 830
+END:VEVENT
+END:VCALENDAR

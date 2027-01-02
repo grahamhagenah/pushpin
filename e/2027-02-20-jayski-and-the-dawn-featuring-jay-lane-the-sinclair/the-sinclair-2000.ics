@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8ee96c048f4cc07480d2b2ededcaf9c66ff1b9a@pushpin.city
+DTSTAMP:20270220T000000Z
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+SUMMARY:Jayski and the Dawn featuring Jay Lane
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1722434
+URL:https://www.sinclaircambridge.com/events/detail/1722434
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cb83f399d4528c0e92d9e220ccfda2bb231b1f09@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T233000Z
+DTEND:20270106T013000Z
+SUMMARY:Perfect Blue (Subtitled)
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/perfect-blue
+URL:https://drafthouse.com/boston/show/perfect-blue
+END:VEVENT
+END:VCALENDAR

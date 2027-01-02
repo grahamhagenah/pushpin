@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:191c519cbe82fc465e43b66796c662c1afe4c88d@pushpin.city
+DTSTAMP:20270126T000000Z
+DTSTART:20270127T021500Z
+DTEND:20270127T041500Z
+SUMMARY:Second Sight / Trollsyn
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62576
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62576
+END:VEVENT
+END:VCALENDAR

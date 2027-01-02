@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7c666248e4892be370e28538016546afb282c1dc@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART:20270109T045900Z
+DTEND:20270109T065900Z
+SUMMARY:School of the Holy Beast
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/school-holy-beast
+URL:https://coolidge.org/films/school-holy-beast
+END:VEVENT
+END:VCALENDAR

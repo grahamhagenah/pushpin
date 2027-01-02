@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b412b1391c18642463137236c904cbb07f9a7cbb@pushpin.city
+DTSTAMP:20270211T000000Z
+DTSTART:20270211T230000Z
+DTEND:20270212T010000Z
+SUMMARY:String Theory and Puzzles to Unravel the Universe
+LOCATION:Boston Public Library\, 700 Boylston Street\, Boston\, MA 02116
+DESCRIPTION:https://bpl.bibliocommons.com/events/6b297e93bc2a23003358c8af
+URL:https://bpl.bibliocommons.com/events/6b297e93bc2a23003358c8af
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:380d7977080a35e34b341b0856994705b80aa4fe@pushpin.city
+DTSTAMP:20270325T000000Z
+DTSTART:20270325T203000Z
+DTEND:20270325T223000Z
+SUMMARY:Haider Shahbaz reading/book party
+LOCATION:Smith College\, 10 Elm St\, Northampton\, MA 01063
+DESCRIPTION:https://www.smith.edu/news-events/events/haider-shahbaz-reading
+ book-party
+URL:https://www.smith.edu/news-events/events/haider-shahbaz-readingbook-par
+ ty
+END:VEVENT
+END:VCALENDAR

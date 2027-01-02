@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Gold Sounds
+X-WR-CALDESC:What’s coming up at Gold Sounds\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:7d37914641915eb5dfc5155465c9cc4f30edd240@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T003000Z
+DTEND:20270107T023000Z
+SUMMARY:The Hips // Blue Spruce // Blue Rumor
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b21b23089ab210001d0389a\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b21b23089ab210001d0389a
+END:VEVENT
+BEGIN:VEVENT
+UID:e344ccc6f9de4b5183a9a4e775bc7337ee7381d2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T003000Z
+DTEND:20270108T023000Z
+SUMMARY:Trash Twin //Jacques Derby // Sick Puppy // S.Y.D
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0dae91c567720001c97ceb\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0dae91c567720001c97ceb
+END:VEVENT
+BEGIN:VEVENT
+UID:250c6eda22884058580cc526e436bc869b524998@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T003000Z
+DTEND:20270109T023000Z
+SUMMARY:Ehiorobo // Fielded // Lilith
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0dbba75807d50001ed81f5\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0dbba75807d50001ed81f5
+END:VEVENT
+BEGIN:VEVENT
+UID:3d25ea605df89a3f1786c0c8d89e7ee2293626a6@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T000000Z
+DTEND:20270111T020000Z
+SUMMARY:Waiver.\, Sunday Morning\, Wormbound\, Pursuit +
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6af1f4a1dda6be000180dd90\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6af1f4a1dda6be000180dd90
+END:VEVENT
+BEGIN:VEVENT
+UID:91049896c12fc8a88dae71db5f3d22c9746a9943@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T003000Z
+DTEND:20270114T023000Z
+SUMMARY:Docking // Wartime // The Bronx River
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b332beb66a7dd000123beb7\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b332beb66a7dd000123beb7
+END:VEVENT
+BEGIN:VEVENT
+UID:ff49714fa18a948ea3dfd6da8f72e6061a798d9d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Marshy // Phantom Wave  // Pat Faking // church crush
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b17089859ed130001e0a630\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b17089859ed130001e0a630
+END:VEVENT
+BEGIN:VEVENT
+UID:ff51dc5150c52205ec27440e1c67acefdbd382ee@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:Outta Pocket\, Special Move\, Humiliate +
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6ae90515d94d1900013c9547\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6ae90515d94d1900013c9547
+END:VEVENT
+BEGIN:VEVENT
+UID:a01264fbc30b91f1f0587db177fbd26364493c6f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T003000Z
+DTEND:20270122T023000Z
+SUMMARY:No 1's Babe // Wide Aperture // Poor York // Giffypop
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b21b9226f49000001dd89f1\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b21b9226f49000001dd89f1
+END:VEVENT
+BEGIN:VEVENT
+UID:138a7969ac4644fdecd4b9eff15ebc530cd83ede@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+SUMMARY:Roacher // Bluegill // Ringing // Bounty
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0fbdb66f4bc00001d13260\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0fbdb66f4bc00001d13260
+END:VEVENT
+BEGIN:VEVENT
+UID:0c7ce2370060ccc85b37d731dcaba20b151cb0a5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T190000Z
+DTEND:20270124T210000Z
+SUMMARY:Demonstrate\, Top Dollar\, The Brink\, Bazooka\,Warboy
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b189858ef0b9500019daf9e\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b189858ef0b9500019daf9e
+END:VEVENT
+BEGIN:VEVENT
+UID:e5099e4e46b94d323fa532037fe428c6938f241e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270129T230000Z
+DTEND:20270130T010000Z
+SUMMARY:GASSED (“MENTAL” VINYL RELEASE SHOW) // GOD’S FAVORITE // SCH
+ OOL DRUGS // NO WEAPON // PILLOWBITER // MAJUNCHE // GRIP
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b3529c846b152000102043e\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b3529c846b152000102043e
+END:VEVENT
+BEGIN:VEVENT
+UID:0a7e60ea2b28289e8a37545c87ad3c0dfac4faa8@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270201T003000Z
+DTEND:20270201T023000Z
+SUMMARY:Trace Amount // Insula Iscariot // Beldame // Grooming
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b332d6c7facb900018da805\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b332d6c7facb900018da805
+END:VEVENT
+BEGIN:VEVENT
+UID:79319cad731d0c418b18878e9c89bda7a8ca96d9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270320T220000Z
+DTEND:20270321T000000Z
+SUMMARY:LACK OF INTEREST // PEACE TEST // MERCY MISSION // GOD’S FAVORITE
+  // DEATH CERTIFICATE // GASSED
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b3531267c55440001436e89\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b3531267c55440001436e89
+END:VEVENT
+BEGIN:VEVENT
+UID:fe55663d8dc000c3149e679880e144ba6c15cffd@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270401T201500Z
+DTEND:20270401T221500Z
+SUMMARY:The Water Dogs // WhoisXeno // Div // The Peps
+LOCATION:Gold Sounds\, 44 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b21ab43d81c4e0001e8b0f6\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b21ab43d81c4e0001e8b0f6
+END:VEVENT
+END:VCALENDAR

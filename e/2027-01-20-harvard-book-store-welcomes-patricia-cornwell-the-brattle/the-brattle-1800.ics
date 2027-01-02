@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef0c376bc2b37f850d51ff14da1309006ef93e79@pushpin.city
+DTSTAMP:20270120T000000Z
+DTSTART:20270120T230000Z
+DTEND:20270121T010000Z
+SUMMARY:Harvard Book Store Welcomes Patricia Cornwell
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/special_events/harvard-book-store-welco
+ mes-patricia-cornwell/
+URL:https://brattlefilm.org/special_events/harvard-book-store-welcomes-patr
+ icia-cornwell/
+END:VEVENT
+END:VCALENDAR

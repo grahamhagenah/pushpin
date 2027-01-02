@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b430c0a2ec24ae8c07ad65250dbc7694250bd98@pushpin.city
+DTSTAMP:20270107T000000Z
+DTSTART:20270108T003000Z
+DTEND:20270108T023000Z
+SUMMARY:Adam Sherman Band
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

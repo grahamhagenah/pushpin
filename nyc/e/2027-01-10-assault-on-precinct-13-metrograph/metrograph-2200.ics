@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:708c2ca8bb4e23d55abb3d1dfbfeebbc6505e505@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270111T030000Z
+DTEND:20270111T050000Z
+SUMMARY:Assault on Precinct 13
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999002148-assault-on-precinct-13/
+URL:https://metrograph.com/film/9999002148-assault-on-precinct-13/
+END:VEVENT
+END:VCALENDAR

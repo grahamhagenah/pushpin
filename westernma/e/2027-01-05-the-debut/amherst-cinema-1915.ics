@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4288250de5a44d0a6e5037e6534d72b5a7957733@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270106T001500Z
+DTEND:20270106T021500Z
+SUMMARY:The Debut
+LOCATION:Amherst Cinema\, 28 Amity St\, Amherst\, MA 01002
+DESCRIPTION:https://amherstcinema.org/films-and-events/debut
+URL:https://amherstcinema.org/films-and-events/debut
+END:VEVENT
+END:VCALENDAR

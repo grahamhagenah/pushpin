@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:71a28717bc5b158fb2230e98e950d3183c383c2a@pushpin.city
+DTSTAMP:20270306T000000Z
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:LUNASA
+LOCATION:Somerville Theatre\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.somervilletheatre.com/production/lunasa/
+URL:https://www.somervilletheatre.com/production/lunasa/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f9de5093230736c06b2822dd158b1ee8a2192485@pushpin.city
+DTSTAMP:20270206T000000Z
+DTSTART:20270206T180000Z
+DTEND:20270206T200000Z
+SUMMARY:Youth Performance Festival 2027
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/youth-performance-festival
+URL:https://www.nohoarts.org/youth-performance-festival
+END:VEVENT
+END:VCALENDAR

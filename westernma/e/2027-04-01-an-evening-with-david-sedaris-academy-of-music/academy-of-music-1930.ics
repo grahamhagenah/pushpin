@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00d3ba65368f9c379c9aee8d4c06a18c9c805b46@pushpin.city
+DTSTAMP:20270401T000000Z
+DTSTART:20270401T233000Z
+DTEND:20270402T013000Z
+SUMMARY:An Evening with David Sedaris
+LOCATION:Academy of Music\, 274 Main St\, Northampton\, MA 01060
+DESCRIPTION:https://aomtheatre.com/aom_event/an-evening-with-david-sedaris/
+URL:https://aomtheatre.com/aom_event/an-evening-with-david-sedaris/
+END:VEVENT
+END:VCALENDAR

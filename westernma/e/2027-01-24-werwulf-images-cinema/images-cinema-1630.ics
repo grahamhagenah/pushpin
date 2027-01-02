@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a84c713bdddd86d26791a12176efd78fd994d08@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T213000Z
+DTEND:20270124T233000Z
+SUMMARY:Werwulf
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/werwulf
+URL:https://www.imagescinema.org/movie/werwulf
+END:VEVENT
+END:VCALENDAR

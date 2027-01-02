@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b98d6c82ad4fb2e1783566bea7bd358bac6898f@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T161500Z
+DTEND:20270117T181500Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/raise-the-red-la
+ ntern/
+URL:https://nitehawkcinema.com/williamsburg/movies/raise-the-red-lantern/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d987e047d55d096ac81282b3b62270f72d64c440@pushpin.city
+DTSTAMP:20270103T000000Z
+DTSTART:20270104T004000Z
+DTEND:20270104T024000Z
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Capitol Theatre\, 204 Massachusetts Ave\, Arlington\, MA 02474
+DESCRIPTION:https://www.capitoltheatreusa.com/movie/the-angry-birds-movie-3
+ /
+URL:https://www.capitoltheatreusa.com/movie/the-angry-birds-movie-3/
+END:VEVENT
+END:VCALENDAR

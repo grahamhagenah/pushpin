@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d22fd48389ee8d76ff7eae6f0f8f4d1ace16cff@pushpin.city
+DTSTAMP:20270227T000000Z
+DTSTART:20270227T180000Z
+DTEND:20270227T200000Z
+SUMMARY:Cozmic Crush\, Orphic
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1958
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1958
+END:VEVENT
+END:VCALENDAR

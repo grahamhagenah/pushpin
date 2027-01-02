@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:33927c1757f372de74a4003be14a3e5f3e513132@pushpin.city
+DTSTAMP:20270327T000000Z
+DTSTART:20270327T140000Z
+DTEND:20270327T160000Z
+SUMMARY:Community Free Day:
+LOCATION:Mass MoCA\, 1040 Mass MoCA Way\, North Adams\, MA 01247
+DESCRIPTION:https://massmoca.org/event/community-free-day-march-2027/
+URL:https://massmoca.org/event/community-free-day-march-2027/
+END:VEVENT
+END:VCALENDAR

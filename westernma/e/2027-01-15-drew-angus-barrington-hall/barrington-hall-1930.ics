@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:609e6057125f8b7bf7e5ba9370648bb87dcba5cc@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+SUMMARY:Drew Angus
+LOCATION:Barrington Hall\, 426 Stockbridge Rd\, Great Barrington\, MA 01230
+DESCRIPTION:https://live.barringtonhallgb.com/events/barringtonhall/2585659
+URL:https://live.barringtonhallgb.com/events/barringtonhall/2585659
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12a6ab96bd669a90d9ea1189d44210a4217f1561@pushpin.city
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T221500Z
+DTEND:20270114T001500Z
+SUMMARY:Tabu: A Story of the South Seas
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999005160-tabu-a-story-of-the-sout
+ h-seas/
+URL:https://metrograph.com/film/9999005160-tabu-a-story-of-the-south-seas/
+END:VEVENT
+END:VCALENDAR

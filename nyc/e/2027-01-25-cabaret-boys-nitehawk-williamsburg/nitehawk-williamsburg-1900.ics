@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa7de7768af3cdba7d79cbda7810b7073bf0af0c@pushpin.city
+DTSTAMP:20270125T000000Z
+DTSTART:20270126T000000Z
+DTEND:20270126T020000Z
+SUMMARY:Cabaret Boys
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/cabaret-boys/
+URL:https://nitehawkcinema.com/williamsburg/movies/cabaret-boys/
+END:VEVENT
+END:VCALENDAR

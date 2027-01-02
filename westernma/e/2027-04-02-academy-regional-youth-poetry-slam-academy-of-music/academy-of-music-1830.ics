@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aeaeea0a9b007b9dc95e9bf40caf43e232590a1a@pushpin.city
+DTSTAMP:20270402T000000Z
+DTSTART:20270402T223000Z
+DTEND:20270403T003000Z
+SUMMARY:Academy Regional Youth Poetry Slam
+LOCATION:Academy of Music\, 274 Main St\, Northampton\, MA 01060
+DESCRIPTION:https://aomtheatre.com/aom_event/academy-regional-youth-poetry-
+ slam-3/
+URL:https://aomtheatre.com/aom_event/academy-regional-youth-poetry-slam-3/
+END:VEVENT
+END:VCALENDAR

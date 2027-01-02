@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f2242370094b27e547a58543e0d6351c872688cb@pushpin.city
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Sparks & Wiry Cries presents: "this life of (h)ours"
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/sparks-wiry-cries-present
+ s-this-life-of-h-ours
+URL:https://www.nationalsawdust.org/event/sparks-wiry-cries-presents-this-l
+ ife-of-h-ours
+END:VEVENT
+END:VCALENDAR

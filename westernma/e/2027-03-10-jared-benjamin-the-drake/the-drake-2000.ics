@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5310a60fdf3a41454a6a57f11b31c2c3de8b5c3b@pushpin.city
+DTSTAMP:20270310T000000Z
+DTSTART:20270311T010000Z
+DTEND:20270311T030000Z
+SUMMARY:JARED BENJAMIN
+LOCATION:The Drake\, 44 N Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.thedrakeamherst.org/events/jared-benjamin
+URL:https://www.thedrakeamherst.org/events/jared-benjamin
+END:VEVENT
+END:VCALENDAR

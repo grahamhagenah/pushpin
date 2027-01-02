@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:89531d11828b6c8b9cdfd036cbb87bbafcb55f74@pushpin.city
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:2027 Composers Now Festival Kick-Off Concert
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/2027-composers-now-festiv
+ al-kick-off-concert
+URL:https://www.nationalsawdust.org/event/2027-composers-now-festival-kick-
+ off-concert
+END:VEVENT
+END:VCALENDAR

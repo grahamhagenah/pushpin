@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c6f7ed2d6b6a73137350c22ef5552901a68db7f9@pushpin.city
+DTSTAMP:20270312T000000Z
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+SUMMARY:Rubberband
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/rubberband-reckl
+ ess-underdog/
+URL:https://www.theplatformkendall.org/productions/rubberband-reckless-unde
+ rdog/
+END:VEVENT
+END:VCALENDAR

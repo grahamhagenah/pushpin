@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a34a70237d282e964a28397eb9376fcb0be61336@pushpin.city
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/7b235160-
+ ab63-51dc-90d9-5c4b2d041993
+URL:https://booking.landmarktheatres.com/launch/ticketing/7b235160-ab63-51d
+ c-90d9-5c4b2d041993
+END:VEVENT
+END:VCALENDAR

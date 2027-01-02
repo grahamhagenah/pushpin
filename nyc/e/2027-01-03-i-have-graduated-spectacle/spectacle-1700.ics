@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:21b84837f68ed04e62bac824ec0461f0d3ad6035@pushpin.city
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T220000Z
+DTEND:20270104T000000Z
+SUMMARY:I Have Graduated
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#gradua
+ ted
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#graduated
+END:VEVENT
+END:VCALENDAR

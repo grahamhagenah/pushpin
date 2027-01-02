@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b9ca0ca52d6aa453c77c13c77c427eebaea2beb@pushpin.city
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T204500Z
+DTEND:20270103T224500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:https://www.gardencinemas.net/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+END:VCALENDAR

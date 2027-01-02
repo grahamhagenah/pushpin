@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:76a6bceec5a54a0d86859a431bf61e8ee698474e@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+SUMMARY:Fusion Dance Collective presents Resonance
+LOCATION:Somerville Theatre\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.somervilletheatre.com/production/fusion-dance-colle
+ ctive-presents-resonance/
+URL:https://www.somervilletheatre.com/production/fusion-dance-collective-pr
+ esents-resonance/
+END:VEVENT
+END:VCALENDAR

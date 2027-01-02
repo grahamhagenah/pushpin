@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a022605527b0ab901ef7155c5dfebeb1863e27f0@pushpin.city
+DTSTAMP:20270401T000000Z
+DTSTART:20270401T233000Z
+DTEND:20270402T013000Z
+SUMMARY:Ellis Paul
+LOCATION:Parlor Room\, 32 Masonic St\, Northampton\, MA 01060
+DESCRIPTION:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a
+ 0SV500000DEaP7MAL
+URL:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a0SV50000
+ 0DEaP7MAL
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2a5af91640932b551dfddec108bf7bfaf425feb@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Ceridwen McCooey and Bergamot Quartet: Love or Death
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/ceridwen-mccooey-and-berg
+ amot-quartet-love-or-death
+URL:https://www.nationalsawdust.org/event/ceridwen-mccooey-and-bergamot-qua
+ rtet-love-or-death
+END:VEVENT
+END:VCALENDAR

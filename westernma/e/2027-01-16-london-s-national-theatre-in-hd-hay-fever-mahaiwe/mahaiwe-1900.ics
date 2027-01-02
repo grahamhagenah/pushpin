@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5401acbdb044f8d8af19bd1e896eace1cca5563@pushpin.city
+DTSTAMP:20270116T000000Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:London's National Theatre in HD: Hay Fever
+LOCATION:Mahaiwe\, 14 Castle Street\, Great Barrington\, MA
+DESCRIPTION:https://mahaiwe.org/event/londons-national-theatre-in-hd-hay-fe
+ ver/
+URL:https://mahaiwe.org/event/londons-national-theatre-in-hd-hay-fever/
+END:VEVENT
+END:VCALENDAR

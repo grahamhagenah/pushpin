@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9375082f6c53947511620d62f3bc24f648fd2bb7@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270125T000000Z
+DTEND:20270125T020000Z
+SUMMARY:The Womack Sisters
+LOCATION:Royale\, 279 Tremont St\, Boston\, MA 02116
+DESCRIPTION:https://www.axs.com/events/1641306/the-womack-sisters-tickets
+URL:https://www.axs.com/events/1641306/the-womack-sisters-tickets
+END:VEVENT
+END:VCALENDAR

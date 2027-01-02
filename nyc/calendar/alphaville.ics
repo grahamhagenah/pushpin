@@ -1,0 +1,209 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Alphaville
+X-WR-CALDESC:What’s coming up at Alphaville\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:6fb5445216099af553b1d40902df2b5aa57458ca@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Telescreens New Years Eve Residency Night 3 w/ 10xTantrum
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b073b07a7c3c000017921d5\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b073b07a7c3c000017921d5
+END:VEVENT
+BEGIN:VEVENT
+UID:4da61283cfb69668720bc2872a8cc53a1aeed41c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T043000Z
+DTEND:20270103T063000Z
+SUMMARY:Busy's Dead Collective (Phish after party)
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b331071165ff5000132884c\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b331071165ff5000132884c
+END:VEVENT
+BEGIN:VEVENT
+UID:4255fe21aece945ea8612657011996a2265d26aa@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T220000Z
+DTEND:20270104T000000Z
+SUMMARY:Locavore Cinema
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6afdc21367ead800010ff5a8\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6afdc21367ead800010ff5a8
+END:VEVENT
+BEGIN:VEVENT
+UID:e596b3880834714faa1fcf16202129eddacbf0e7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T000000Z
+DTEND:20270104T020000Z
+SUMMARY:Vaudeville 3000
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b16dcc3891cfb00013ed1ec\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b16dcc3891cfb00013ed1ec
+END:VEVENT
+BEGIN:VEVENT
+UID:dcf887de7b1c40f1394a5f18b825108670e4d010@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+SUMMARY:Shane's Shit Show
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b29888fd440f200017ad5d4\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b29888fd440f200017ad5d4
+END:VEVENT
+BEGIN:VEVENT
+UID:6f41fa7f40b3797c410d778dea009499eeb301a0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T033000Z
+DTEND:20270109T053000Z
+SUMMARY:ANKHARA Underground 008
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b1312de463e4f00010a4479\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1312de463e4f00010a4479
+END:VEVENT
+BEGIN:VEVENT
+UID:6a30bc562c694f11ed2c9143a72d07f9f0d705a0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Assigned At Birth\, Kirstyn Hippe\, Cat Lonesome
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b1c830dfae86000010f6952\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1c830dfae86000010f6952
+END:VEVENT
+BEGIN:VEVENT
+UID:88cc85b358c343bbce4792666e1cfb721d5ae043@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T034500Z
+DTEND:20270110T054500Z
+SUMMARY:Safe Sleazy
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b2ad460afc3640001aeef0b\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b2ad460afc3640001aeef0b
+END:VEVENT
+BEGIN:VEVENT
+UID:2ec6174b9779326f3f50d390969dfaec7206d255@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T230000Z
+DTEND:20270111T010000Z
+SUMMARY:Baby Bump Bash
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b36927c3ebd3a0001d71f0d\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b36927c3ebd3a0001d71f0d
+END:VEVENT
+BEGIN:VEVENT
+UID:6f235a02f72c1d93d8e3b807b46cd494645b01a5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T000000Z
+DTEND:20270114T020000Z
+SUMMARY:Free Chess Night at Alphaville
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6a97a330b45d1e00017ce749\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6a97a330b45d1e00017ce749
+END:VEVENT
+BEGIN:VEVENT
+UID:f69f0540764e163c60c6898c1d341ec3a4048f04@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Bay Faction
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b16ffe459ed130001dbd18c\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b16ffe459ed130001dbd18c
+END:VEVENT
+BEGIN:VEVENT
+UID:001ff2cc72848a5d20d2d6b9fbf8726f3dc8896a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T033000Z
+DTEND:20270116T053000Z
+SUMMARY:BE MY BABY! A Motown Soul Party!
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b1c7caec2e1ac0001dbd8d1\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1c7caec2e1ac0001dbd8d1
+END:VEVENT
+BEGIN:VEVENT
+UID:55378b4e144a5137460438f34f173804baa269e5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:Shining Faces\, Cold Dice\, Jean Mignon
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b10562cf3891d00011521b1\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b10562cf3891d00011521b1
+END:VEVENT
+BEGIN:VEVENT
+UID:dd65bb7c4bccd153a1b1f42e6b371390e6b52fd7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T000000Z
+DTEND:20270118T020000Z
+SUMMARY:no bones\, Wince\, Theadoore
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b1c8ab466c35a00013569a7\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b1c8ab466c35a00013569a7
+END:VEVENT
+BEGIN:VEVENT
+UID:2cf158b9e4e70dec00a10f05021a71fdbf6f067b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+SUMMARY:Prat Verma\, Navita\, Fallow Days
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b273e49b6bec10001ee5792\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b273e49b6bec10001ee5792
+END:VEVENT
+BEGIN:VEVENT
+UID:4c60d508c7d312666dc43d4b7f7312de4d627508@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T033000Z
+DTEND:20270123T053000Z
+SUMMARY:HARD AS FCUK Charli vs. Slayyyter Dance Party
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b330c44165ff50001339376\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b330c44165ff50001339376
+END:VEVENT
+BEGIN:VEVENT
+UID:e364aaeba4b400b9714397cd1dd35de809dde29a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T233000Z
+DTEND:20270124T013000Z
+SUMMARY:The Big Easy\, ssa lin\, Beverly Marsh
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b172414891cfb00018256f7\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b172414891cfb00018256f7
+END:VEVENT
+BEGIN:VEVENT
+UID:14a595176e268cee7d379076cafe4de75aeb6518@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270125T000000Z
+DTEND:20270125T020000Z
+SUMMARY:Sham\, Frances Chang
+LOCATION:Alphaville\, 140 Wilson Ave\, Brooklyn\, NY 11237
+DESCRIPTION:https://dice.fm/event/6b0db53629b256000158fb28\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://dice.fm/event/6b0db53629b256000158fb28
+END:VEVENT
+END:VCALENDAR

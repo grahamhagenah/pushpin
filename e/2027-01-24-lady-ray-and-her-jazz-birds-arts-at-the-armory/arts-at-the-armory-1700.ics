@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a5c76c58ea586861891d72ce7e9f0a8cc650674@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T220000Z
+DTEND:20270125T000000Z
+SUMMARY:Lady Ray and Her Jazz Birds
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+DESCRIPTION:https://artsatthearmory.org/events/lady-ray-and-her-jazz-birds-
+ 8/
+URL:https://artsatthearmory.org/events/lady-ray-and-her-jazz-birds-8/
+END:VEVENT
+END:VCALENDAR

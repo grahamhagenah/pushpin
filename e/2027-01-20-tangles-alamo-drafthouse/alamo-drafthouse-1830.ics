@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1c7374141bf35da0d2c65f412aa2c1e39e68aef6@pushpin.city
+DTSTAMP:20270120T000000Z
+DTSTART:20270120T233000Z
+DTEND:20270121T013000Z
+SUMMARY:Tangles
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/advance-screening-tangles-ea
+ rly-access
+URL:https://drafthouse.com/boston/show/advance-screening-tangles-early-acce
+ ss
+END:VEVENT
+END:VCALENDAR

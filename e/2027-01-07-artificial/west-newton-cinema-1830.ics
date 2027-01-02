@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f889688d1e8747dee8a0cdebb6faab3981c692e@pushpin.city
+DTSTAMP:20270107T000000Z
+DTSTART:20270107T233000Z
+DTEND:20270108T013000Z
+SUMMARY:Artificial
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/artificial
+URL:https://www.westnewtoncinema.com/movie/artificial
+END:VEVENT
+END:VCALENDAR

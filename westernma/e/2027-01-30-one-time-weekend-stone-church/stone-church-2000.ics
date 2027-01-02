@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d05adf773550ad69c23f1ca3d6bc516bf924e265@pushpin.city
+DTSTAMP:20270130T000000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+SUMMARY:One Time Weekend
+LOCATION:Stone Church\, 210 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:https://tickets.venuepilot.com/e/one-time-weekend-2027-01-30-st
+ one-church-brattleboro-7ad67d
+URL:https://tickets.venuepilot.com/e/one-time-weekend-2027-01-30-stone-chur
+ ch-brattleboro-7ad67d
+END:VEVENT
+END:VCALENDAR

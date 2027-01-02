@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cde703737b2b5506062b2da7b46af878a265956b@pushpin.city
+DTSTAMP:20270212T000000Z
+DTSTART:20270213T020000Z
+DTEND:20270213T040000Z
+SUMMARY:Blade Rave (21+)
+LOCATION:House of Blues\, 15 Lansdowne St\, Boston\, MA 02215
+DESCRIPTION:https://www.ticketmaster.com/blade-rave-21-boston-massachusetts
+ -02-12-2027/event/01006564E1D4E410
+URL:https://www.ticketmaster.com/blade-rave-21-boston-massachusetts-02-12-2
+ 027/event/01006564E1D4E410
+END:VEVENT
+END:VCALENDAR

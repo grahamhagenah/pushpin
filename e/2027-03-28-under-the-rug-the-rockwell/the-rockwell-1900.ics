@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ef5c8881b70cacf0dbbe6a5e8bbf96034ceff31@pushpin.city
+DTSTAMP:20270328T000000Z
+DTSTART:20270328T230000Z
+DTEND:20270329T010000Z
+SUMMARY:Under The Rug
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://therockwell.org/calendar/under-the-rug/
+URL:https://therockwell.org/calendar/under-the-rug/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,440 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Film Forum
+X-WR-CALDESC:What’s coming up at Film Forum\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:e2211a47aba67db1a00d786d4a2f06b082464c97@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T171500Z
+DTEND:20270102T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\, 7:45pm\nhttps://filmforum.org/film/all-o
+ f-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ef6433999c4c765272e7e46e7974ec51ae1f1d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T172000Z
+DTEND:20270102T192000Z
+SUMMARY:Un Flic
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 2:30pm\, 4:40pm\, 6:50pm\, 9pm\nhttps://filmfo
+ rum.org/film/un-flic\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+UID:7cd581f1a37648e25d4929a6e0d5b1271851face@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T173000Z
+DTEND:20270102T193000Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:30pm\, 3:10pm\, 7:50pm\nhttps://filmforum.org/film/ra
+ ise-the-red-lantern\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+UID:02dfa69e39a8abf817920242c3be731ce3c89af1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T181500Z
+DTEND:20270102T201500Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:15pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-mo
+ untain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:fbe012446d9e89c874083203c0ca1548902fa9f3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T203500Z
+DTEND:20270102T223500Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:35pm\, 5:50pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:2fdda6f2983155153635ef3e0387b68e89f11764@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T010000Z
+DTEND:20270103T030000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/accident-2026\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:f41ce427c98abf589c1a70158da1be2498c854b5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T160000Z
+DTEND:20270103T180000Z
+SUMMARY:The General
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/the-general-ffjr-2027\nFrom Pushpin 
+ NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/the-general-ffjr-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:86ce66a47d6a0ae1d784c037d6215c19e69b1d3d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T165000Z
+DTEND:20270103T185000Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 11:50am\, 3:40pm\, 7:30pm\nhttps://filmforum.org/film/al
+ l-of-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:2e4e97adcf628c1653bfd2a46ae574c38d638902@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:30pm\, 3:10pm\, 7:50pm\nhttps://filmforum.org/film/ra
+ ise-the-red-lantern\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+UID:1c271cccbce92139e8b78da1c7531f4200f62dc4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T180000Z
+DTEND:20270103T200000Z
+SUMMARY:Un Flic
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:10pm\, 5:20pm\, 7:30pm\nhttps://filmforum.org/fi
+ lm/un-flic\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+UID:6d114c8f4dc780321727d24f7bfe99ba35409aad@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T181500Z
+DTEND:20270103T201500Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:15pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-mo
+ untain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:34e36300ddbcc358a0f73703703e9fc8120001a6@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T203500Z
+DTEND:20270103T223500Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:35pm\, 5:50pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:26db9e1320c57fc6d9114d2fc0a28c1853c8cb0e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T010000Z
+DTEND:20270104T030000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/accident-2026\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:9c628aeefdf2c1a2640d74d77aa19f2adf922548@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T171500Z
+DTEND:20270104T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\nhttps://filmforum.org/film/all-of-a-sudde
+ n\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:827680ae27f057e6eaa23231aea49af7c6f30174@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T173000Z
+DTEND:20270104T193000Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:30pm\, 3:10pm\, 7:50pm\nhttps://filmforum.org/film/ra
+ ise-the-red-lantern\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+UID:f774f5870de4bd0e8b8cd5d603accd705585eab5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T180000Z
+DTEND:20270104T200000Z
+SUMMARY:Un Flic
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 3:10pm\, 7:40pm\nhttps://filmforum.org/film/un-fli
+ c\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+UID:653c19283e16e8241c2c1665405da504679f3c08@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T181500Z
+DTEND:20270104T201500Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:15pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-mo
+ untain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:a865a77dcb121e9bade898ce5e868e9cf4bf847a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T203500Z
+DTEND:20270104T223500Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:35pm\, 5:50pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:e5cd8ce2dcc5380c9c5cb2f6e2a250ad0d82e4f3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T230000Z
+DTEND:20270105T010000Z
+SUMMARY:Kohlhiesel's Daughters
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/kohlhiesels-daughters-silent-lubitsc
+ h\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/kohlhiesels-daughters-silent-lubitsch
+END:VEVENT
+BEGIN:VEVENT
+UID:03484ace49a7467b1ac9250f93c023d8a53bac65@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T005000Z
+DTEND:20270105T025000Z
+SUMMARY:Filipiñana
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/filipinana\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://filmforum.org/film/filipinana
+END:VEVENT
+BEGIN:VEVENT
+UID:1b855c9dbebd08d8b8f97098874b329b70156216@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T010000Z
+DTEND:20270105T030000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/accident-2026\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:2ad208da4578524ec324f419200cb174f491f49d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T171500Z
+DTEND:20270105T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\, 7:45pm\nhttps://filmforum.org/film/all-o
+ f-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:8a31d0eac0179a3ed0c74785a974da1fa4db4490@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T172000Z
+DTEND:20270105T192000Z
+SUMMARY:Un Flic
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 2:30pm\, 4:40pm\, 6:50pm\, 9pm\nhttps://filmfo
+ rum.org/film/un-flic\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+UID:05e118389fc1f06dec8212c502d77f1d41f5e152@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T173000Z
+DTEND:20270105T193000Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:30pm\, 3:10pm\, 7:50pm\nhttps://filmforum.org/film/ra
+ ise-the-red-lantern\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+UID:c430347f13a012c9b5679aae3077837d12f57459@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T181500Z
+DTEND:20270105T201500Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:15pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-mo
+ untain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:b40722c7170ec194f465dd79ed8fb2f8bbfd483e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T203500Z
+DTEND:20270105T223500Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:35pm\, 5:50pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:d14a8187bec89f572ba98ca61e9d3c0b8d8f4324@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T010000Z
+DTEND:20270106T030000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/accident-2026\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:3f233a4c429a0300fcfd9ddbcf1fa82cac0b9c4f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T172000Z
+DTEND:20270106T192000Z
+SUMMARY:Un Flic
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 2:30pm\, 4:40pm\, 6:50pm\, 9pm\nhttps://filmfo
+ rum.org/film/un-flic\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+UID:f17d8efe6c72e0299c92d45aa87e1c63144d2949@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T173000Z
+DTEND:20270106T193000Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:30pm\, 3:10pm\, 7:50pm\nhttps://filmforum.org/film/ra
+ ise-the-red-lantern\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+UID:0d2740654d276bd32f68c4e5eb679507eccb4b41@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T180000Z
+DTEND:20270106T200000Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1pm\, 6pm\nhttps://filmforum.org/film/all-of-a-sudden\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:fe8c78fb38d86f88ff0dfff99dd61821b1b3abeb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T181500Z
+DTEND:20270106T201500Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:15pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-mo
+ untain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:c69afc1151e9fd9f4f0be06839f1ba5afd39dc23@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T203500Z
+DTEND:20270106T223500Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:35pm\, 5:50pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f71e34c07bed0aa299598b2bc4fc84bb94008b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T010000Z
+DTEND:20270107T030000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/accident-2026\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:3bf83f072972335589924980cd67893ea3384304@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T171500Z
+DTEND:20270107T191500Z
+SUMMARY:All of a Sudden
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:15pm\, 4pm\, 7:45pm\nhttps://filmforum.org/film/all-o
+ f-a-sudden\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:dac3df92056158233cdcd8af3cb1923b6f7bbb9b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T172000Z
+DTEND:20270107T192000Z
+SUMMARY:Un Flic
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:20pm\, 2:30pm\, 4:40pm\, 6:50pm\, 9pm\nhttps://filmfo
+ rum.org/film/un-flic\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/un-flic
+END:VEVENT
+BEGIN:VEVENT
+UID:c9f7f69b7b6398216bb22d2d86ecad0e60b7c233@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T173000Z
+DTEND:20270107T193000Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 12:30pm\, 3:10pm\, 7:50pm\nhttps://filmforum.org/film/ra
+ ise-the-red-lantern\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/raise-the-red-lantern
+END:VEVENT
+BEGIN:VEVENT
+UID:54e190fe3d57da7d01139b08b41bfd347da3e12f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T181500Z
+DTEND:20270107T201500Z
+SUMMARY:To Hold a Mountain
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 1:15pm\, 5:40pm\nhttps://filmforum.org/film/to-hold-a-mo
+ untain\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/to-hold-a-mountain
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0466d794f97eb7002915a01dfbafefb3c1de14@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T203500Z
+DTEND:20270107T223500Z
+SUMMARY:Fatherland
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:Times: 3:35pm\, 5:50pm\nhttps://filmforum.org/film/fatherland\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://filmforum.org/film/fatherland
+END:VEVENT
+BEGIN:VEVENT
+UID:ab64301910ca4c3820634bc2274e17d958020288@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T010000Z
+DTEND:20270108T030000Z
+SUMMARY:Accident
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/accident-2026\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://filmforum.org/film/accident-2026
+END:VEVENT
+END:VCALENDAR

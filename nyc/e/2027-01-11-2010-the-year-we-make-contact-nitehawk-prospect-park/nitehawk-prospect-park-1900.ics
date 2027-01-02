@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ce1b8d35581f81b45ecf4339ad432685bf8bb13f@pushpin.city
+DTSTAMP:20270111T000000Z
+DTSTART:20270112T000000Z
+DTEND:20270112T020000Z
+SUMMARY:2010: The Year We Make Contact
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/2010-the-year-we
+ -make-contact/
+URL:https://nitehawkcinema.com/prospectpark/movies/2010-the-year-we-make-co
+ ntact/
+END:VEVENT
+END:VCALENDAR

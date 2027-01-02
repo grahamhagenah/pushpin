@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b7f26bdfb504ea4cd70f1319cc3cccfc536a340f@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+SUMMARY:Boston Celtic Music Festival
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+DESCRIPTION:https://artsatthearmory.org/events/boston-celtic-music-festival
+ /
+URL:https://artsatthearmory.org/events/boston-celtic-music-festival/
+END:VEVENT
+END:VCALENDAR

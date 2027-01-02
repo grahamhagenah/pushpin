@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d6bdcf8a2eed8991fbf5fd6cc2b9e952633d9b4e@pushpin.city
+DTSTAMP:20270305T000000Z
+DTSTART:20270306T000000Z
+DTEND:20270306T020000Z
+SUMMARY:Adam Doleac
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Boston\, MA 02134
+DESCRIPTION:https://www.ticketmaster.com/adam-doleac-boston-massachusetts-0
+ 3-05-2027/event/01006587BA4490F6
+URL:https://www.ticketmaster.com/adam-doleac-boston-massachusetts-03-05-202
+ 7/event/01006587BA4490F6
+END:VEVENT
+END:VCALENDAR

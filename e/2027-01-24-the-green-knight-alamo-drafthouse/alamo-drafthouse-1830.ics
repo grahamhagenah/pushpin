@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fb4d385e567eeed22f761ee957c5ea1d9abfe3ad@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T233000Z
+DTEND:20270125T013000Z
+SUMMARY:The Green Knight
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/a24-x-alamo-cinema-club-mand
+ atory-bundle-the-green-knight
+URL:https://drafthouse.com/boston/show/a24-x-alamo-cinema-club-mandatory-bu
+ ndle-the-green-knight
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Harvard Art Museums
+X-WR-CALDESC:What’s coming up at Harvard Art Museums\, from Pushpin Bosto
+ n.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:92de4301f512b260044328178abdb80ca2dad4e3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T053000Z
+DTEND:20270114T073000Z
+SUMMARY:Gallery Talk: Activation of Moholy-Nagy’s Light Prop for an Elect
+ ric Stage
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Join staff as they discuss and activate this experimental devic
+ e from 1930 by Bauhaus pioneer László Moholy-Nagy.\nhttps://harvardartmu
+ seums.org/event/4205\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://harvardartmuseums.org/event/4205
+END:VEVENT
+BEGIN:VEVENT
+UID:942ad9d83d9ac3ce4d4763c673a29588b98acbdd@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270126T170000Z
+DTEND:20270126T190000Z
+SUMMARY:Art + Science: Canvas
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:In this session\, Ellen Davis will talk about how artists have 
+ used canvas through the ages and how conservators care for the material.\n
+ https://harvardartmuseums.org/event/4219\nFrom Pushpin Boston: https://pus
+ hpin.city/
+URL:https://harvardartmuseums.org/event/4219
+END:VEVENT
+BEGIN:VEVENT
+UID:38920b729c2247187875f8f364256ede4cd2d610@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270128T173000Z
+DTEND:20270128T193000Z
+SUMMARY:Gallery Talk: The 20 × 24 Polaroid Process
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Join conservator Tatiana Cole for a discussion about the 20 × 
+ 24 Polaroid photographic process and its roots in Cambridge\, Mass.\nhttps
+ ://harvardartmuseums.org/event/4189\nFrom Pushpin Boston: https://pushpin.
+ city/
+URL:https://harvardartmuseums.org/event/4189
+END:VEVENT
+BEGIN:VEVENT
+UID:c3ce9e054785ea17fd20ad8661e1c0bb24eba71c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270129T160000Z
+DTEND:20270129T180000Z
+SUMMARY:Art Study Center Seminar: Conversations on Conservation
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:Join members of the Straus Center team for a behind-the-scenes 
+ look at some of the techniques and materials used for treating works of ar
+ t.\nhttps://harvardartmuseums.org/event/4322\nFrom Pushpin Boston: https:/
+ /pushpin.city/
+URL:https://harvardartmuseums.org/event/4322
+END:VEVENT
+END:VCALENDAR

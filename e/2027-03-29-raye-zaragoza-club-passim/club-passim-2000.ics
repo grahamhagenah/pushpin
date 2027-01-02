@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5ea0bef8451c07f18677b5b5a7da1a8e02640a98@pushpin.city
+DTSTAMP:20270329T000000Z
+DTSTART:20270330T000000Z
+DTEND:20270330T020000Z
+SUMMARY:Raye Zaragoza
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/raye-zaragoza/
+URL:https://www.passim.org/live-music/events/raye-zaragoza/
+END:VEVENT
+END:VCALENDAR

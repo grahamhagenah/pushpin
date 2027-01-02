@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bccb9d42a60581b96be1bc980067271924d86b63@pushpin.city
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Sempre Libera: A Jukebox Opera (World Premiere)
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/sempre-libera-a-jukebox-o
+ pera-world-premiere-2-19-2027
+URL:https://www.nationalsawdust.org/event/sempre-libera-a-jukebox-opera-wor
+ ld-premiere-2-19-2027
+END:VEVENT
+END:VCALENDAR

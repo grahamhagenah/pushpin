@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9c475967bbef7a5e6853ae5b4ff6e245072db64d@pushpin.city
+DTSTAMP:20270126T000000Z
+DTSTART:20270126T230000Z
+DTEND:20270127T010000Z
+SUMMARY:Harvard Book Store Welcomes Robin D. G. Kelley
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/special_events/harvard-book-store-welco
+ mes-robin-d-g-kelley/
+URL:https://brattlefilm.org/special_events/harvard-book-store-welcomes-robi
+ n-d-g-kelley/
+END:VEVENT
+END:VCALENDAR

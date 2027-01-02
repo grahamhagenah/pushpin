@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2759c29b367bd432b9b20ddaba70861cc8a28d9@pushpin.city
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:National Sawdust and New Sounds Live Present: Silkroad Up-Close fea
+ turing Shaw Pong Liu and Sandeep Das
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/national-sawdust-presents
+ -silkroad-up-close-featuring-shaw-pong-liu-and-sandeep-das
+URL:https://www.nationalsawdust.org/event/national-sawdust-presents-silkroa
+ d-up-close-featuring-shaw-pong-liu-and-sandeep-das
+END:VEVENT
+END:VCALENDAR

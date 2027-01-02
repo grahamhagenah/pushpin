@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5a1e7c9141f76625a7a7c2c42cf015fc93b7124@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T204500Z
+DTEND:20270117T224500Z
+SUMMARY:The Long Riders
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-long-riders
+URL:https://drafthouse.com/boston/show/the-long-riders
+END:VEVENT
+END:VCALENDAR

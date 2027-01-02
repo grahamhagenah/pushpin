@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0de4db00e1c72da2a5bce87ef9a8b978c66c288d@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270110T030000Z
+DTEND:20270110T050000Z
+SUMMARY:Brian the Legend Goulet
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/brian-the-legend-goulet
+URL:https://www.newcitybrewery.com/events-1/brian-the-legend-goulet
+END:VEVENT
+END:VCALENDAR

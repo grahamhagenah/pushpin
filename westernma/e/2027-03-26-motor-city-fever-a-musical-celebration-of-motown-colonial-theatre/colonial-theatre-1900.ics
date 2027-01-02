@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:755cbe67e840feedc795ce6a8fc174a135ead9c9@pushpin.city
+DTSTAMP:20270326T000000Z
+DTSTART:20270326T230000Z
+DTEND:20270327T010000Z
+SUMMARY:Motor City Fever A Musical Celebration of Motown
+LOCATION:Colonial Theatre\, 111 South St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.berkshiretheatregroup.org/event/motor-city-fever/
+URL:https://www.berkshiretheatregroup.org/event/motor-city-fever/
+END:VEVENT
+END:VCALENDAR

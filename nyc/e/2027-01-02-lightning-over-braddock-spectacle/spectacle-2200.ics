@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c1ac7a51dede455b56b589d9bcda9f5c853290b4@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T030000Z
+DTEND:20270103T050000Z
+SUMMARY:Lightning Over Braddock
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#lightn
+ ing
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#lightning
+END:VEVENT
+END:VCALENDAR

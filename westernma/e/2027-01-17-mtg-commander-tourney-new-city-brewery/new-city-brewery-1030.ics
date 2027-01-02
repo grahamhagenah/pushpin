@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b88541016cb8ff345037c60c4745ac0ea836cd07@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T153000Z
+DTEND:20270117T173000Z
+SUMMARY:MTG Commander Tourney
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/mtg-commander-tourney
+URL:https://www.newcitybrewery.com/events-1/mtg-commander-tourney
+END:VEVENT
+END:VCALENDAR

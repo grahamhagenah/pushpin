@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5d19440abbc89ae13cc08aba8c5a675e2ca810f@pushpin.city
+DTSTAMP:20270116T000000Z
+DTSTART:20270117T003000Z
+DTEND:20270117T023000Z
+SUMMARY:Magpie Duo
+LOCATION:The Foundry\, 2 Harris St\, West Stockbridge\, MA 01266
+DESCRIPTION:https://thefoundryws.com/event/magpie-duo/
+URL:https://thefoundryws.com/event/magpie-duo/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8d29db8ff42033c5b5cc3f3c29576615777dce06@pushpin.city
+DTSTAMP:20270127T000000Z
+DTSTART:20270127T233000Z
+DTEND:20270128T013000Z
+SUMMARY:Get Energy Smart MA
+LOCATION:Bombyx\, 130 Pine St\, Florence\, MA 01062
+DESCRIPTION:https://bombyx.live/events/get-energy-smart-ma/
+URL:https://bombyx.live/events/get-energy-smart-ma/
+END:VEVENT
+END:VCALENDAR

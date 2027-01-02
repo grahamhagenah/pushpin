@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e66d6afba29fab9fe0abdc3126242eb01c7ae4a@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T233000Z
+DTEND:20270106T013000Z
+SUMMARY:Dune: Part Three (Digital)
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/dune-part-three-digital
+URL:https://coolidge.org/films/dune-part-three-digital
+END:VEVENT
+END:VCALENDAR

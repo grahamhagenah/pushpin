@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7ca3583e8e90e0944c1ab4f804800b495ca4098@pushpin.city
+DTSTAMP:20270402T000000Z
+DTSTART:20270402T230000Z
+DTEND:20270403T010000Z
+SUMMARY:Royal Blood: North America 2027
+LOCATION:Royale\, 279 Tremont St\, Boston\, MA 02116
+DESCRIPTION:https://www.axs.com/events/1680092/royal-blood-north-america-20
+ 27-tickets
+URL:https://www.axs.com/events/1680092/royal-blood-north-america-2027-ticke
+ ts
+END:VEVENT
+END:VCALENDAR

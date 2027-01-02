@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:636f887f936245dc824c46007716bb57121d79af@pushpin.city
+DTSTAMP:20270106T000000Z
+DTSTART:20270107T000000Z
+DTEND:20270107T020000Z
+SUMMARY:Liz Bounds\, Wilf\, Kiara Nothhaft
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1945
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1945
+END:VEVENT
+END:VCALENDAR

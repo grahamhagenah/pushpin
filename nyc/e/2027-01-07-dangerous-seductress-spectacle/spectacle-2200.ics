@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:db702d72730c96bad24ab0ca4d6512d00efe0a9f@pushpin.city
+DTSTAMP:20270107T000000Z
+DTSTART:20270108T030000Z
+DTEND:20270108T050000Z
+SUMMARY:Dangerous Seductress
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#danger
+ ous
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#dangerous
+END:VEVENT
+END:VCALENDAR

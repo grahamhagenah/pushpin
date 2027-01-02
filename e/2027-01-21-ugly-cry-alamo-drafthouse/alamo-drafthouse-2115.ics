@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:005611a729c38b30aad77f2750a7b4a62f3c64df@pushpin.city
+DTSTAMP:20270121T000000Z
+DTSTART:20270122T021500Z
+DTEND:20270122T041500Z
+SUMMARY:Ugly Cry
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/ugly-cry
+URL:https://drafthouse.com/boston/show/ugly-cry
+END:VEVENT
+END:VCALENDAR

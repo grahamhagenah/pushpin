@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b3717c3e29dbdcc487dac4385bb504092becbeb@pushpin.city
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T194500Z
+DTEND:20270116T214500Z
+SUMMARY:Jurassic Park
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/jurassic-park
+URL:https://drafthouse.com/boston/show/jurassic-park
+END:VEVENT
+END:VCALENDAR

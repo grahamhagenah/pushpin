@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f24043bd6ceef87b66980f3a4ad2e9e36215fee@pushpin.city
+DTSTAMP:20270401T000000Z
+DTSTART:20270401T230000Z
+DTEND:20270402T010000Z
+SUMMARY:Altbloom / DOUBLECAMP
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://therockwell.org/calendar/altbloom-doublecamp/
+URL:https://therockwell.org/calendar/altbloom-doublecamp/
+END:VEVENT
+END:VCALENDAR

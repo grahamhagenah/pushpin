@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fde5f307de7ba9b89773feb3b14784db9b6c431a@pushpin.city
+DTSTAMP:20270114T000000Z
+DTSTART:20270115T000000Z
+DTEND:20270115T020000Z
+SUMMARY:Ty Burr's Movie Club: The Graduate
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/the-graduate
+URL:https://www.westnewtoncinema.com/movie/the-graduate
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0d08494eb754468c11a7d597160b2991067151e@pushpin.city
+DTSTAMP:20270220T000000Z
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:The Theo Griffin Experience
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1525
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1525
+END:VEVENT
+END:VCALENDAR

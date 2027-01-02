@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:307b37f66308f7201f9b8972bd72b53f7e0dcb67@pushpin.city
+DTSTAMP:20270401T000000Z
+DTSTART:20270402T000000Z
+DTEND:20270402T020000Z
+SUMMARY:Yasmin Williams
+LOCATION:UMass Amherst\, 18 Center St\, Northampton\, MA 01060
+DESCRIPTION:https://events.umass.edu/event/yasmin-williams
+URL:https://events.umass.edu/event/yasmin-williams
+END:VEVENT
+END:VCALENDAR

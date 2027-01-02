@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c49c49886202a189409f4324c87f385f68a4b0b8@pushpin.city
+DTSTAMP:20270213T000000Z
+DTSTART:20270214T000000Z
+DTEND:20270214T020000Z
+SUMMARY:Save It For Someone Special: A Tribute To George Michael
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1957
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1957
+END:VEVENT
+END:VCALENDAR

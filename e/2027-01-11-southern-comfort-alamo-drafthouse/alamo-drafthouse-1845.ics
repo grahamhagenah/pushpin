@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:796864fe7f4422ff509c25cf5f7445179e9e50d2@pushpin.city
+DTSTAMP:20270111T000000Z
+DTSTART:20270111T234500Z
+DTEND:20270112T014500Z
+SUMMARY:Southern Comfort
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/southern-comfort
+URL:https://drafthouse.com/boston/show/southern-comfort
+END:VEVENT
+END:VCALENDAR

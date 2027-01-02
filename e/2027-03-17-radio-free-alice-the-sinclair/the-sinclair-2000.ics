@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9eaeb636fe1d69b4765869c9745cc328d96bb49@pushpin.city
+DTSTAMP:20270317T000000Z
+DTSTART:20270318T000000Z
+DTEND:20270318T020000Z
+SUMMARY:Radio Free Alice
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1695002
+URL:https://www.sinclaircambridge.com/events/detail/1695002
+END:VEVENT
+END:VCALENDAR

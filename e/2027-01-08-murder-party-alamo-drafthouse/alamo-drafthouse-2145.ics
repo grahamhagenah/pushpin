@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:28b4b6bf6859787427f0c5211ae9ecf9d555caa9@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART:20270109T024500Z
+DTEND:20270109T044500Z
+SUMMARY:Murder Party
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/murder-party
+URL:https://drafthouse.com/boston/show/murder-party
+END:VEVENT
+END:VCALENDAR

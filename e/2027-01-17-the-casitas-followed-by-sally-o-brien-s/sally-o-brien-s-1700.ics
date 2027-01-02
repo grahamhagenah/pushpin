@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3886a9089ccc3fd4e3d491753abe5b17d1ea7fec@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T220000Z
+DTEND:20270118T000000Z
+SUMMARY:The Casitas ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

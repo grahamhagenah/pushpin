@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:06b1b0312b951ab589a2edf4118d662456db896d@pushpin.city
+DTSTAMP:20270307T000000Z
+DTSTART:20270308T000000Z
+DTEND:20270308T020000Z
+SUMMARY:Cathy Fink & Marcy Marxer with Chao Tian
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/cathy-fink-marcy-marxe
+ r-with-chao-tian/
+URL:https://www.passim.org/live-music/events/cathy-fink-marcy-marxer-with-c
+ hao-tian/
+END:VEVENT
+END:VCALENDAR

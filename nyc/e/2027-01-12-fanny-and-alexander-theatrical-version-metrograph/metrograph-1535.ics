@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2cadc2b9191158c1917276aad28b4bbada621da7@pushpin.city
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T203500Z
+DTEND:20270112T223500Z
+SUMMARY:Fanny and Alexander (Theatrical version)
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999003566-fanny-and-alexander-thea
+ trical-version/
+URL:https://metrograph.com/film/9999003566-fanny-and-alexander-theatrical-v
+ ersion/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:484abc3ac3269dd4d406ce274b9cacce8a24b349@pushpin.city
+DTSTAMP:20270112T000000Z
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:UFO Community Shorts\, Vol. 1: Imaginary Lines
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://www.bam.org/film/2027/ufo-community-shorts-vol1
+URL:https://www.bam.org/film/2027/ufo-community-shorts-vol1
+END:VEVENT
+END:VCALENDAR

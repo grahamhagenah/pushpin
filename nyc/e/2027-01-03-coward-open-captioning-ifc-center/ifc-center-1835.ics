@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f7dda6436c3cc22ce7985ad41e6c6b802f8f7c54@pushpin.city
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T233500Z
+DTEND:20270104T013500Z
+SUMMARY:Coward (Open Captioning)
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/coward-open-captioning/
+URL:https://www.ifccenter.com/films/coward-open-captioning/
+END:VEVENT
+END:VCALENDAR

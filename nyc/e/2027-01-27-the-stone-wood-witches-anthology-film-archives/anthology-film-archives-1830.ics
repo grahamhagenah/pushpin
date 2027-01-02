@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fc6019af9a32b287093181814d8124a9711df8c7@pushpin.city
+DTSTAMP:20270127T000000Z
+DTSTART:20270127T233000Z
+DTEND:20270128T013000Z
+SUMMARY:The Stone Wood Witches
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62553
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62553
+END:VEVENT
+END:VCALENDAR

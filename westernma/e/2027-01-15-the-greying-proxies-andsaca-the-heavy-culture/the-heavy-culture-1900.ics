@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f83fa48dcc79007a0513ab0dbe3d95f1d62017c5@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:The Greying / Proxies / Andsaca
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/the
+ -greying-proxies-andsaca
+URL:https://www.theheavyculture.coop/event-details-registration/the-greying
+ -proxies-andsaca
+END:VEVENT
+END:VCALENDAR

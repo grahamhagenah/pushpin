@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:61b060f319f11c9c93db5f762c60f6fec99b808f@pushpin.city
+DTSTAMP:20270114T000000Z
+DTSTART:20270115T000000Z
+DTEND:20270115T020000Z
+SUMMARY:The Stranger (Al Garib)
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/the-stranger-al-
+ garib/
+URL:https://nitehawkcinema.com/prospectpark/movies/the-stranger-al-garib/
+END:VEVENT
+END:VCALENDAR

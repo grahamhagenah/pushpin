@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13868fcaa18077fd56c2122becfcf24e799e2701@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270105T023000Z
+DTEND:20270105T043000Z
+SUMMARY:Chronovisor
+LOCATION:Amherst Cinema\, 28 Amity St\, Amherst\, MA 01002
+DESCRIPTION:https://amherstcinema.org/films-and-events/chronovisor
+URL:https://amherstcinema.org/films-and-events/chronovisor
+END:VEVENT
+END:VCALENDAR

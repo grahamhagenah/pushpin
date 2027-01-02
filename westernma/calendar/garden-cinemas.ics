@@ -1,0 +1,645 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Garden Cinemas
+X-WR-CALDESC:What’s coming up at Garden Cinemas\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:212ad2a47aecf967f24deac3aea6d4b788d08531@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T144500Z
+DTEND:20270102T164500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 9:45am\, 12pm\, 1:30pm\, 3pm\, 4:30pm\, 6pm\, 7:30pm\, 9
+ pm\n2 hr. 31 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Western Ma
+ ss: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:74cc6be6b72aa0a46108e77cec271860428a71cf@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T144500Z
+DTEND:20270102T164500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 9:45am\, 12:30pm\, 3:30pm\, 6:30pm\, 9:15pm\n2 hr. 1 min
+ s\nhttps://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://push
+ pin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:05abc1b3ce804f41c526964faa644801b40b1525@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T144500Z
+DTEND:20270102T164500Z
+SUMMARY:The Birthday Party
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 43 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:7cd87f46ad8438c78494621943a309a9908afc77@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:Frosty the Snowman
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:https://www.gardencinemas.net/\nFrom Pushpin Western Mass: http
+ s://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:a4293d5599062a513f920416cc01935ea94181c4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:Dune: Part Three
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 3:05pm\, 6:10pm\, 9:15pm\n2 hr. 31 mins\nhttps://
+ www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:7cae38667e27f347c94bae2e0bed12e3d66e1c85@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 2:15pm\, 4:30pm\, 9:15pm\n1 hr. 38 mins\nhttps://
+ www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:aae937e685667b3d798eac0ecceed62ed6cdfdf9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T170000Z
+DTEND:20270102T190000Z
+SUMMARY:The Debut
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 2:20pm\, 4:40pm\, 7pm\, 9:20pm\n1 hr. 45 mins\nht
+ tps://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.c
+ ity/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:24f7653cab71d671dd878ca25839d8828086ac4a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T174500Z
+DTEND:20270102T194500Z
+SUMMARY:Werwulf
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:45pm\, 3:45pm\, 6:45pm\, 9:30pm\n2 hr. 0 mins\nhttps:
+ //www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/
+ westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:0d5438c55df7cc316a0726cf9b0041ccc4285b3e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Spaceballs
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 36 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:6cc5271976e6bf1d999e066179ad0feb9bf91930@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 12:45pm\, 3pm\, 3:45pm\, 6pm\, 6:45pm\n2 hr. 31 m
+ ins\nhttps://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pu
+ shpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:19b38984be910129e3c52db28865da3af501a5e5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:Dune: Part Three
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 3:05pm\, 6:10pm\n2 hr. 31 mins\nhttps://www.garde
+ ncinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:9ebb528ee23a76a3b34c395f578f4ba5b62dd0cb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 2:15pm\, 4:30pm\, 6:45pm\n1 hr. 38 mins\nhttps://
+ www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc7c60ab7d64e8f5b935a4843d02a0164c1c3f9b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:The Debut
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 2:20pm\, 4:40pm\, 7pm\n1 hr. 45 mins\nhttps://www
+ .gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/weste
+ rnma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:c679ae3f5e3b76af5c214ba208d7c8d3ace9ca9f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:30pm\, 3:30pm\, 6:15pm\n2 hr. 1 mins\nhttps://www.gar
+ dencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma
+ /
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:92f572cc4c8aeecff7f0cde7ce1618ee5506b8a1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T173500Z
+DTEND:20270103T193500Z
+SUMMARY:Werwulf
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:35pm\, 3:45pm\, 6:30pm\n2 hr. 0 mins\nhttps://www.gar
+ dencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma
+ /
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a2a501cc081145f7e01b6442cee6e423b17af5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T203000Z
+DTEND:20270104T223000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 5pm\, 6:30pm\n2 hr. 31 mins\nhttps://www.garden
+ cinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:cff0e61dda7fa654c5bbad7ae7a37b9f2c8e6daf@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T203000Z
+DTEND:20270104T223000Z
+SUMMARY:Dune: Part Three
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 31 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:f9e019439f600a8af9ca4768ddc44c33e8c9b790@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T203000Z
+DTEND:20270104T223000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 1 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:16e0438e444f1efed57bf68eeae5513ddc3e2ada@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T203000Z
+DTEND:20270104T223000Z
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 38 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:3c5c916c6cf7f10b84dd60fcab22869b7a481220@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T203000Z
+DTEND:20270104T223000Z
+SUMMARY:The Debut
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 7pm\n1 hr. 45 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:104f104e58e654b64fea303bc22ea183dc8ad8e4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T203000Z
+DTEND:20270104T223000Z
+SUMMARY:Werwulf
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:45pm\n2 hr. 0 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:2e7b823119a43b8ea220648ed0cdcbf4538ea1d9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T233000Z
+DTEND:20270105T013000Z
+SUMMARY:The Asphalt Jungle
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 52 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:a7da8ec969f65ebe67dd0d390e964238ff55206f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T203000Z
+DTEND:20270105T223000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 5pm\, 6:30pm\n2 hr. 31 mins\nhttps://www.garden
+ cinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:bfb9f9a7072f1373ec651a1857f29f9192bae4a2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T203000Z
+DTEND:20270105T223000Z
+SUMMARY:Dune: Part Three
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 31 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:b749d328f037b88904580f0997a4bff6bdbf01ca@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T203000Z
+DTEND:20270105T223000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 1 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:b15e60be08ed93491ad10b3d3c9b502457921f60@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T203000Z
+DTEND:20270105T223000Z
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6pm\n1 hr. 38 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:bb03c5d32123d45250dc612830a877b1b53cd838@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T203000Z
+DTEND:20270105T223000Z
+SUMMARY:The Debut
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 7pm\n1 hr. 45 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:f7a829a5e7ea58fd99bf7297769adbeccb85e550@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T203000Z
+DTEND:20270105T223000Z
+SUMMARY:Werwulf
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:45pm\n2 hr. 0 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:5fa078863bd6f33202917720b735a002c45eba8f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T203000Z
+DTEND:20270106T223000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 5pm\, 6:30pm\n2 hr. 31 mins\nhttps://www.garden
+ cinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:c87a86525388aa4b6aa62eb39dba2612f47b8456@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T203000Z
+DTEND:20270106T223000Z
+SUMMARY:Dune: Part Three
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 31 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:30898d9c44c9c8888da33ad5f45404c54b6cc32c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T203000Z
+DTEND:20270106T223000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 1 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:eae73423767a40e4517173882ed9307be98174c9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T203000Z
+DTEND:20270106T223000Z
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6pm\n1 hr. 38 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:681c26fbb7a9aa1822fe3a5960d3e9ee4159be03@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T203000Z
+DTEND:20270106T223000Z
+SUMMARY:The Debut
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 7pm\n1 hr. 45 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:af75fde003f44e6d67d65390e75035168221a1d0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T203000Z
+DTEND:20270106T223000Z
+SUMMARY:Werwulf
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:45pm\n2 hr. 0 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:098e731b1cc314da9f61da5c4ebb15c29e37faed@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T203000Z
+DTEND:20270107T223000Z
+SUMMARY:Artificial
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 20 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:c658ccef39733a17ff773e764d68ee1021bf914e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T203000Z
+DTEND:20270107T223000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 5:45pm\, 6:30pm\n2 hr. 31 mins\nhttps://www.gar
+ dencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma
+ /
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:1c6b6ab944844da2849c463d260a000f9848fc10@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T203000Z
+DTEND:20270107T223000Z
+SUMMARY:Dune: Part Three
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 31 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f24b14fe7f0e8dca0e40f7515cf661265a88d01@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T203000Z
+DTEND:20270107T223000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 1 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:4adb5e054079758e466e8cddf2727498063dde80@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T203000Z
+DTEND:20270107T223000Z
+SUMMARY:The Angry Birds Movie 3
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 38 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:b2eb6c4eab7443b0adb7b2d5f334864cc7cab9d6@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T203000Z
+DTEND:20270107T223000Z
+SUMMARY:The Debut
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 7pm\n1 hr. 45 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4e52c044d631ca72470bd35944a6edd47f2e8b5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T203000Z
+DTEND:20270107T223000Z
+SUMMARY:Werwulf
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:45pm\n2 hr. 0 mins\nhttps://www.gardencinemas
+ .net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e805666a714ca164836660b3c888de84263f97c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T171500Z
+DTEND:20270108T191500Z
+SUMMARY:Artificial
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:15pm\, 3:15pm\, 6:15pm\, 9:15pm\n2 hr. 20 mins\nhttps
+ ://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city
+ /westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6d850b2558a75de0afc44405a29e4bc3f153628@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T233000Z
+DTEND:20270109T013000Z
+SUMMARY:City Lights
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 21 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:eead3bc336998738fae32e6818c28bbbc1eff9f4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T171500Z
+DTEND:20270109T191500Z
+SUMMARY:Artificial
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:15pm\, 3:15pm\, 6:15pm\, 9:15pm\n2 hr. 20 mins\nhttps
+ ://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city
+ /westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:1378f70f4e27f1e1db95d0f767845256d2943454@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T233000Z
+DTEND:20270110T013000Z
+SUMMARY:City Lights
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:1 hr. 21 mins\nhttps://www.gardencinemas.net/\nFrom Pushpin Wes
+ tern Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:d4dce569dc494b663bcb3ee979aaeabb9fac7c20@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T171500Z
+DTEND:20270110T191500Z
+SUMMARY:Artificial
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:15pm\, 3:15pm\, 6:15pm\n2 hr. 20 mins\nhttps://www.ga
+ rdencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernm
+ a/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e575f79d87ca90b26dbb9934d9cf7874d27bb5a2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T203000Z
+DTEND:20270111T223000Z
+SUMMARY:Artificial
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 20 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:b41c0c7d73acf678368d23338942462c428b4a62@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T000000Z
+DTEND:20270112T020000Z
+SUMMARY:Monday Mystery Movie
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:https://www.gardencinemas.net/\nFrom Pushpin Western Mass: http
+ s://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a1699480adf10a54559baac43d713895b77b528@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T203000Z
+DTEND:20270112T223000Z
+SUMMARY:Artificial
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 20 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:18e01f24d879e00633d6ff5fcc026e5facff1e17@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T203000Z
+DTEND:20270113T223000Z
+SUMMARY:Artificial
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 20 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:f525fecb439f3c715991852f773e58f2e79c4fde@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T203000Z
+DTEND:20270114T223000Z
+SUMMARY:Artificial
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 20 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:2e657ff5eda68eebe7439b3d28a127ee339bd97f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T203000Z
+DTEND:20270114T223000Z
+SUMMARY:Children of Blood and Bone
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 3:30pm\, 6:30pm\n2 hr. 26 mins\nhttps://www.gardencinema
+ s.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:69296a8c0702d87948dd3f6f6d77f385cfe5350b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T210000Z
+DTEND:20270114T230000Z
+SUMMARY:River (2021-II)
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 4pm\, 6:30pm\n1 hr. 15 mins\nhttps://www.gardencinemas.n
+ et/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2ef5df9464e2c9da2191705bee8def96b3d3059@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T170000Z
+DTEND:20270115T190000Z
+SUMMARY:Children of Blood and Bone
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12pm\, 3pm\, 6pm\, 9pm\n2 hr. 26 mins\nhttps://www.garde
+ ncinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:d6801d5a0324df0a604926c81bbac2cb4ecd19f2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T171500Z
+DTEND:20270115T191500Z
+SUMMARY:The Beekeeper 2
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:15pm\, 3:30pm\, 6:30pm\, 9:15pm\n1 hr. 57 mins\nhttps
+ ://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpin.city
+ /westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:d46f4c1d57a69d7b6b4c48482427d22b37465f45@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T173000Z
+DTEND:20270115T193000Z
+SUMMARY:River (2021-II)
+LOCATION:Garden Cinemas\, 361 Main St\, Greenfield\, MA 01301
+DESCRIPTION:Times: 12:30pm\, 2:45pm\, 5pm\, 7:15pm\, 9:30pm\n1 hr. 15 mins\
+ nhttps://www.gardencinemas.net/\nFrom Pushpin Western Mass: https://pushpi
+ n.city/westernma/
+URL:https://www.gardencinemas.net/
+END:VEVENT
+END:VCALENDAR

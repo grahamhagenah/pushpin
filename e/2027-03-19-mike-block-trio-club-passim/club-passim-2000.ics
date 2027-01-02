@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:93158ef054a7e69fffbc3ef08168fa2e773ffbe2@pushpin.city
+DTSTAMP:20270319T000000Z
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+SUMMARY:Mike Block Trio
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/mike-block-trio/
+URL:https://www.passim.org/live-music/events/mike-block-trio/
+END:VEVENT
+END:VCALENDAR

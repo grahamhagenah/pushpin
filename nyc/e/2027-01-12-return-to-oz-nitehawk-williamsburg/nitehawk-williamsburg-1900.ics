@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2b0a3d66719f188d021f514c8c227e2c11669b7@pushpin.city
+DTSTAMP:20270112T000000Z
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+SUMMARY:Return to Oz
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/return-to-oz/
+URL:https://nitehawkcinema.com/williamsburg/movies/return-to-oz/
+END:VEVENT
+END:VCALENDAR

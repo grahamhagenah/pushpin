@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14934b7e4f6d0bcc3aa714cad7accfa6077cd412@pushpin.city
+DTSTAMP:20270201T000000Z
+DTSTART:20270202T000000Z
+DTEND:20270202T020000Z
+SUMMARY:Chicago
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/movie-party-chicago
+URL:https://drafthouse.com/boston/show/movie-party-chicago
+END:VEVENT
+END:VCALENDAR

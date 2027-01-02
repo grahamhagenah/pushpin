@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a45d2b11dfc8d65ce454f26ff47a2b5a606a702b@pushpin.city
+DTSTAMP:20270126T000000Z
+DTSTART:20270127T001500Z
+DTEND:20270127T021500Z
+SUMMARY:Moore and Cannon Quintet
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/1/26/moore-and-cannon-qu
+ intet
+URL:https://www.lilypadinman.com/home/2027/1/26/moore-and-cannon-quintet
+END:VEVENT
+END:VCALENDAR

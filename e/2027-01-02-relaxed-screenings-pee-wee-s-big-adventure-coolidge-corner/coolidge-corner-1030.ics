@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa2f4a43b2ec34321ae7eafece245cd4029b3fe6@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T153000Z
+DTEND:20270102T173000Z
+SUMMARY:Relaxed Screenings: Pee-wee’s Big Adventure
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/relaxed-screenings-pee-wees-big-adve
+ nture
+URL:https://coolidge.org/films/relaxed-screenings-pee-wees-big-adventure
+END:VEVENT
+END:VCALENDAR

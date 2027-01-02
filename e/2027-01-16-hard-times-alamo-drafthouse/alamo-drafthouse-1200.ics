@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8693adfefd86fe9fa21684ea139dee7b36813331@pushpin.city
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
+SUMMARY:Hard Times
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/hard-times
+URL:https://drafthouse.com/boston/show/hard-times
+END:VEVENT
+END:VCALENDAR

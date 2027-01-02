@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:636a1f493c02fa44c12ebdf672ee887e217cae7b@pushpin.city
+DTSTAMP:20270302T000000Z
+DTSTART:20270303T003000Z
+DTEND:20270303T023000Z
+SUMMARY:International Guitar Night
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/international-gu
+ itar-night/
+URL:https://www.theplatformkendall.org/productions/international-guitar-nig
+ ht/
+END:VEVENT
+END:VCALENDAR

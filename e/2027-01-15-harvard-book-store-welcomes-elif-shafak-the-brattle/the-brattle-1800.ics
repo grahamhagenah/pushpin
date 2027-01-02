@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1db38d9f15d801e48d46698708fa1231cd4aebff@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T230000Z
+DTEND:20270116T010000Z
+SUMMARY:Harvard Book Store Welcomes Elif Shafak
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/special_events/harvard-book-store-welco
+ mes-elif-shafak/
+URL:https://brattlefilm.org/special_events/harvard-book-store-welcomes-elif
+ -shafak/
+END:VEVENT
+END:VCALENDAR

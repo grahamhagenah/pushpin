@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:91ab5d37ed2b35f23364ebef0a01598a38860ce0@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T213000Z
+DTEND:20270110T233000Z
+SUMMARY:Artificial
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:https://www.thetriplex.org/movie/artificial
+URL:https://www.thetriplex.org/movie/artificial
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f4fe2c2771766db595eb8fa2770ec41f9aee8874@pushpin.city
+DTSTAMP:20270325T000000Z
+DTSTART:20270325T233000Z
+DTEND:20270326T013000Z
+SUMMARY:Mythili Prakash: Jwala (Rising Flame)
+LOCATION:UMass Fine Arts Center\, 151 Presidents Dr\, Amherst\, MA 01003
+DESCRIPTION:https://arts.umass.edu/performing-arts/events/2026-2027/mythili
+ -prakash-jwala
+URL:https://arts.umass.edu/performing-arts/events/2026-2027/mythili-prakash
+ -jwala
+END:VEVENT
+END:VCALENDAR

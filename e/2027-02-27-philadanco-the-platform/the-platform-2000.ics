@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16a9474586b50b91094be8bea324263f52c8122c@pushpin.city
+DTSTAMP:20270227T000000Z
+DTSTART:20270228T010000Z
+DTEND:20270228T030000Z
+SUMMARY:Philadanco!
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/philadanco/
+URL:https://www.theplatformkendall.org/productions/philadanco/
+END:VEVENT
+END:VCALENDAR

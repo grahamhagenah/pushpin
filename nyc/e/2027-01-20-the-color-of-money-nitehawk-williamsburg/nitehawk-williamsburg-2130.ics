@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:34000b1548486f40f62d125108a1bc7fb0511efc@pushpin.city
+DTSTAMP:20270120T000000Z
+DTSTART:20270121T023000Z
+DTEND:20270121T043000Z
+SUMMARY:The Color of Money
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/the-color-of-mon
+ ey/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-color-of-money/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fffc2a6ae45e1f68860b1be9d789bc4825a3ee81@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270110T012000Z
+DTEND:20270110T032000Z
+SUMMARY:The Spider's Stratagem
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999005170-the-spiders-stratagem/
+URL:https://metrograph.com/film/9999005170-the-spiders-stratagem/
+END:VEVENT
+END:VCALENDAR

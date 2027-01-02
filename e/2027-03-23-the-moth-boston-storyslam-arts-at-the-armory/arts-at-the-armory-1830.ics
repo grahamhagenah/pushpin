@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ac2945f4482fec17a19d35d799420d64e11b60a5@pushpin.city
+DTSTAMP:20270323T000000Z
+DTSTART:20270323T223000Z
+DTEND:20270324T003000Z
+SUMMARY:The Moth: Boston StorySLAM
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+DESCRIPTION:https://artsatthearmory.org/events/the-moth-boston-storyslam-20
+ 27-03-23/
+URL:https://artsatthearmory.org/events/the-moth-boston-storyslam-2027-03-23
+ /
+END:VEVENT
+END:VCALENDAR

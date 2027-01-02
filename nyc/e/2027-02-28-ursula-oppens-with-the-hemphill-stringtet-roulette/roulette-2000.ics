@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b912784411dcedf0108afd88d9037f2a67a3bed9@pushpin.city
+DTSTAMP:20270228T000000Z
+DTSTART:20270301T010000Z
+DTEND:20270301T030000Z
+SUMMARY:Ursula Oppens with The Hemphill Stringtet
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/ursula-oppens-with-the-hemphill-stri
+ ngtet/
+URL:https://roulette.org/event/ursula-oppens-with-the-hemphill-stringtet/
+END:VEVENT
+END:VCALENDAR

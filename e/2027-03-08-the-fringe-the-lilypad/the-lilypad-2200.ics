@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5c542b20f3b36ce923d5b03c890e81cb5ad905ba@pushpin.city
+DTSTAMP:20270308T000000Z
+DTSTART:20270309T030000Z
+DTEND:20270309T050000Z
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg
+END:VEVENT
+END:VCALENDAR

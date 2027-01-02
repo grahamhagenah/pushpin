@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6bef29e33a5583ac69d7a376e65c1b7b95dc893e@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+SUMMARY:My Undesirable Friends: Part II — Exile
+LOCATION:BAM\, 30 Lafayette Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://www.bam.org/film/2027/my-undesirable-friends2
+URL:https://www.bam.org/film/2027/my-undesirable-friends2
+END:VEVENT
+END:VCALENDAR

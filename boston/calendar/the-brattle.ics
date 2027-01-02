@@ -1,0 +1,840 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · The Brattle
+X-WR-CALDESC:What’s coming up at The Brattle\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:687604a4241e568c091d3c81d0661006fc87ce22@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T180000Z
+DTEND:20270102T200000Z
+SUMMARY:Queen at Sea
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 1pm\, 3:30pm\nhttps://brattlefilm.org/purchase/1806733/\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806733/
+END:VEVENT
+BEGIN:VEVENT
+UID:f0a5f1986317482641c4b937c0a00c2440800d20@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T233000Z
+DTEND:20270103T013000Z
+SUMMARY:The Devils
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 6:30pm\, 9pm\nDirected by Ken Russell. With Dudley Sutto
+ n\, Gemma Jones\, Max Adrian.\nhttps://brattlefilm.org/purchase/1798940/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1798940/
+END:VEVENT
+BEGIN:VEVENT
+UID:41d1569955767a48ec467068e6f73a001678b6f0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T180000Z
+DTEND:20270103T200000Z
+SUMMARY:Queen at Sea
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 1pm\, 3:30pm\nhttps://brattlefilm.org/purchase/1806735/\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806735/
+END:VEVENT
+BEGIN:VEVENT
+UID:ec7d7409342531807698119b8eeb5c330ea85a08@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T233000Z
+DTEND:20270104T013000Z
+SUMMARY:The Devils
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 6:30pm\, 9pm\nDirected by Ken Russell. With Dudley Sutto
+ n\, Gemma Jones\, Max Adrian.\nhttps://brattlefilm.org/purchase/1798941/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1798941/
+END:VEVENT
+BEGIN:VEVENT
+UID:4535a752ded9f776ab5128ae568065d14fc5dab6@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T203000Z
+DTEND:20270104T223000Z
+SUMMARY:Queen at Sea
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1806741/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806741/
+END:VEVENT
+BEGIN:VEVENT
+UID:8793a165ac6663280754f6d305bd4058dfbd637f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T230000Z
+DTEND:20270105T010000Z
+SUMMARY:The Devils
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 6pm\, 8:30pm\nDirected by Ken Russell. With Dudley Sutto
+ n\, Gemma Jones\, Max Adrian.\nhttps://brattlefilm.org/purchase/1798951/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1798951/
+END:VEVENT
+BEGIN:VEVENT
+UID:113f4c4adbb54a26073474ea16dbe1d6179cdecd@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T203000Z
+DTEND:20270105T223000Z
+SUMMARY:Queen at Sea
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1806743/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806743/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa96e6fba6170a0e18a3a91f60a183708124b934@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T230000Z
+DTEND:20270106T010000Z
+SUMMARY:The Devils
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 6pm\, 8:30pm\nDirected by Ken Russell. With Dudley Sutto
+ n\, Gemma Jones\, Max Adrian.\nhttps://brattlefilm.org/purchase/1798953/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1798953/
+END:VEVENT
+BEGIN:VEVENT
+UID:923b2a6185fc221d9147d27dd747f16125c9b10c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T203000Z
+DTEND:20270106T223000Z
+SUMMARY:Queen at Sea
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1806742/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806742/
+END:VEVENT
+BEGIN:VEVENT
+UID:f5ea0149c76bd4df65a8d37c418cda5783fc1a0b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T230000Z
+DTEND:20270107T010000Z
+SUMMARY:The Devils
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 6pm\, 8:30pm\nDirected by Ken Russell. With Dudley Sutto
+ n\, Gemma Jones\, Max Adrian.\nhttps://brattlefilm.org/purchase/1798955/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1798955/
+END:VEVENT
+BEGIN:VEVENT
+UID:955349365862e75683ba2e95c31c9dfb5118764c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T203000Z
+DTEND:20270107T223000Z
+SUMMARY:Queen at Sea
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1806744/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806744/
+END:VEVENT
+BEGIN:VEVENT
+UID:13297b464311d84b9673e9dedbf734f4707ba1a8@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T230000Z
+DTEND:20270108T010000Z
+SUMMARY:The Devils
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 6pm\, 8:30pm\nDirected by Ken Russell. With Dudley Sutto
+ n\, Gemma Jones\, Max Adrian.\nhttps://brattlefilm.org/purchase/1798956/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1798956/
+END:VEVENT
+BEGIN:VEVENT
+UID:006ee92340b2230c266dfe0ecca25396c7e807c6@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T230000Z
+DTEND:20270109T010000Z
+SUMMARY:The Man Who Fell to Earth
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Nicolas Roeg. With Buck Henry\, Candy Clark\, David
+  Bowie.\nhttps://brattlefilm.org/purchase/1806966/\nFrom Pushpin Boston: h
+ ttps://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806966/
+END:VEVENT
+BEGIN:VEVENT
+UID:8ea3bfadecf073630826cb36b6627dc759ab2c2a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T020000Z
+DTEND:20270109T040000Z
+SUMMARY:The Hunger
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Bowie’s 80th • Double feature with THE MAN WHO FELL TO EART
+ H • Nothing human loves forever.\nhttps://brattlefilm.org/purchase/18069
+ 67/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806967/
+END:VEVENT
+BEGIN:VEVENT
+UID:7c2cae38ee3aa9f263e496d0bc30061f029641d0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+SUMMARY:The Man Who Fell to Earth
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Nicolas Roeg. With Buck Henry\, Candy Clark\, David
+  Bowie.\nhttps://brattlefilm.org/purchase/1806977/\nFrom Pushpin Boston: h
+ ttps://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806977/
+END:VEVENT
+BEGIN:VEVENT
+UID:472bec73de1b780a87319d2fd47024ceeb127f43@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:The Hunger
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Bowie’s 80th • Double feature with THE MAN WHO FELL TO EART
+ H • Nothing human loves forever.\nhttps://brattlefilm.org/purchase/18069
+ 78/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806978/
+END:VEVENT
+BEGIN:VEVENT
+UID:2fcdbe03ff029cf30ad0b8485abdbe06346decfc@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T223000Z
+DTEND:20270110T003000Z
+SUMMARY:F for Fake
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 5:30pm\, 7:30pm\nA magician is just an actor playing the
+  part of a magician.\nhttps://brattlefilm.org/purchase/1806998/\nFrom Push
+ pin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1806998/
+END:VEVENT
+BEGIN:VEVENT
+UID:89c49be75156b7fb1bf37380810f96c8233f6ba2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T023000Z
+DTEND:20270110T043000Z
+SUMMARY:Girl Internet Show: A Kati Kelli Mixtape
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Meet Kati Kelli\, the late outsider video artist whose subversi
+ ve online uploads pushed the boundaries of the digital...\nhttps://brattle
+ film.org/purchase/1807002/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807002/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b49323a0f760367745cebabf4b3e3e99d47a19d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T170000Z
+DTEND:20270110T190000Z
+SUMMARY:Grey Gardens
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 12pm\, 6:15pm\nEven Direct Cinema pioneers Albert and Da
+ vid Maysles are at the mercy of their subjects and\, when the...\nhttps://
+ brattlefilm.org/purchase/1807004/\nFrom Pushpin Boston: https://pushpin.ci
+ ty/
+URL:https://brattlefilm.org/purchase/1807004/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c00696694eaa71894ae3574e26be3e44c4f0c17@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T190000Z
+DTEND:20270110T210000Z
+SUMMARY:Portrait of Jason
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:An independent filmmaker before there was even a term for it\, 
+ Shirley Clarke constantly wrestled with what it...\nhttps://brattlefilm.or
+ g/purchase/1807005/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807005/
+END:VEVENT
+BEGIN:VEVENT
+UID:59415d3fc8fdf54d1eca23e7b1ec858b72a1854f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T211500Z
+DTEND:20270110T231500Z
+SUMMARY:Actress
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Robert Greene is a documentarian fascinated with the collision 
+ of performance and reality. In ACTRESS\, a beautifully composed...\nhttps:
+ //brattlefilm.org/purchase/1807006/\nFrom Pushpin Boston: https://pushpin.
+ city/
+URL:https://brattlefilm.org/purchase/1807006/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f743959c04da98e1c675f7554172b0ea0567b9e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T013000Z
+DTEND:20270111T033000Z
+SUMMARY:Gimme Shelter
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:The music that thrilled the world… and the killing that stunn
+ ed it!\nhttps://brattlefilm.org/purchase/1807008/\nFrom Pushpin Boston: ht
+ tps://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807008/
+END:VEVENT
+BEGIN:VEVENT
+UID:67caa8c909a09a806afab5915913dcf928cf1590@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T210000Z
+DTEND:20270111T230000Z
+SUMMARY:The Thin Blue Line
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4pm\, 6:15pm\nErases the border between art and activism
+ .\nhttps://brattlefilm.org/purchase/1807014/\nFrom Pushpin Boston: https:/
+ /pushpin.city/
+URL:https://brattlefilm.org/purchase/1807014/
+END:VEVENT
+BEGIN:VEVENT
+UID:68697eb90422c723a45c289170f64d9eeab0bf2b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T013000Z
+DTEND:20270112T033000Z
+SUMMARY:The Act of Killing
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:A story of killers who win and the society they build.\nhttps:/
+ /brattlefilm.org/purchase/1807016/\nFrom Pushpin Boston: https://pushpin.c
+ ity/
+URL:https://brattlefilm.org/purchase/1807016/
+END:VEVENT
+BEGIN:VEVENT
+UID:8fb17cf96b1f49dfbbd5c4db6ec3b22f8132b36d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T211500Z
+DTEND:20270112T231500Z
+SUMMARY:The Arbor
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4:15pm\, 8:30pm\nDirected by Clio Barnard. With Christin
+ e Bottomley\, George Costigan\, Manjinder Virk.\nhttps://brattlefilm.org/p
+ urchase/1807020/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807020/
+END:VEVENT
+BEGIN:VEVENT
+UID:bc3d05fc02e8d324de19c27267f0150a8a9669a3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T231500Z
+DTEND:20270113T011500Z
+SUMMARY:24 City
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1807021/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807021/
+END:VEVENT
+BEGIN:VEVENT
+UID:c6966ead71bc8c6fbdaecf612abf0a6ee9f1d424@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T210000Z
+DTEND:20270113T230000Z
+SUMMARY:Close-Up
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4pm\, 6:15pm\nA real-life situation based on a real inci
+ dent in actual locations with actual people involved.\nhttps://brattlefilm
+ .org/purchase/1807026/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807026/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4ed47498f2a4954beb3477836ca8ab45f7258b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T013000Z
+DTEND:20270114T033000Z
+SUMMARY:Grizzly Man
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:The film that made the Werner Herzog's trademark\, impishly phi
+ losophical narration a cultural craze\nhttps://brattlefilm.org/purchase/18
+ 26747/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1826747/
+END:VEVENT
+BEGIN:VEVENT
+UID:f5b45e283ca720f8f6ef1ffe6d6c1bf2ce035bf1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T213000Z
+DTEND:20270114T233000Z
+SUMMARY:My Winnipeg
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4:30pm\, 6:30pm\nhttps://brattlefilm.org/purchase/180703
+ 6/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807036/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb5ed5443ae0b2af0e4afeced902e6f23bfa8c5f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T013000Z
+DTEND:20270115T033000Z
+SUMMARY:20\,000 Days on Earth
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:One could never expect musician and cultural icon Nick Cave to 
+ have a conventional biographical documentary made about...\nhttps://brattl
+ efilm.org/purchase/1807041/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807041/
+END:VEVENT
+BEGIN:VEVENT
+UID:5a95254901a480e579a13c574c11e3527ced4c77@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T230000Z
+DTEND:20270116T010000Z
+SUMMARY:Harvard Book Store Welcomes Elif Shafak
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Harvard Book Store Welcomes Elif Shafak presenting In One Brief
+  Moment All Eternity: A Novel Harvard Book Store...\nhttps://brattlefilm.o
+ rg/special_events/harvard-book-store-welcomes-elif-shafak/\nFrom Pushpin B
+ oston: https://pushpin.city/
+URL:https://brattlefilm.org/special_events/harvard-book-store-welcomes-elif
+ -shafak/
+END:VEVENT
+BEGIN:VEVENT
+UID:f05d8c11619c64a2993a94688e4b1eb95294cd65@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+SUMMARY:Singin' in the Rain
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Gene Kelly\, Stanley Donen. With Debbie Reynolds\, 
+ Donald O'Connor\, Gene Kelly.\nhttps://brattlefilm.org/purchase/1807051/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807051/
+END:VEVENT
+BEGIN:VEVENT
+UID:d194b3e8daa9fa4437717f48409d7423f3da2197@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T031500Z
+DTEND:20270116T051500Z
+SUMMARY:The Host
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Bong Joon-ho. With Bae Doona\, Byun Hee-Bong\, Ko A
+ sung.\nhttps://brattlefilm.org/purchase/1807052/\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807052/
+END:VEVENT
+BEGIN:VEVENT
+UID:9079e3cf83508d6c8ed3648442ec0bf5ed1fa4c8@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
+SUMMARY:Singin' in the Rain
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 12pm\, 2:15pm\, 7pm\nDirected by Gene Kelly\, Stanley Do
+ nen. With Debbie Reynolds\, Donald O'Connor\, Gene Kelly.\nhttps://brattle
+ film.org/purchase/1807061/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807061/
+END:VEVENT
+BEGIN:VEVENT
+UID:a540693f71c192e571e4f8c34abdfcbfe3b96fd0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T213000Z
+DTEND:20270116T233000Z
+SUMMARY:The Host
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4:30pm\, 9:30pm\nDirected by Bong Joon-ho. With Bae Doon
+ a\, Byun Hee-Bong\, Ko Asung.\nhttps://brattlefilm.org/purchase/1807063/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807063/
+END:VEVENT
+BEGIN:VEVENT
+UID:ea450a9ea0f18e78975c9218925b8ff4cdc9dcb5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T170000Z
+DTEND:20270117T190000Z
+SUMMARY:Singin' in the Rain
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 12pm\, 2:15pm\, 7pm\nDirected by Gene Kelly\, Stanley Do
+ nen. With Debbie Reynolds\, Donald O'Connor\, Gene Kelly.\nhttps://brattle
+ film.org/purchase/1807072/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807072/
+END:VEVENT
+BEGIN:VEVENT
+UID:31408c78d01c0c78060d7e96752b5a248c922a85@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T213000Z
+DTEND:20270117T233000Z
+SUMMARY:The Host
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4:30pm\, 9:30pm\nDirected by Bong Joon-ho. With Bae Doon
+ a\, Byun Hee-Bong\, Ko Asung.\nhttps://brattlefilm.org/purchase/1807075/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807075/
+END:VEVENT
+BEGIN:VEVENT
+UID:65b21f9602b7dac4abdbcac76687f8fa9994072e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T153000Z
+DTEND:20270118T173000Z
+SUMMARY:Puppet Showplace Live: “The Loose Caboose” by Harry LaCoste (Ag
+ es 3-10)
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Belmont World Film Family Festival 2027 While Brookline’s Pup
+ pet Showplace Theater undergoes renovations\, the Family Festival is pleas
+ ed...\nhttps://brattlefilm.org/special_events/puppet-showplace/\nFrom Push
+ pin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/special_events/puppet-showplace/
+END:VEVENT
+BEGIN:VEVENT
+UID:23f62e4530c5f074c284c006ec6a8efe0fa40cce@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T171500Z
+DTEND:20270118T191500Z
+SUMMARY:Connect “The Dots” with Author Peter H. Reynolds (Ages 5-12+)
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Belmont World Film Family Festival 2027 In the spirit of Dr. Ma
+ rtin Luther King\, Jr.\, best-selling children’s author...\nhttps://brat
+ tlefilm.org/special_events/connect-the-dots-with-author-peter-h-reynolds-a
+ ges-5-12/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/special_events/connect-the-dots-with-author-pet
+ er-h-reynolds-ages-5-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:6bb3a84184eab90fa2fc5da7f10f89b8a35bfde3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T184500Z
+DTEND:20270118T204500Z
+SUMMARY:Short Film Program: Life Lessons (Age 8+)
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Belmont World Film Family Festival 2027 Five short films from t
+ hree continents\, including the first Kurdish film to...\nhttps://brattlef
+ ilm.org/special_events/short-film-program-life-lessons-age-8/\nFrom Pushpi
+ n Boston: https://pushpin.city/
+URL:https://brattlefilm.org/special_events/short-film-program-life-lessons-
+ age-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:fea751ba9af67ff49effbea52dfdb6de559a1952@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T203000Z
+DTEND:20270118T223000Z
+SUMMARY:CAC Teen Media Program presents "The Black Patriots: The Story of P
+ arting Ways" & Other Films (Age 8+)
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Belmont World Film Family Festival 2027 Be among the first to s
+ ee The Black Patriots: The Story of...\nhttps://brattlefilm.org/special_ev
+ ents/cac-teen-media-program-presents-the-black-patriots-the-story-of-parti
+ ng-ways-other-films/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/special_events/cac-teen-media-program-presents-
+ the-black-patriots-the-story-of-parting-ways-other-films/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9164f50c83f623cb62e975dc578582512aa71f9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T230000Z
+DTEND:20270119T010000Z
+SUMMARY:Singin' in the Rain
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Gene Kelly\, Stanley Donen. With Debbie Reynolds\, 
+ Donald O'Connor\, Gene Kelly.\nhttps://brattlefilm.org/purchase/1807081/\n
+ From Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807081/
+END:VEVENT
+BEGIN:VEVENT
+UID:c353e0047e622da5817f3b3dfb113a64631d19b3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270119T013000Z
+DTEND:20270119T033000Z
+SUMMARY:The Host
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Directed by Bong Joon-ho. With Bae Doona\, Byun Hee-Bong\, Ko A
+ sung.\nhttps://brattlefilm.org/purchase/1807082/\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807082/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e03c0d800d73f6c15211c43ffc39599331bd135@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270119T211500Z
+DTEND:20270119T231500Z
+SUMMARY:I Love Boosters
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4:15pm\, 6:30pm\, 8:45pm\nBooster: Somebody who steals c
+ lothes from a store and sells them at a discount price\, aka community ser
+ vice.\nhttps://brattlefilm.org/purchase/1807962/\nFrom Pushpin Boston: htt
+ ps://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807962/
+END:VEVENT
+BEGIN:VEVENT
+UID:ea58ae6e7d63b869aef736755e82791e2c0b14b9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270120T230000Z
+DTEND:20270121T010000Z
+SUMMARY:Harvard Book Store Welcomes Patricia Cornwell
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Harvard Book Store Welcomes Patricia Cornwell presenting Rapid 
+ and Fatal Harvard Book Store welcomes Patricia Cornwell—one of the...\nh
+ ttps://brattlefilm.org/special_events/harvard-book-store-welcomes-patricia
+ -cornwell/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/special_events/harvard-book-store-welcomes-patr
+ icia-cornwell/
+END:VEVENT
+BEGIN:VEVENT
+UID:16c424ea0fb0a5db61d1e0c3a6b12ef88ae7727f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270121T010000Z
+DTEND:20270121T030000Z
+SUMMARY:Maddie's Secret
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1807968/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807968/
+END:VEVENT
+BEGIN:VEVENT
+UID:c09b0e3e0a53a63426511ccf3fe6ba57caaa9328@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270121T210000Z
+DTEND:20270121T230000Z
+SUMMARY:The Only Living Pickpocket in New York
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4pm\, 8pm\nhttps://brattlefilm.org/purchase/1807970/\nFr
+ om Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807970/
+END:VEVENT
+BEGIN:VEVENT
+UID:0ccc2642feb34eb786b8f715923e0c9ae25e5f40@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270121T230000Z
+DTEND:20270122T010000Z
+SUMMARY:Late Fame
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Double feature with THE ONLY LIVING PICKPOCKET IN NEW YORK\nhtt
+ ps://brattlefilm.org/purchase/1807971/\nFrom Pushpin Boston: https://pushp
+ in.city/
+URL:https://brattlefilm.org/purchase/1807971/
+END:VEVENT
+BEGIN:VEVENT
+UID:e841cb8c74b86020a2431ec11228e4718d9f0149@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T030000Z
+DTEND:20270122T050000Z
+SUMMARY:Obsession
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:The only cure for obsession is violence.\nhttps://brattlefilm.o
+ rg/purchase/1807980/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807980/
+END:VEVENT
+BEGIN:VEVENT
+UID:efe20e74d738fd64f30578aca54668e8e559a66c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+SUMMARY:Fatherland
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 6pm\, 8pm\nWinner: Best Director\, 2026 Cannes Film Fest
+ ival Poland’s entry for the Best International Feature Film at the 2027.
+ ..\nhttps://brattlefilm.org/purchase/1807986/\nFrom Pushpin Boston: https:
+ //pushpin.city/
+URL:https://brattlefilm.org/purchase/1807986/
+END:VEVENT
+BEGIN:VEVENT
+UID:af88d9837590966f057e77fd9ee1909983d08e78@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T030000Z
+DTEND:20270123T050000Z
+SUMMARY:Obsession
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:The only cure for obsession is violence.\nhttps://brattlefilm.o
+ rg/purchase/1807985/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807985/
+END:VEVENT
+BEGIN:VEVENT
+UID:793eae33a054b8330e9d5e802b06a00b8635ad24@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T173000Z
+DTEND:20270123T193000Z
+SUMMARY:Fatherland
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Winner: Best Director\, 2026 Cannes Film Festival Poland’s en
+ try for the Best International Feature Film at the 2027...\nhttps://brattl
+ efilm.org/purchase/1807991/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807991/
+END:VEVENT
+BEGIN:VEVENT
+UID:18d297c2481c465d9b07be1203b53a846c69a0cc@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T193000Z
+DTEND:20270123T213000Z
+SUMMARY:Possible Love
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 2:30pm\, 6pm\nhttps://brattlefilm.org/purchase/1807992/\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807992/
+END:VEVENT
+BEGIN:VEVENT
+UID:038b925480093656cad31a8a13e4ee10e2f2a639@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T021500Z
+DTEND:20270124T041500Z
+SUMMARY:The Furious
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:THE FURIOUS is a jaw-dropping action film from master stunt coo
+ rdinator and director Kenji Tanigaki starring a who’s...\nhttps://brattl
+ efilm.org/purchase/1826758/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1826758/
+END:VEVENT
+BEGIN:VEVENT
+UID:39d3d8dd204527fec6116828df3ae26c95d934c4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
+SUMMARY:Possible Love
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1807997/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807997/
+END:VEVENT
+BEGIN:VEVENT
+UID:0c8999f2acf2173a13c2d76f58086c5c2641eef2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T203000Z
+DTEND:20270124T223000Z
+SUMMARY:The End of Oak Street
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 3:30pm\, 9:30pm\nDouble feature with HOPE • Where goes
+  the neighborhood.\nhttps://brattlefilm.org/purchase/1807999/\nFrom Pushpi
+ n Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1807999/
+END:VEVENT
+BEGIN:VEVENT
+UID:52346651ea4e678fd6bf509feec40222692b8b3f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T231500Z
+DTEND:20270125T011500Z
+SUMMARY:Hope
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Double feature with THE END OF OAK STREET • Is this how it en
+ ds?\nhttps://brattlefilm.org/purchase/1808000/\nFrom Pushpin Boston: https
+ ://pushpin.city/
+URL:https://brattlefilm.org/purchase/1808000/
+END:VEVENT
+BEGIN:VEVENT
+UID:7cf8075ef137a5b6f70beb310cfeef7219bfaf84@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270125T230000Z
+DTEND:20270126T010000Z
+SUMMARY:Elements of Cinema: Persona
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Free Screening and Discussion!\nhttps://brattlefilm.org/purchas
+ e/1808013/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1808013/
+END:VEVENT
+BEGIN:VEVENT
+UID:0bea4fa7a557361a8dbf2daa136eadc53199c38c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270126T020000Z
+DTEND:20270126T040000Z
+SUMMARY:Nirvanna the Band the Show the Movie
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1808025/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1808025/
+END:VEVENT
+BEGIN:VEVENT
+UID:d671ff9fedcfc9d8aa2e03abb9bc8d5081b759fd@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270126T230000Z
+DTEND:20270127T010000Z
+SUMMARY:Harvard Book Store Welcomes Robin D. G. Kelley
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Harvard Book Store Welcomes Robin D. G. Kelley presenting Makin
+ g a Killing: Capitalism\, Cops\, and the War on...\nhttps://brattlefilm.or
+ g/special_events/harvard-book-store-welcomes-robin-d-g-kelley/\nFrom Pushp
+ in Boston: https://pushpin.city/
+URL:https://brattlefilm.org/special_events/harvard-book-store-welcomes-robi
+ n-d-g-kelley/
+END:VEVENT
+BEGIN:VEVENT
+UID:c99f8cb0ab428504771ea53e4ec74dff082b58d2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270127T211500Z
+DTEND:20270127T231500Z
+SUMMARY:Is God Is
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4:15pm\, 9pm\nDouble feature with YOUR MOTHER YOUR MOTHE
+ R YOUR MOTHER • Make your daddy dead. Real dead.\nhttps://brattlefilm.or
+ g/purchase/1808049/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1808049/
+END:VEVENT
+BEGIN:VEVENT
+UID:4d43bd530a90a97fd3d40e5143dd73512dac2dc3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270127T233000Z
+DTEND:20270128T013000Z
+SUMMARY:Your Mother Your Mother Your Mother
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Double feature with IS GOD IS • To be a parent is to be at wa
+ r.\nhttps://brattlefilm.org/purchase/1808050/\nFrom Pushpin Boston: https:
+ //pushpin.city/
+URL:https://brattlefilm.org/purchase/1808050/
+END:VEVENT
+BEGIN:VEVENT
+UID:32092998abf0280199640b66c69be080979aeaeb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270129T020000Z
+DTEND:20270129T040000Z
+SUMMARY:Teenage Sex and Death at Camp Miasma
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1808056/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1808056/
+END:VEVENT
+BEGIN:VEVENT
+UID:553e0fd2e42362f736dae9a7332c704825fd1d7b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+SUMMARY:Blue Heron
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Presented by Strictly Brohibited • Special Intro & Discussion
+ \nhttps://brattlefilm.org/purchase/1808058/\nFrom Pushpin Boston: https://
+ pushpin.city/
+URL:https://brattlefilm.org/purchase/1808058/
+END:VEVENT
+BEGIN:VEVENT
+UID:870f1c5e1e8a08d692f10e31ece641ce143ab3e2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270130T023000Z
+DTEND:20270130T043000Z
+SUMMARY:Pillion
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Colin (Melling)\, a shy young man is swept off his feet when Ra
+ y (Skarsgård)\, an enigmatic\, impossibly handsome...\nhttps://brattlefil
+ m.org/purchase/1808059/\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1808059/
+END:VEVENT
+BEGIN:VEVENT
+UID:ac9ea5256b65d1dc9a7e5cb63a0f3a11aff2eeac@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270130T211500Z
+DTEND:20270130T231500Z
+SUMMARY:Coyote vs. Acme
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4:15pm\, 9:15pm\nThe movie ACME doesn't want you to see.
+ \nhttps://brattlefilm.org/purchase/1808062/\nFrom Pushpin Boston: https://
+ pushpin.city/
+URL:https://brattlefilm.org/purchase/1808062/
+END:VEVENT
+BEGIN:VEVENT
+UID:2078e1d31bb19b704540c2f4492c635c972e2198@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270131T210000Z
+DTEND:20270131T230000Z
+SUMMARY:Fjord
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4pm\, 7pm\nhttps://brattlefilm.org/purchase/1808067/\nFr
+ om Pushpin Boston: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1808067/
+END:VEVENT
+BEGIN:VEVENT
+UID:9d2dca86b6fb002ef73b7bcaa4f16c661ee4331d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270201T210000Z
+DTEND:20270201T230000Z
+SUMMARY:Filipiñana
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:Times: 4pm\, 6:30pm\nWinner: World Cinema Dramatic Special Jury
+  Award for Creative Vision\, Sundance Film Festival 2026 An exclusive coun
+ try club...\nhttps://brattlefilm.org/purchase/1808071/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1808071/
+END:VEVENT
+BEGIN:VEVENT
+UID:c8f98b9b8334895df22f185958ac428c7264f0df@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270202T020000Z
+DTEND:20270202T040000Z
+SUMMARY:It Ends
+LOCATION:The Brattle\, 40 Brattle St\, Cambridge\, MA 02138
+DESCRIPTION:https://brattlefilm.org/purchase/1808073/\nFrom Pushpin Boston:
+  https://pushpin.city/
+URL:https://brattlefilm.org/purchase/1808073/
+END:VEVENT
+END:VCALENDAR

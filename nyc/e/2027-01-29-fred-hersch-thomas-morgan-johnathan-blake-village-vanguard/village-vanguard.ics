@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:db110597de139a64dcabb9e7c3b86a7764e9e405@pushpin.city
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Fred Hersch / Thomas Morgan / Johnathan Blake
+LOCATION:Village Vanguard\, 178 Seventh Ave South\, New York\, NY 10014
+DESCRIPTION:https://vv.squadup.com/artists/fred-hersch-thomas-morgan-johnat
+ han-blake
+URL:https://vv.squadup.com/artists/fred-hersch-thomas-morgan-johnathan-blak
+ e
+END:VEVENT
+END:VCALENDAR

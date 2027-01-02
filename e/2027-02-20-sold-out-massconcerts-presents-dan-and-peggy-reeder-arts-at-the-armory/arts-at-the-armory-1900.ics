@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f2fa0488b0e8eb50b47909e761dc92892b9671d@pushpin.city
+DTSTAMP:20270220T000000Z
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+SUMMARY:[SOLD OUT] MassConcerts Presents Dan and Peggy Reeder
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+DESCRIPTION:https://artsatthearmory.org/events/massconcerts-presents-dan-an
+ d-peggy-reeder/
+URL:https://artsatthearmory.org/events/massconcerts-presents-dan-and-peggy-
+ reeder/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d86816eb9c103cc0303325a8f203dedc21b378fd@pushpin.city
+DTSTAMP:20270130T000000Z
+DTSTART:20270131T023000Z
+DTEND:20270131T043000Z
+SUMMARY:Scott Damgaard & The Bubbs
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

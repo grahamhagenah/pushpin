@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:11f93261f1a06ea6526265c69b446f84a6d7bdb0@pushpin.city
+DTSTAMP:20270328T000000Z
+DTSTART:20270328T233000Z
+DTEND:20270329T013000Z
+SUMMARY:Sona Jobarteh
+LOCATION:Academy of Music\, 274 Main St\, Northampton\, MA 01060
+DESCRIPTION:https://aomtheatre.com/aom_event/sona-jobarteh/
+URL:https://aomtheatre.com/aom_event/sona-jobarteh/
+END:VEVENT
+END:VCALENDAR

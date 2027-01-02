@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16f04fff1f1d103ca379e342b6f26ff5c080d057@pushpin.city
+DTSTAMP:20270122T000000Z
+DTSTART:20270123T021500Z
+DTEND:20270123T041500Z
+SUMMARY:Take Off + India Cabaret
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62474
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62474
+END:VEVENT
+END:VCALENDAR

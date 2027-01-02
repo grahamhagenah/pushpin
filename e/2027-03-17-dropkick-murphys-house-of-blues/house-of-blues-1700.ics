@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17a2927cd25f4563189358879f7bd5c9c860fba7@pushpin.city
+DTSTAMP:20270317T000000Z
+DTSTART:20270317T210000Z
+DTEND:20270317T230000Z
+SUMMARY:Dropkick Murphys
+LOCATION:House of Blues\, 15 Lansdowne St\, Boston\, MA 02215
+DESCRIPTION:https://www.ticketmaster.com/dropkick-murphys-boston-massachuse
+ tts-03-17-2027/event/01006539E0BB9980
+URL:https://www.ticketmaster.com/dropkick-murphys-boston-massachusetts-03-1
+ 7-2027/event/01006539E0BB9980
+END:VEVENT
+END:VCALENDAR

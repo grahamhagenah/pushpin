@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5bfd6a39425d1c9cc3b355bf6d9ee7b1ca8b3a0c@pushpin.city
+DTSTAMP:20270107T000000Z
+DTSTART:20270108T001500Z
+DTEND:20270108T021500Z
+SUMMARY:Chronovisor
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/chronovisor
+URL:https://drafthouse.com/boston/show/chronovisor
+END:VEVENT
+END:VCALENDAR

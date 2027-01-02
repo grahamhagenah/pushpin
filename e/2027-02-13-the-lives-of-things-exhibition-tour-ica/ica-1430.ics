@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:97b9725584615d201af726d04a2c1368abf670aa@pushpin.city
+DTSTAMP:20270213T000000Z
+DTSTART:20270213T193000Z
+DTEND:20270213T213000Z
+SUMMARY:The Lives of Things Exhibition Tour
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:https://www.icaboston.org/events/the-lives-of-things-exhibition
+ -tour/
+URL:https://www.icaboston.org/events/the-lives-of-things-exhibition-tour/
+END:VEVENT
+END:VCALENDAR

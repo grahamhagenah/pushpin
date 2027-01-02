@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f235488fd5819bcb88ec6ab493442716fee0dd2a@pushpin.city
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T204000Z
+DTEND:20270106T224000Z
+SUMMARY:Dune: Part Three
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/ae1a9c93-
+ 67db-55a3-8fce-53c8b4ea6196
+URL:https://booking.landmarktheatres.com/launch/ticketing/ae1a9c93-67db-55a
+ 3-8fce-53c8b4ea6196
+END:VEVENT
+END:VCALENDAR

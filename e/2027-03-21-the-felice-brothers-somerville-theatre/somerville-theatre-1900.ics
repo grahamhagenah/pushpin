@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9fe2c8fe9fa041ccf44a19a7992ba335da3db634@pushpin.city
+DTSTAMP:20270321T000000Z
+DTSTART:20270321T230000Z
+DTEND:20270322T010000Z
+SUMMARY:The Felice Brothers
+LOCATION:Somerville Theatre\, 55 Davis Square\, Somerville\, MA 02144
+DESCRIPTION:https://www.somervilletheatre.com/production/the-felice-brother
+ s/
+URL:https://www.somervilletheatre.com/production/the-felice-brothers/
+END:VEVENT
+END:VCALENDAR

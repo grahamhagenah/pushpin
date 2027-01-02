@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee0434b978e12300f1cd78c1572b5e26e6b32d8a@pushpin.city
+DTSTAMP:20270207T000000Z
+DTSTART:20270207T233000Z
+DTEND:20270208T013000Z
+SUMMARY:Melissa Kassel & Tom Zicarelli Group
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/2/7/melissa-kassel-tom-z
+ icarelli-group
+URL:https://www.lilypadinman.com/home/2027/2/7/melissa-kassel-tom-zicarelli
+ -group
+END:VEVENT
+END:VCALENDAR

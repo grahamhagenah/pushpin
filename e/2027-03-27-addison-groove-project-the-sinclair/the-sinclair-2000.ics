@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad3101d4e9a0c74e2d20cd4c071f0c7bcb168c3c@pushpin.city
+DTSTAMP:20270327T000000Z
+DTSTART:20270328T000000Z
+DTEND:20270328T020000Z
+SUMMARY:Addison Groove Project
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1701018
+URL:https://www.sinclaircambridge.com/events/detail/1701018
+END:VEVENT
+END:VCALENDAR

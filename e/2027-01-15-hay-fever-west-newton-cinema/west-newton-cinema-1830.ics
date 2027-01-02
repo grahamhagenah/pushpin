@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e94e98454f1036f8c2c951e0fcf9c47ed6abe71a@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T233000Z
+DTEND:20270116T013000Z
+SUMMARY:Hay Fever
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/hay-fever-nt-live
+URL:https://www.westnewtoncinema.com/movie/hay-fever-nt-live
+END:VEVENT
+END:VCALENDAR

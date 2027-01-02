@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8b7b9bd646463d52a71f443d00d8011d5babc4ef@pushpin.city
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T233000Z
+DTEND:20270114T013000Z
+SUMMARY:Trash Baby
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/trash-baby/
+URL:https://nitehawkcinema.com/williamsburg/movies/trash-baby/
+END:VEVENT
+END:VCALENDAR

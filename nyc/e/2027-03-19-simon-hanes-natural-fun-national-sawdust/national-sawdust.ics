@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c832268e3e8a5749f7b30aef58587fa98f113bdb@pushpin.city
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Simon Hanes: NATURAL FUN
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/simon-hanes-natural-fun-3
+ -19-2027
+URL:https://www.nationalsawdust.org/event/simon-hanes-natural-fun-3-19-2027
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f8d106962b94486fd2e9427ffe5f4597ea2fa952@pushpin.city
+DTSTAMP:20270119T000000Z
+DTSTART:20270119T234500Z
+DTEND:20270120T014500Z
+SUMMARY:Beauty and the Beast / LA Belle Et LA Bête
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62647
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62647
+END:VEVENT
+END:VCALENDAR

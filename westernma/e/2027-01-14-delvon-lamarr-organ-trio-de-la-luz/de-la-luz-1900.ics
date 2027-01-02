@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fb86bba7d9c280cbcb5acd42924f362cb8ed5065@pushpin.city
+DTSTAMP:20270114T000000Z
+DTSTART:20270115T000000Z
+DTEND:20270115T020000Z
+SUMMARY:Delvon Lamarr Organ Trio
+LOCATION:De La Luz\, 114 Race St\, Holyoke\, MA 01040
+DESCRIPTION:https://delaluz.org/events/delvon-lamarr-organ-trio
+URL:https://delaluz.org/events/delvon-lamarr-organ-trio
+END:VEVENT
+END:VCALENDAR

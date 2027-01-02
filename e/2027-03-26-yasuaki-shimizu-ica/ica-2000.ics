@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:006b43f5da13c4de27c3a93c49591fe872fd739e@pushpin.city
+DTSTAMP:20270326T000000Z
+DTSTART:20270327T000000Z
+DTEND:20270327T020000Z
+SUMMARY:Yasuaki Shimizu
+LOCATION:ICA\, 25 Harbor Shore Dr\, Boston\, MA 02210
+DESCRIPTION:https://www.icaboston.org/events/yasuaki-shimizu/
+URL:https://www.icaboston.org/events/yasuaki-shimizu/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:47fd0a7e4424e1c207ff7c7d8fd0facc5013c95f@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T210000Z
+DTEND:20270102T230000Z
+SUMMARY:CitySpace Bluegrass & Community Day
+LOCATION:CitySpace\, 43 Main St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.cityspaceeasthampton.org/all-events/
+URL:https://www.cityspaceeasthampton.org/all-events/
+END:VEVENT
+END:VCALENDAR

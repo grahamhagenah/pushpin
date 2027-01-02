@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12518d29e24cc6bf0f56b35e33bbb93b04eef75f@pushpin.city
+DTSTAMP:20270116T000000Z
+DTSTART:20270116T180000Z
+DTEND:20270116T200000Z
+SUMMARY:MACBETH
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:https://sheatheater.org/d/23358/Young-Shakespeare-Players-Prese
+ nts-MACBETH
+URL:https://sheatheater.org/d/23358/Young-Shakespeare-Players-Presents-MACB
+ ETH
+END:VEVENT
+END:VCALENDAR

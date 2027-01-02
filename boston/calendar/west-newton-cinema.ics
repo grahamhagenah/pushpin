@@ -1,0 +1,966 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · West Newton Cinema
+X-WR-CALDESC:What’s coming up at West Newton Cinema\, from Pushpin Boston
+ .
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:e05db6503049b23565d56455c22cf5680786342d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T180000Z
+DTEND:20270102T200000Z
+SUMMARY:The Debut
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 1pm\, 3:45pm\, 6:30pm\nWhen Mona Friedman is cast in a b
+ it part at a small community theater\, she transforms from a shy\, unassum
+ ing housewife into a zealous method actor willing to do anything to protec
+ t the artistic integrity of her marginal role—even if it means waging wa
+ r against the show’s domineering director.\nhttps://www.westnewtoncinema
+ .com/movie/the-debut\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:97da1528f4c66736ff93a41b57c89799fea1a777@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T181500Z
+DTEND:20270102T201500Z
+SUMMARY:Dune: Part Three
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 1:15pm\, 3:15pm\, 6:45pm\nFrom Warner Bros. Pictures and
+  Legendary Pictures comes Dune: Part Three\, bringing Academy Award-nomina
+ ted filmmaker Denis Villeneuve’s epic trilogy to a breathtaking conclusi
+ on.\nhttps://www.westnewtoncinema.com/movie/dune-part-three\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:20575f47be44d1feb7bd78717fedaab397afb585@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T181500Z
+DTEND:20270102T201500Z
+SUMMARY:Werwulf
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 1:15pm\, 4:15pm\, 7:15pm\nWitness Robert Eggers’ most 
+ visceral and haunting experience yet. Focus Features presents WERWULF\, a 
+ harrowing tale of devotion\, damnation and the devil within.\nhttps://www.
+ westnewtoncinema.com/movie/werwulf\nFrom Pushpin Boston: https://pushpin.c
+ ity/
+URL:https://www.westnewtoncinema.com/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:1fb193a4db61eb7a93c2dcf1b321d0259f80c853@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T203000Z
+DTEND:20270102T223000Z
+SUMMARY:Jumanji: Open World
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:30pm\, 6:30pm\nThis Christmas\, Dwayne Johnson\, Jack 
+ Black\, Kevin Hart\, and Karen Gillan are reunited in Jumanji: Open World\
+ , the hilarious final installment of the globally beloved action-adventure
+  trilogy. Our heroes have escaped the perilous jungles of Jumanji before\,
+  but this time Jumanji breaks free of its console\, unleashing its chaos i
+ nto our world.\nhttps://www.westnewtoncinema.com/movie/jumanji-open-world\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:b6062c46f28cd7e7a1d4e5839c78c60db6bf629a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T204500Z
+DTEND:20270102T224500Z
+SUMMARY:Minotaur
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Intrigue\, corruption\, betrayal\, survival: the walls of the m
+ aze are closing in.\nhttps://www.westnewtoncinema.com/movie/minotaur\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:ec707d0e7b58193243051dd0bb5b013f88d0885c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T213000Z
+DTEND:20270102T233000Z
+SUMMARY:Elsinore
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4:30pm\, 7:15pm\nThe deeply emotional and inspirational 
+ true story of Ian Charleson\, a gifted actor whose greatest challenge beco
+ mes his greatest triumph. Facing his own mortality with unflinching honest
+ y\, wit\, and grace\, Charleson delivers a courageous performance that bec
+ omes a source of healing and inspiration for those around him.\nhttps://ww
+ w.westnewtoncinema.com/movie/elsinore\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://www.westnewtoncinema.com/movie/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:ad4b04c0e6351fae008ecbf2a4b1a42f984cb10f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Behemoth!
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:A gifted cellist\, Alex Serian (Pedro Pascal)\, returns home to
+  Los Angeles after 20 years on the road.\nhttps://www.westnewtoncinema.com
+ /movie/behemoth\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:868acda7b18772d66df26d21ef635c671f1d5d1c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Behemoth!
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 12:30pm\, 7pm\nA gifted cellist\, Alex Serian (Pedro Pas
+ cal)\, returns home to Los Angeles after 20 years on the road.\nhttps://ww
+ w.westnewtoncinema.com/movie/behemoth\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://www.westnewtoncinema.com/movie/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:a50793829066f7b5d1df39fb8016650914168957@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Elsinore
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 12:30pm\, 4:30pm\, 7:15pm\nThe deeply emotional and insp
+ irational true story of Ian Charleson\, a gifted actor whose greatest chal
+ lenge becomes his greatest triumph. Facing his own mortality with unflinch
+ ing honesty\, wit\, and grace\, Charleson delivers a courageous performanc
+ e that becomes a source of healing and inspiration for those around him.\n
+ https://www.westnewtoncinema.com/movie/elsinore\nFrom Pushpin Boston: http
+ s://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:87d9ead627ea516f7a560803b88a0db4d1dd157c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Jumanji: Open World
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 12:30pm\, 3:30pm\, 6:30pm\nThis Christmas\, Dwayne Johns
+ on\, Jack Black\, Kevin Hart\, and Karen Gillan are reunited in Jumanji: O
+ pen World\, the hilarious final installment of the globally beloved action
+ -adventure trilogy. Our heroes have escaped the perilous jungles of Jumanj
+ i before\, but this time Jumanji breaks free of its console\, unleashing i
+ ts chaos into our world.\nhttps://www.westnewtoncinema.com/movie/jumanji-o
+ pen-world\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:48d79183e3e9a1ec74c95d23b0f568764368e70a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T174500Z
+DTEND:20270103T194500Z
+SUMMARY:Werwulf
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 12:45pm\, 3:45pm\, 7pm\nWitness Robert Eggers’ most vi
+ sceral and haunting experience yet. Focus Features presents WERWULF\, a ha
+ rrowing tale of devotion\, damnation and the devil within.\nhttps://www.we
+ stnewtoncinema.com/movie/werwulf\nFrom Pushpin Boston: https://pushpin.cit
+ y/
+URL:https://www.westnewtoncinema.com/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:e1af3133ef6ee8e990bac9395612cda9431219c2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T180000Z
+DTEND:20270103T200000Z
+SUMMARY:The Debut
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 1pm\, 3:45pm\, 6:30pm\nWhen Mona Friedman is cast in a b
+ it part at a small community theater\, she transforms from a shy\, unassum
+ ing housewife into a zealous method actor willing to do anything to protec
+ t the artistic integrity of her marginal role—even if it means waging wa
+ r against the show’s domineering director.\nhttps://www.westnewtoncinema
+ .com/movie/the-debut\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:9bdf38b1febf2950ac63a790cd2eaea4a08f5da8@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T181500Z
+DTEND:20270103T201500Z
+SUMMARY:Dune: Part Three
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 1:15pm\, 3:15pm\, 6:45pm\nFrom Warner Bros. Pictures and
+  Legendary Pictures comes Dune: Part Three\, bringing Academy Award-nomina
+ ted filmmaker Denis Villeneuve’s epic trilogy to a breathtaking conclusi
+ on.\nhttps://www.westnewtoncinema.com/movie/dune-part-three\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:93acb26b200baf317d5cf949b93f90e55c3ab315@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T204500Z
+DTEND:20270103T224500Z
+SUMMARY:Minotaur
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Intrigue\, corruption\, betrayal\, survival: the walls of the m
+ aze are closing in.\nhttps://www.westnewtoncinema.com/movie/minotaur\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:fb936ada5fbd1139e4b8113c3e7bb0730f629043@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T201500Z
+DTEND:20270104T221500Z
+SUMMARY:Dune: Part Three
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:15pm\, 6:45pm\nFrom Warner Bros. Pictures and Legendar
+ y Pictures comes Dune: Part Three\, bringing Academy Award-nominated filmm
+ aker Denis Villeneuve’s epic trilogy to a breathtaking conclusion.\nhttp
+ s://www.westnewtoncinema.com/movie/dune-part-three\nFrom Pushpin Boston: h
+ ttps://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:83c4d42f57e90e2ecb1c9213655ed3d1e009ad1d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T201500Z
+DTEND:20270104T221500Z
+SUMMARY:Jumanji: Open World
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:15pm\, 6:15pm\nThis Christmas\, Dwayne Johnson\, Jack 
+ Black\, Kevin Hart\, and Karen Gillan are reunited in Jumanji: Open World\
+ , the hilarious final installment of the globally beloved action-adventure
+  trilogy. Our heroes have escaped the perilous jungles of Jumanji before\,
+  but this time Jumanji breaks free of its console\, unleashing its chaos i
+ nto our world.\nhttps://www.westnewtoncinema.com/movie/jumanji-open-world\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:26492dfff8d332da088cdde7f4c102d656e05fe5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T204500Z
+DTEND:20270104T224500Z
+SUMMARY:The Debut
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:45pm\, 6:30pm\nWhen Mona Friedman is cast in a bit par
+ t at a small community theater\, she transforms from a shy\, unassuming ho
+ usewife into a zealous method actor willing to do anything to protect the 
+ artistic integrity of her marginal role—even if it means waging war agai
+ nst the show’s domineering director.\nhttps://www.westnewtoncinema.com/m
+ ovie/the-debut\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:074b1aa45a23bda57e673aa51edd8f6462dbb520@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T210000Z
+DTEND:20270104T230000Z
+SUMMARY:Behemoth!
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:A gifted cellist\, Alex Serian (Pedro Pascal)\, returns home to
+  Los Angeles after 20 years on the road.\nhttps://www.westnewtoncinema.com
+ /movie/behemoth\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:c709ce01dc89dcdbf0c3bd25d1143edca8413e21@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T210000Z
+DTEND:20270104T230000Z
+SUMMARY:Werwulf
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4pm\, 7pm\nWitness Robert Eggers’ most visceral and ha
+ unting experience yet. Focus Features presents WERWULF\, a harrowing tale 
+ of devotion\, damnation and the devil within.\nhttps://www.westnewtoncinem
+ a.com/movie/werwulf\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:704ba83605aa51ead6b6df6d5653c42ca75e79f4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T213000Z
+DTEND:20270104T233000Z
+SUMMARY:Elsinore
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4:30pm\, 7:15pm\nThe deeply emotional and inspirational 
+ true story of Ian Charleson\, a gifted actor whose greatest challenge beco
+ mes his greatest triumph. Facing his own mortality with unflinching honest
+ y\, wit\, and grace\, Charleson delivers a courageous performance that bec
+ omes a source of healing and inspiration for those around him.\nhttps://ww
+ w.westnewtoncinema.com/movie/elsinore\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://www.westnewtoncinema.com/movie/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:b1355b74b6f36cd3467490616dcffa69b42a6363@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T000000Z
+DTEND:20270105T020000Z
+SUMMARY:Minotaur
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Intrigue\, corruption\, betrayal\, survival: the walls of the m
+ aze are closing in.\nhttps://www.westnewtoncinema.com/movie/minotaur\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:1de27b992ae9f5d1e7a1ff52576fae2e4967b376@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T201500Z
+DTEND:20270105T221500Z
+SUMMARY:Dune: Part Three
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:15pm\, 6:45pm\nFrom Warner Bros. Pictures and Legendar
+ y Pictures comes Dune: Part Three\, bringing Academy Award-nominated filmm
+ aker Denis Villeneuve’s epic trilogy to a breathtaking conclusion.\nhttp
+ s://www.westnewtoncinema.com/movie/dune-part-three\nFrom Pushpin Boston: h
+ ttps://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:528fcbe80ee5ec4948c9041db6381a2c7c6c309e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T201500Z
+DTEND:20270105T221500Z
+SUMMARY:Jumanji: Open World
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:15pm\, 6:15pm\nThis Christmas\, Dwayne Johnson\, Jack 
+ Black\, Kevin Hart\, and Karen Gillan are reunited in Jumanji: Open World\
+ , the hilarious final installment of the globally beloved action-adventure
+  trilogy. Our heroes have escaped the perilous jungles of Jumanji before\,
+  but this time Jumanji breaks free of its console\, unleashing its chaos i
+ nto our world.\nhttps://www.westnewtoncinema.com/movie/jumanji-open-world\
+ nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:d257163a9baa7caedc43d2fac85da535ee792d61@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T204500Z
+DTEND:20270105T224500Z
+SUMMARY:The Debut
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:45pm\, 6:30pm\nWhen Mona Friedman is cast in a bit par
+ t at a small community theater\, she transforms from a shy\, unassuming ho
+ usewife into a zealous method actor willing to do anything to protect the 
+ artistic integrity of her marginal role—even if it means waging war agai
+ nst the show’s domineering director.\nhttps://www.westnewtoncinema.com/m
+ ovie/the-debut\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:d70ed5f98b68d6d83c40da4136786c2e44c9294f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T210000Z
+DTEND:20270105T230000Z
+SUMMARY:Behemoth!
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:A gifted cellist\, Alex Serian (Pedro Pascal)\, returns home to
+  Los Angeles after 20 years on the road.\nhttps://www.westnewtoncinema.com
+ /movie/behemoth\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:eef279a81f5d22c38d9fa78a140d844f137be28b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T210000Z
+DTEND:20270105T230000Z
+SUMMARY:Werwulf
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4pm\, 7pm\nWitness Robert Eggers’ most visceral and ha
+ unting experience yet. Focus Features presents WERWULF\, a harrowing tale 
+ of devotion\, damnation and the devil within.\nhttps://www.westnewtoncinem
+ a.com/movie/werwulf\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:f975ff068b2f35dcfb1087b1d911dd0ee1a38654@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T213000Z
+DTEND:20270105T233000Z
+SUMMARY:Elsinore
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4:30pm\, 7:15pm\nThe deeply emotional and inspirational 
+ true story of Ian Charleson\, a gifted actor whose greatest challenge beco
+ mes his greatest triumph. Facing his own mortality with unflinching honest
+ y\, wit\, and grace\, Charleson delivers a courageous performance that bec
+ omes a source of healing and inspiration for those around him.\nhttps://ww
+ w.westnewtoncinema.com/movie/elsinore\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://www.westnewtoncinema.com/movie/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:4ef47313bd0ec29aebd9a26c493b0017ccd00a11@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T000000Z
+DTEND:20270106T020000Z
+SUMMARY:Minotaur
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Intrigue\, corruption\, betrayal\, survival: the walls of the m
+ aze are closing in.\nhttps://www.westnewtoncinema.com/movie/minotaur\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:af35a4d8fd15989ce930eb745ef3bd0a9bfed8aa@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T201500Z
+DTEND:20270106T221500Z
+SUMMARY:Dune: Part Three
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:15pm\, 6:45pm\nFrom Warner Bros. Pictures and Legendar
+ y Pictures comes Dune: Part Three\, bringing Academy Award-nominated filmm
+ aker Denis Villeneuve’s epic trilogy to a breathtaking conclusion.\nhttp
+ s://www.westnewtoncinema.com/movie/dune-part-three\nFrom Pushpin Boston: h
+ ttps://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:84e2e2361c874e2fb2859c048d02dac94a89e2c2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T201500Z
+DTEND:20270106T221500Z
+SUMMARY:Jumanji: Open World
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:15pm\, 6pm\nThis Christmas\, Dwayne Johnson\, Jack Bla
+ ck\, Kevin Hart\, and Karen Gillan are reunited in Jumanji: Open World\, t
+ he hilarious final installment of the globally beloved action-adventure tr
+ ilogy. Our heroes have escaped the perilous jungles of Jumanji before\, bu
+ t this time Jumanji breaks free of its console\, unleashing its chaos into
+  our world.\nhttps://www.westnewtoncinema.com/movie/jumanji-open-world\nFr
+ om Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:7f0956673cdca0c78191af405b761794338271bd@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T204500Z
+DTEND:20270106T224500Z
+SUMMARY:Behemoth!
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:A gifted cellist\, Alex Serian (Pedro Pascal)\, returns home to
+  Los Angeles after 20 years on the road.\nhttps://www.westnewtoncinema.com
+ /movie/behemoth\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:9e9ed1c2d45a315a6dd04a38df07ff37467956c7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T204500Z
+DTEND:20270106T224500Z
+SUMMARY:The Debut
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:45pm\, 6:30pm\nWhen Mona Friedman is cast in a bit par
+ t at a small community theater\, she transforms from a shy\, unassuming ho
+ usewife into a zealous method actor willing to do anything to protect the 
+ artistic integrity of her marginal role—even if it means waging war agai
+ nst the show’s domineering director.\nhttps://www.westnewtoncinema.com/m
+ ovie/the-debut\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:2c0efff9ce8329d04dd53f8c7316698c46a80770@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T210000Z
+DTEND:20270106T230000Z
+SUMMARY:Werwulf
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4pm\, 7pm\nWitness Robert Eggers’ most visceral and ha
+ unting experience yet. Focus Features presents WERWULF\, a harrowing tale 
+ of devotion\, damnation and the devil within.\nhttps://www.westnewtoncinem
+ a.com/movie/werwulf\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:051278cc0ed8797d6bc84f9b11773ca08d4ee109@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T213000Z
+DTEND:20270106T233000Z
+SUMMARY:Elsinore
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4:30pm\, 7:15pm\nThe deeply emotional and inspirational 
+ true story of Ian Charleson\, a gifted actor whose greatest challenge beco
+ mes his greatest triumph. Facing his own mortality with unflinching honest
+ y\, wit\, and grace\, Charleson delivers a courageous performance that bec
+ omes a source of healing and inspiration for those around him.\nhttps://ww
+ w.westnewtoncinema.com/movie/elsinore\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://www.westnewtoncinema.com/movie/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:e06dc3803548f3dd1fbb51e33a56802ef7b75dae@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T234500Z
+DTEND:20270107T014500Z
+SUMMARY:Minotaur
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Intrigue\, corruption\, betrayal\, survival: the walls of the m
+ aze are closing in.\nhttps://www.westnewtoncinema.com/movie/minotaur\nFrom
+  Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:de3c1735d0f3b53fca0b9de4a1aed25837c41f7c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T204500Z
+DTEND:20270107T224500Z
+SUMMARY:The Debut
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:45pm\, 7:30pm\nWhen Mona Friedman is cast in a bit par
+ t at a small community theater\, she transforms from a shy\, unassuming ho
+ usewife into a zealous method actor willing to do anything to protect the 
+ artistic integrity of her marginal role—even if it means waging war agai
+ nst the show’s domineering director.\nhttps://www.westnewtoncinema.com/m
+ ovie/the-debut\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:2b670ed5a6a1c8c763db5441f8ea618b8cf4647b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T210000Z
+DTEND:20270107T230000Z
+SUMMARY:Artificial
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4pm\, 6:30pm\nFollows the confusing firing and rehiring 
+ cycle of Sam Altman at OpenAI where the board gained control of the compan
+ y and removed him\, and Altman still returned.\nhttps://www.westnewtoncine
+ ma.com/movie/artificial\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:cf2a24d44ced03234b7ca72d67aaa053647c4989@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T210000Z
+DTEND:20270107T230000Z
+SUMMARY:Jumanji: Open World
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:This Christmas\, Dwayne Johnson\, Jack Black\, Kevin Hart\, and
+  Karen Gillan are reunited in Jumanji: Open World\, the hilarious final in
+ stallment of the globally beloved action-adventure trilogy. Our heroes hav
+ e escaped the perilous jungles of Jumanji before\, but this time Jumanji b
+ reaks free of its console\, unleashing its chaos into our world.\nhttps://
+ www.westnewtoncinema.com/movie/jumanji-open-world\nFrom Pushpin Boston: ht
+ tps://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/jumanji-open-world
+END:VEVENT
+BEGIN:VEVENT
+UID:11927cf2fba36f8ccb5b3a39f8ce32b3cbcf2e1f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T211500Z
+DTEND:20270107T231500Z
+SUMMARY:Dune: Part Three
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:From Warner Bros. Pictures and Legendary Pictures comes Dune: P
+ art Three\, bringing Academy Award-nominated filmmaker Denis Villeneuve’
+ s epic trilogy to a breathtaking conclusion.\nhttps://www.westnewtoncinema
+ .com/movie/dune-part-three\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:e5216716aa89d674f43f435ddb4400c28f57c0bd@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T211500Z
+DTEND:20270107T231500Z
+SUMMARY:Werwulf
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4:15pm\, 7:15pm\nWitness Robert Eggers’ most visceral 
+ and haunting experience yet. Focus Features presents WERWULF\, a harrowing
+  tale of devotion\, damnation and the devil within.\nhttps://www.westnewto
+ ncinema.com/movie/werwulf\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:1b42c288f280feb4f30305e34b8f04bc2941974c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T214500Z
+DTEND:20270107T234500Z
+SUMMARY:Elsinore
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4:45pm\, 7:30pm\nThe deeply emotional and inspirational 
+ true story of Ian Charleson\, a gifted actor whose greatest challenge beco
+ mes his greatest triumph. Facing his own mortality with unflinching honest
+ y\, wit\, and grace\, Charleson delivers a courageous performance that bec
+ omes a source of healing and inspiration for those around him.\nhttps://ww
+ w.westnewtoncinema.com/movie/elsinore\nFrom Pushpin Boston: https://pushpi
+ n.city/
+URL:https://www.westnewtoncinema.com/movie/elsinore
+END:VEVENT
+BEGIN:VEVENT
+UID:47111c36b095078557741fdfb18d414768908ea4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+SUMMARY:Tender Loving Care
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Amy\, a government child protection worker\, moves back with he
+ r upbeat best friend Rosie\, a social services officer facing daily anger 
+ and resentment. Amy's aging parents worry about her happiness while dealin
+ g with their own crisis.\nhttps://www.westnewtoncinema.com/movie/tender-lo
+ ving-care\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd71627d7f56d525f446319356f645f494fb3c4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T001500Z
+DTEND:20270108T021500Z
+SUMMARY:Behemoth!
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:A gifted cellist\, Alex Serian (Pedro Pascal)\, returns home to
+  Los Angeles after 20 years on the road.\nhttps://www.westnewtoncinema.com
+ /movie/behemoth\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/behemoth
+END:VEVENT
+BEGIN:VEVENT
+UID:ad194baefe994e6ae219b553e63d546778a8477a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T210000Z
+DTEND:20270108T230000Z
+SUMMARY:Tender Loving Care
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4pm\, 7pm\nAmy\, a government child protection worker\, 
+ moves back with her upbeat best friend Rosie\, a social services officer f
+ acing daily anger and resentment. Amy's aging parents worry about her happ
+ iness while dealing with their own crisis.\nhttps://www.westnewtoncinema.c
+ om/movie/tender-loving-care\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:58c0642afe43bfc52962d7a06ebcec8e53897148@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T211500Z
+DTEND:20270108T231500Z
+SUMMARY:Artificial
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 4:15pm\, 7:30pm\nFollows the confusing firing and rehiri
+ ng cycle of Sam Altman at OpenAI where the board gained control of the com
+ pany and removed him\, and Altman still returned.\nhttps://www.westnewtonc
+ inema.com/movie/artificial\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:225e3326cc7019550953155a516ad5b568b29f4d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T173000Z
+DTEND:20270109T193000Z
+SUMMARY:Artificial
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 12:30pm\, 4:15pm\, 7:30pm\nFollows the confusing firing 
+ and rehiring cycle of Sam Altman at OpenAI where the board gained control 
+ of the company and removed him\, and Altman still returned.\nhttps://www.w
+ estnewtoncinema.com/movie/artificial\nFrom Pushpin Boston: https://pushpin
+ .city/
+URL:https://www.westnewtoncinema.com/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:ed59a6e020456cb29b80208bf60e65dbcd5da5e0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T181500Z
+DTEND:20270109T201500Z
+SUMMARY:Tender Loving Care
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 1:15pm\, 4pm\, 7pm\nAmy\, a government child protection 
+ worker\, moves back with her upbeat best friend Rosie\, a social services 
+ officer facing daily anger and resentment. Amy's aging parents worry about
+  her happiness while dealing with their own crisis.\nhttps://www.westnewto
+ ncinema.com/movie/tender-loving-care\nFrom Pushpin Boston: https://pushpin
+ .city/
+URL:https://www.westnewtoncinema.com/movie/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:bf2a5c07bee740011c4c1e9f103245de76513187@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T233000Z
+DTEND:20270110T013000Z
+SUMMARY:Metropolis (1927) - Extended Centenary Edition
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:100th Anniversary Screening\nhttps://www.westnewtoncinema.com/m
+ ovie/metropolis-1927-extended-centenary-edition\nFrom Pushpin Boston: http
+ s://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/metropolis-1927-extended-centena
+ ry-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:c223ed7b72967efdc552016d82079f57a7745492@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T180000Z
+DTEND:20270110T200000Z
+SUMMARY:Behind the Screen: Artificial
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Artificial follows the confusing firing and rehiring cycle of S
+ am Altman at OpenAI where the board gained control of the company and remo
+ ved him\, and Altman still returned.\nhttps://www.westnewtoncinema.com/mov
+ ie/behind-the-screen-artificial\nFrom Pushpin Boston: https://pushpin.city
+ /
+URL:https://www.westnewtoncinema.com/movie/behind-the-screen-artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb386b6cad7fc267f6dab1d9539c0aaa5855672@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T181500Z
+DTEND:20270110T201500Z
+SUMMARY:Tender Loving Care
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 1:15pm\, 4pm\, 7pm\nAmy\, a government child protection 
+ worker\, moves back with her upbeat best friend Rosie\, a social services 
+ officer facing daily anger and resentment. Amy's aging parents worry about
+  her happiness while dealing with their own crisis.\nhttps://www.westnewto
+ ncinema.com/movie/tender-loving-care\nFrom Pushpin Boston: https://pushpin
+ .city/
+URL:https://www.westnewtoncinema.com/movie/tender-loving-care
+END:VEVENT
+BEGIN:VEVENT
+UID:97bcff8ce263c88dc73eb05028385b072a4f5d52@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T201500Z
+DTEND:20270110T221500Z
+SUMMARY:Artificial
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Times: 3:15pm\, 6:30pm\nFollows the confusing firing and rehiri
+ ng cycle of Sam Altman at OpenAI where the board gained control of the com
+ pany and removed him\, and Altman still returned.\nhttps://www.westnewtonc
+ inema.com/movie/artificial\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:b637ebcbe9cf3aefc7a862a7128f79cfd3c68a0b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T000000Z
+DTEND:20270115T020000Z
+SUMMARY:Ty Burr's Movie Club: The Graduate
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:"Landing like a bombshell in 1967\, “The Graduate” rendered
+  the generational divide of the 1960s explicit: After this movie\, no one 
+ could doubt what was going on\, not the parents and certainly not their ch
+ ildren. But the genius of Mike Nichols’s film is how it got everyone roo
+ ting for the college kid marooned in a world of plastics\, drifting into a
+ n affair with an older woman while falling in love with her daughter. Dust
+ in Hoffman was a whole new thing in Hollywood: a movie hero who looked lik
+ e your cousin Melvin. (While the studio executives shook their head over t
+ his dumpy\, nasal actor with a beak like a baby ostrich\, everyone under t
+ hirty looked at Hoffman and said\, Yes. That’s me.) Anne Bancroft took h
+ er career to a whole new level as the proto-MILF Mrs. Robinson\, and Katha
+ rine Ross will forever be remembered as Elaine\, facing an unknown future 
+ from the back of a bus in a wedding dress. Simon and Garfunkel’s score p
+ rovides the sweetness while Buck Henry’s screenplay delivers the spice. 
+ Parents: we dare you to take your college-age kids to see this."\nhttps://
+ www.westnewtoncinema.com/movie/the-graduate\nFrom Pushpin Boston: https://
+ pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/the-graduate
+END:VEVENT
+BEGIN:VEVENT
+UID:f0d1b0c41a369b987607911cb22cf241f76d5b6a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T233000Z
+DTEND:20270116T013000Z
+SUMMARY:All of a Sudden
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Marie-Lou Fontaine\, director of a nursing home in the Paris su
+ burbs\, defies convention by adopting the ‘Humanitude’ method despite 
+ her team’s resistance. Her encounter with Mari Morisaki\, a terminally i
+ ll Japanese playwright\, transforms her life. Together\, they turn the fac
+ ility into a symbol of resistance and humanity against the system’s limi
+ ts.\nhttps://www.westnewtoncinema.com/movie/all-of-a-sudden\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:ce2b39fdc38fe916d03066ddfedf47fdecd35ef2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T233000Z
+DTEND:20270116T013000Z
+SUMMARY:Hay Fever
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Emmy and Tony winner Christine Baranski makes her West End debu
+ t alongside Academy Award-nominated stage and screen legend Richard E. Gra
+ nt in Noël Coward’s irresistible comedy.\nhttps://www.westnewtoncinema.
+ com/movie/hay-fever-nt-live\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/hay-fever-nt-live
+END:VEVENT
+BEGIN:VEVENT
+UID:0af0e99cd185da82bde869832f20d56e6ce6b32e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Rose
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:We only imagine and invent ourselves.\nhttps://www.westnewtonci
+ nema.com/movie/rose\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/rose
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac15995e867ac5c66ef830a500aa9f2926ffe51@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+SUMMARY:Everybody Digs Bill Evans
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:June 1961\, New York. Legendary jazz pianist Bill Evans has fou
+ nd his musical voice and created the perfect trio\, including bass player 
+ Scott LaFaro\, his musical soulmate. A residency at New York’s Village V
+ anguard culminates in the live taping of two of the greatest jazz records 
+ of all time in one day. Days later\, LaFaro dies tragically in a car crash
+ . Numb with grief\, Evans stops playing for the first time since childhood
+ . This is the story of what happened next for one of the most influential 
+ and gifted figures in 20th Century music. Grant Gee won Best Director at t
+ he 2026 Berlin International Film Festival.\nhttps://www.westnewtoncinema.
+ com/movie/everybody-digs-bill-evans\nFrom Pushpin Boston: https://pushpin.
+ city/
+URL:https://www.westnewtoncinema.com/movie/everybody-digs-bill-evans
+END:VEVENT
+BEGIN:VEVENT
+UID:f5394cbeed5c497a8f61e44468c4e8307d463822@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T233000Z
+DTEND:20270117T013000Z
+SUMMARY:All of a Sudden
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Marie-Lou Fontaine\, director of a nursing home in the Paris su
+ burbs\, defies convention by adopting the ‘Humanitude’ method despite 
+ her team’s resistance. Her encounter with Mari Morisaki\, a terminally i
+ ll Japanese playwright\, transforms her life. Together\, they turn the fac
+ ility into a symbol of resistance and humanity against the system’s limi
+ ts.\nhttps://www.westnewtoncinema.com/movie/all-of-a-sudden\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:66bfcfa37914e74530bde94a38d5db59f42b46c3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+SUMMARY:Rose
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:We only imagine and invent ourselves.\nhttps://www.westnewtonci
+ nema.com/movie/rose\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/rose
+END:VEVENT
+BEGIN:VEVENT
+UID:d45dd5ed157b218c5a82c0015fa52895f831be24@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T003000Z
+DTEND:20270117T023000Z
+SUMMARY:Everybody Digs Bill Evans
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:June 1961\, New York. Legendary jazz pianist Bill Evans has fou
+ nd his musical voice and created the perfect trio\, including bass player 
+ Scott LaFaro\, his musical soulmate. A residency at New York’s Village V
+ anguard culminates in the live taping of two of the greatest jazz records 
+ of all time in one day. Days later\, LaFaro dies tragically in a car crash
+ . Numb with grief\, Evans stops playing for the first time since childhood
+ . This is the story of what happened next for one of the most influential 
+ and gifted figures in 20th Century music. Grant Gee won Best Director at t
+ he 2026 Berlin International Film Festival.\nhttps://www.westnewtoncinema.
+ com/movie/everybody-digs-bill-evans\nFrom Pushpin Boston: https://pushpin.
+ city/
+URL:https://www.westnewtoncinema.com/movie/everybody-digs-bill-evans
+END:VEVENT
+BEGIN:VEVENT
+UID:20d8f074f171824a05f705860fec8bf426037108@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T233000Z
+DTEND:20270118T013000Z
+SUMMARY:All of a Sudden
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Marie-Lou Fontaine\, director of a nursing home in the Paris su
+ burbs\, defies convention by adopting the ‘Humanitude’ method despite 
+ her team’s resistance. Her encounter with Mari Morisaki\, a terminally i
+ ll Japanese playwright\, transforms her life. Together\, they turn the fac
+ ility into a symbol of resistance and humanity against the system’s limi
+ ts.\nhttps://www.westnewtoncinema.com/movie/all-of-a-sudden\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/all-of-a-sudden
+END:VEVENT
+BEGIN:VEVENT
+UID:d2827bdeccc1465192bf673295a587f3b6567008@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T000000Z
+DTEND:20270118T020000Z
+SUMMARY:Rose
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:We only imagine and invent ourselves.\nhttps://www.westnewtonci
+ nema.com/movie/rose\nFrom Pushpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/rose
+END:VEVENT
+BEGIN:VEVENT
+UID:078d6609c614244398339b96f3e55663f2664d24@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T003000Z
+DTEND:20270118T023000Z
+SUMMARY:Everybody Digs Bill Evans
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:June 1961\, New York. Legendary jazz pianist Bill Evans has fou
+ nd his musical voice and created the perfect trio\, including bass player 
+ Scott LaFaro\, his musical soulmate. A residency at New York’s Village V
+ anguard culminates in the live taping of two of the greatest jazz records 
+ of all time in one day. Days later\, LaFaro dies tragically in a car crash
+ . Numb with grief\, Evans stops playing for the first time since childhood
+ . This is the story of what happened next for one of the most influential 
+ and gifted figures in 20th Century music. Grant Gee won Best Director at t
+ he 2026 Berlin International Film Festival.\nhttps://www.westnewtoncinema.
+ com/movie/everybody-digs-bill-evans\nFrom Pushpin Boston: https://pushpin.
+ city/
+URL:https://www.westnewtoncinema.com/movie/everybody-digs-bill-evans
+END:VEVENT
+BEGIN:VEVENT
+UID:4ecd588efc1c33cccf2545e003257e8625dd5476@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270121T210000Z
+DTEND:20270121T230000Z
+SUMMARY:Salt Of The Earth
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Mexican workers at a zinc mine call a general strike. It is onl
+ y through the solidarity of the workers\, and importantly the indomitable 
+ resolve of their wives\, mothers\, and daughters\, that they eventually tr
+ iumph.\nhttps://www.westnewtoncinema.com/movie/salt-of-the-earth\nFrom Pus
+ hpin Boston: https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/salt-of-the-earth
+END:VEVENT
+BEGIN:VEVENT
+UID:fe2b249447cc6e3116a2b0760aef0f3745490f21@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T233000Z
+DTEND:20270123T013000Z
+SUMMARY:Behind the Screen: Everybody Digs Bill Evans
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:June 1961\, New York. Legendary jazz pianist Bill Evans has fou
+ nd his musical voice and created the perfect trio\, including bass player 
+ Scott LaFaro\, his musical soulmate. A residency at New York’s Village V
+ anguard culminates in the live taping of two of the greatest jazz records 
+ of all time in one day. Days later\, LaFaro dies tragically in a car crash
+ . Numb with grief\, Evans stops playing for the first time since childhood
+ . This is the story of what happened next for one of the most influential 
+ and gifted figures in 20th Century music.\nhttps://www.westnewtoncinema.co
+ m/movie/behind-the-screen-everybody-digs-bill-evans\nFrom Pushpin Boston: 
+ https://pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/behind-the-screen-everybody-digs
+ -bill-evans
+END:VEVENT
+BEGIN:VEVENT
+UID:bd8d3c8d585fda36b42694932435a6283052385f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T180000Z
+DTEND:20270123T200000Z
+SUMMARY:La Fanciulla del West - Met Opera Live
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:Puccini’s exhilarating drama of the Wild West returns in a ne
+ w staging by celebrated British director Richard Jones\, marking the compa
+ ny’s first new production of La Fanciulla del West in more than 30 years
+ . Soprano Vida Miknevičiūtė makes an important Met debut as the larger-
+ than-life Minnie\, the tough tavern owner with a heart of gold who finds l
+ ove when she least expects it. Tenor SeokJong Baek is the dashing bandit w
+ ho rambles into the remote California mining town to steal her heart\, opp
+ osite baritone Christopher Maltman as the lawman determined to deliver rou
+ gh justice—and win Minnie for himself. Maestro Keri-Lynn Wilson takes th
+ e podium to conduct one of opera’s most action-packed adventures. This l
+ ive cinema transmission is part of The Met: Live in HD series\, bringing o
+ pera to movie theaters across the globe.\nhttps://www.westnewtoncinema.com
+ /movie/la-fanciulla-del-west-met-opera-live\nFrom Pushpin Boston: https://
+ pushpin.city/
+URL:https://www.westnewtoncinema.com/movie/la-fanciulla-del-west-met-opera-
+ live
+END:VEVENT
+END:VCALENDAR

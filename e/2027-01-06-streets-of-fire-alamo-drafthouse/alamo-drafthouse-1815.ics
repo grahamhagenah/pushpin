@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af5a7a41b8d2ade09573c595909a06c5fd1e3ddc@pushpin.city
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T231500Z
+DTEND:20270107T011500Z
+SUMMARY:Streets of Fire
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/streets-of-fire
+URL:https://drafthouse.com/boston/show/streets-of-fire
+END:VEVENT
+END:VCALENDAR

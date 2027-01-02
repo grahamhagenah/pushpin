@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4503bf07ec6495a344a049f464a31215816fc018@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T003000Z
+DTEND:20270103T023000Z
+SUMMARY:Sutherland\, Jalbert & Hommel
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:https://marigold.org/sutherland-jalbert-hommel/
+URL:https://marigold.org/sutherland-jalbert-hommel/
+END:VEVENT
+END:VCALENDAR

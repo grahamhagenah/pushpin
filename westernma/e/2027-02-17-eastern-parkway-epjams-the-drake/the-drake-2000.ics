@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1b7ecc1fa8f55f6e7d6268b3d6fdaa6f748d2bf@pushpin.city
+DTSTAMP:20270217T000000Z
+DTSTART:20270218T010000Z
+DTEND:20270218T030000Z
+SUMMARY:EASTERN PARKWAY (@epjams)
+LOCATION:The Drake\, 44 N Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.thedrakeamherst.org/events/easternparkway0217
+URL:https://www.thedrakeamherst.org/events/easternparkway0217
+END:VEVENT
+END:VCALENDAR

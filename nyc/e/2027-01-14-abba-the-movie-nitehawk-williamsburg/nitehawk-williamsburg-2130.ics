@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c695dd1e512f98baa3dc2177c876728e3af7e090@pushpin.city
+DTSTAMP:20270114T000000Z
+DTSTART:20270115T023000Z
+DTEND:20270115T043000Z
+SUMMARY:ABBA: The Movie
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/abba-the-movie/
+URL:https://nitehawkcinema.com/williamsburg/movies/abba-the-movie/
+END:VEVENT
+END:VCALENDAR

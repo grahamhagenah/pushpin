@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9f871ad8e7fd0bbc7bd2ff0440de36e0b09531d6@pushpin.city
+DTSTAMP:20270103T000000Z
+DTSTART:20270103T153000Z
+DTEND:20270103T173000Z
+SUMMARY:Magic & Beyond featuring Illusionist David Garrity
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/events/magic-beyond-featuring-illusionist-
+ david-garrity
+URL:https://coolidge.org/events/magic-beyond-featuring-illusionist-david-ga
+ rrity
+END:VEVENT
+END:VCALENDAR

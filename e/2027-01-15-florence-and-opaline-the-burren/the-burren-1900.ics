@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:507866187c7e6430002ff1e29c7c9559c2435e6b@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:Florence and Opaline
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1079
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1079
+END:VEVENT
+END:VCALENDAR

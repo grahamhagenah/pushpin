@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c11f4523732f492826b56bbfb51134c072e4c36a@pushpin.city
+DTSTAMP:20270314T000000Z
+DTSTART:20270314T210000Z
+DTEND:20270314T230000Z
+SUMMARY:Mary Gauthier
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/mary-gauthier/
+URL:https://www.passim.org/live-music/events/mary-gauthier/
+END:VEVENT
+END:VCALENDAR

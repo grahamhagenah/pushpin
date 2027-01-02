@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Shea Theater
+X-WR-CALDESC:What’s coming up at Shea Theater\, from Pushpin Western Mass
+ .
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f4367248038098ab05c7fce7ed03c08f87b86966@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+SUMMARY:MACBETH
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:Young Shakespeare Players presents\nFree performances. No reser
+ vations needed. All ages. Come one\, come all! Kids ages 8-18 perform 'the
+  Scottish Play!' Something wicked this way comes...\nhttps://sheatheater.o
+ rg/d/23356/Young-Shakespeare-Players-Presents-MACBETH\nFrom Pushpin Wester
+ n Mass: https://pushpin.city/westernma/
+URL:https://sheatheater.org/d/23356/Young-Shakespeare-Players-Presents-MACB
+ ETH
+END:VEVENT
+BEGIN:VEVENT
+UID:6ca4bafb7798f2e78fc71f6bc1e9454bb5379839@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T180000Z
+DTEND:20270116T200000Z
+SUMMARY:MACBETH
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:Times: 1pm\, 7pm\nYoung Shakespeare Players presents\nFree perf
+ ormances. No reservations needed. All ages. Come one\, come all! Kids ages
+  8-18 perform 'the Scottish Play!' Something wicked this way comes...\nhtt
+ ps://sheatheater.org/d/23358/Young-Shakespeare-Players-Presents-MACBETH\nF
+ rom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://sheatheater.org/d/23358/Young-Shakespeare-Players-Presents-MACB
+ ETH
+END:VEVENT
+BEGIN:VEVENT
+UID:546b2dbc42bfb6ef8d92090e76357e8ffa3f1a2f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T180000Z
+DTEND:20270117T200000Z
+SUMMARY:MACBETH
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:Young Shakespeare Players presents\nFree performances. No reser
+ vations needed. All ages. Come one\, come all! Kids ages 8-18 perform 'the
+  Scottish Play!' Something wicked this way comes...\nhttps://sheatheater.o
+ rg/d/23359/Young-Shakespeare-Players-Presents-MACBETH\nFrom Pushpin Wester
+ n Mass: https://pushpin.city/westernma/
+URL:https://sheatheater.org/d/23359/Young-Shakespeare-Players-Presents-MACB
+ ETH
+END:VEVENT
+BEGIN:VEVENT
+UID:6ecad8e67a72b1be8a6ac05613ca19e5fc0c358c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T003000Z
+DTEND:20270124T023000Z
+SUMMARY:Shea Presents:King Saison in the Shea's Lounge
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:King Saison\nhttps://sheatheater.org/d/23350/Shea-PresentsKing-
+ Saison-in-the-Sheas-Lounge\nFrom Pushpin Western Mass: https://pushpin.cit
+ y/westernma/
+URL:https://sheatheater.org/d/23350/Shea-PresentsKing-Saison-in-the-Sheas-L
+ ounge
+END:VEVENT
+BEGIN:VEVENT
+UID:22659e56547ee97d9d391c0a85ad80f586805bb1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+SUMMARY:Variety Show!
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:Four Rivers Charter Public School presents\nWe welcome back the
+  talented Four Rivers students to the Shea stage to present their annual V
+ ariety Show. VERY limited tickets available at the door.\nhttps://sheathea
+ ter.org/d/23360/Four-Rivers-Charter-Public-School-Presents-Variety-Show\nF
+ rom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://sheatheater.org/d/23360/Four-Rivers-Charter-Public-School-Prese
+ nts-Variety-Show
+END:VEVENT
+BEGIN:VEVENT
+UID:d3e45fd61243689426181fdf6042cb680b64b9dd@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+SUMMARY:Moon Over My Hammy
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:Hilltown Ham Hocks AND Moon Hollow AND a collaboration they're 
+ calling 'Moon Over My Hammy'!\nhttps://sheatheater.org/d/23351/Shea-Presen
+ ts-Moon-Over-My-Hammy\nFrom Pushpin Western Mass: https://pushpin.city/wes
+ ternma/
+URL:https://sheatheater.org/d/23351/Shea-Presents-Moon-Over-My-Hammy
+END:VEVENT
+BEGIN:VEVENT
+UID:d34f42791873e5a33d00e55e0f9d4b561b8f86e7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+SUMMARY:Western Mass Hip-Hop Showcase
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:442 Records presents\nCome join us as a 442 Records Presents a 
+ local line up hosted by local legend Unagi\nhttps://sheatheater.org/d/2335
+ 2/442-Records-Presents-Western-Mass-Hip-Hop-Showcase\nFrom Pushpin Western
+  Mass: https://pushpin.city/westernma/
+URL:https://sheatheater.org/d/23352/442-Records-Presents-Western-Mass-Hip-H
+ op-Showcase
+END:VEVENT
+BEGIN:VEVENT
+UID:b73bac62ae43de0885ebeca5d7e360e395781e46@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+SUMMARY:Garden Grove- Sublime Tribute
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:https://sheatheater.org/d/23353/Shea-Presents-Garden-Grove--Sub
+ lime-Tribute\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://sheatheater.org/d/23353/Shea-Presents-Garden-Grove--Sublime-Tri
+ bute
+END:VEVENT
+BEGIN:VEVENT
+UID:c168c441164569f364dc4e143a0f9b36a7ebba89@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270321T000000Z
+DTEND:20270321T020000Z
+SUMMARY:The Beautiful Losers - A Tribute To Bob Seger & The Silver Bullet B
+ and
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:https://sheatheater.org/d/23354/Shea-Presents-The-Beautiful-Los
+ ers-A-Tribute-To-Bob-Seger--The-Silver-Bullet-Band\nFrom Pushpin Western M
+ ass: https://pushpin.city/westernma/
+URL:https://sheatheater.org/d/23354/Shea-Presents-The-Beautiful-Losers-A-Tr
+ ibute-To-Bob-Seger--The-Silver-Bullet-Band
+END:VEVENT
+END:VCALENDAR

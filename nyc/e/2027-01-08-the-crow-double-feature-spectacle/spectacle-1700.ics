@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:34762f747daba106ba2f6cfb0c24458c02b0a4da@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T220000Z
+DTEND:20270109T000000Z
+SUMMARY:The Crow double feature
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#ohio
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#ohio
+END:VEVENT
+END:VCALENDAR

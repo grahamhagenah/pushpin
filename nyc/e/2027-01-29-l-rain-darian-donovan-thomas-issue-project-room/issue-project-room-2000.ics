@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fc10de429b3751bf18408971e52988d2ce1ec4f9@pushpin.city
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T030000Z
+SUMMARY:L'Rain / Darian Donovan Thomas
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:https://issueprojectroom.org/event/lrain-darian-donovan-thomas
+URL:https://issueprojectroom.org/event/lrain-darian-donovan-thomas
+END:VEVENT
+END:VCALENDAR

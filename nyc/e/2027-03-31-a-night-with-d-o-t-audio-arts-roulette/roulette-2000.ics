@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:355b23338417126de7024359901a94a4917dd9d3@pushpin.city
+DTSTAMP:20270331T000000Z
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+SUMMARY:A Night with D.O.T. Audio Arts
+LOCATION:Roulette\, 509 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:https://roulette.org/event/a-night-with-d-o-t-audio-arts-mixolo
+ gy-festival/
+URL:https://roulette.org/event/a-night-with-d-o-t-audio-arts-mixology-festi
+ val/
+END:VEVENT
+END:VCALENDAR

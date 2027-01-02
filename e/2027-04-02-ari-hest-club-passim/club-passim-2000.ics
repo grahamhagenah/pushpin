@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12f6c0a676968525576e0db6373905b60551b049@pushpin.city
+DTSTAMP:20270402T000000Z
+DTSTART:20270403T000000Z
+DTEND:20270403T020000Z
+SUMMARY:Ari Hest
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/ari-hest/
+URL:https://www.passim.org/live-music/events/ari-hest/
+END:VEVENT
+END:VCALENDAR

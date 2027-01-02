@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:586b3481784a7427a615012186620a1ab7e4231b@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T180000Z
+DTEND:20270124T200000Z
+SUMMARY:The King And The Mockingbird
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999001439-the-king-and-the-mocking
+ bird/
+URL:https://metrograph.com/film/9999001439-the-king-and-the-mockingbird/
+END:VEVENT
+END:VCALENDAR

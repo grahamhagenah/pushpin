@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2a177cae657f070c820f6ba9a82a729d59823a81@pushpin.city
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T220000Z
+DTEND:20270201T000000Z
+SUMMARY:Haymakers\, Stop Calling Me Frank ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

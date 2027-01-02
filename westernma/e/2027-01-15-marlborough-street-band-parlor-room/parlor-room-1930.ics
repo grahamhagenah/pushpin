@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d84b1e502a72b855e40aecbd1780453f9bf1c6c2@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+SUMMARY:Marlborough Street Band
+LOCATION:Parlor Room\, 32 Masonic St\, Northampton\, MA 01060
+DESCRIPTION:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a
+ 0SV500000DKzPdMAL
+URL:https://theparlorroom.my.salesforce-sites.com/ticket/#/events/a0SV50000
+ 0DKzPdMAL
+END:VEVENT
+END:VCALENDAR

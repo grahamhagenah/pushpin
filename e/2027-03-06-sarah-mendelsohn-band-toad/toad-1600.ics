@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3cac1ed13edb0944c951f5e710a1d627babcfdd@pushpin.city
+DTSTAMP:20270306T000000Z
+DTSTART:20270306T210000Z
+DTEND:20270306T230000Z
+SUMMARY:Sarah Mendelsohn Band
+LOCATION:Toad\, 1912 Massachusetts Ave\, Cambridge\, MA 02140
+DESCRIPTION:https://www.mccarthystoad.com/calendar
+URL:https://www.mccarthystoad.com/calendar
+END:VEVENT
+END:VCALENDAR

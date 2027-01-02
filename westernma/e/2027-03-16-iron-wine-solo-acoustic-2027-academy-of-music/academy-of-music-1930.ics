@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3a70bd531344e25b4483933247d843f6838b778@pushpin.city
+DTSTAMP:20270316T000000Z
+DTSTART:20270316T233000Z
+DTEND:20270317T013000Z
+SUMMARY:Iron & Wine Solo Acoustic 2027
+LOCATION:Academy of Music\, 274 Main St\, Northampton\, MA 01060
+DESCRIPTION:https://aomtheatre.com/aom_event/iron-wine-solo-acoustic-2027/
+URL:https://aomtheatre.com/aom_event/iron-wine-solo-acoustic-2027/
+END:VEVENT
+END:VCALENDAR

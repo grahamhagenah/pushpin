@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e06d72b38ba869d0c8b8064b998ee5d9d47d2785@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T220000Z
+DTEND:20270103T000000Z
+SUMMARY:Nostos: The Return
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#nostos
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#nostos
+END:VEVENT
+END:VCALENDAR

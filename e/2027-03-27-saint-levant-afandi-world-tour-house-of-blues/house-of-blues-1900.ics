@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a36a2432866ec947a6cdaa2e13b245a99325f973@pushpin.city
+DTSTAMP:20270327T000000Z
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+SUMMARY:SAINT LEVANT - AFANDI WORLD TOUR
+LOCATION:House of Blues\, 15 Lansdowne St\, Boston\, MA 02215
+DESCRIPTION:https://www.ticketmaster.com/saint-levant-afandi-world-tour-bos
+ ton-massachusetts-03-27-2027/event/010064E89AEEC559
+URL:https://www.ticketmaster.com/saint-levant-afandi-world-tour-boston-mass
+ achusetts-03-27-2027/event/010064E89AEEC559
+END:VEVENT
+END:VCALENDAR

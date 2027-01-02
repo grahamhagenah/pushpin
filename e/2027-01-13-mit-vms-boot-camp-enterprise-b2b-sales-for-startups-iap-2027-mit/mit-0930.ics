@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7bf8afbe5b891da480a21666f9297b8fad7d5ce2@pushpin.city
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T143000Z
+DTEND:20270113T163000Z
+SUMMARY:MIT VMS Boot Camp: Enterprise B2B Sales for Startups IAP 2027
+LOCATION:MIT\, 292 MAIN ST\, Cambridge\, MA 02142
+DESCRIPTION:https://calendar.mit.edu/event/2027-mit-vms-boot-camp-enterpris
+ e-b2b-sales-for-startups
+URL:https://calendar.mit.edu/event/2027-mit-vms-boot-camp-enterprise-b2b-sa
+ les-for-startups
+END:VEVENT
+END:VCALENDAR

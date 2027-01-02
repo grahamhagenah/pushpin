@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:91bc69828bfd9f1c45b7d9c6a141a2572e9ec0d4@pushpin.city
+DTSTAMP:20270320T000000Z
+DTSTART:20270321T000000Z
+DTEND:20270321T020000Z
+SUMMARY:Claud:
+LOCATION:Mass MoCA\, 1040 Mass MoCA Way\, North Adams\, MA 01247
+DESCRIPTION:https://massmoca.org/event/claud-and-the-live-music/
+URL:https://massmoca.org/event/claud-and-the-live-music/
+END:VEVENT
+END:VCALENDAR

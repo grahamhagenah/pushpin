@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2bee466b54a2d42a2da9bffea666a4981029f743@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T233000Z
+DTEND:20270110T013000Z
+SUMMARY:Metropolis (1927) - Extended Centenary Edition
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/metropolis-1927-extended
+ -centenary-edition
+URL:https://www.westnewtoncinema.com/movie/metropolis-1927-extended-centena
+ ry-edition
+END:VEVENT
+END:VCALENDAR

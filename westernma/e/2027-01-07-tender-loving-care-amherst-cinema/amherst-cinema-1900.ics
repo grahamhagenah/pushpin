@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:66e70c11a5bbcd975d5ab548567a37e5b0f6a163@pushpin.city
+DTSTAMP:20270107T000000Z
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+SUMMARY:Tender Loving Care
+LOCATION:Amherst Cinema\, 28 Amity St\, Amherst\, MA 01002
+DESCRIPTION:https://amherstcinema.org/films-and-events/tender-loving-care
+URL:https://amherstcinema.org/films-and-events/tender-loving-care
+END:VEVENT
+END:VCALENDAR

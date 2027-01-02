@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d2dd1ffb1362bdd9c2bc222667885d03c6b1f1eb@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T035000Z
+DTEND:20270103T055000Z
+SUMMARY:Blade Runner: The Final Cut
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999000718-blade-runner-the-final-c
+ ut/
+URL:https://metrograph.com/film/9999000718-blade-runner-the-final-cut/
+END:VEVENT
+END:VCALENDAR

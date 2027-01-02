@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:97eb3972ace9e21eda91c6d1c4dabf6be0334bf1@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270123T210000Z
+DTEND:20270123T230000Z
+SUMMARY:Annie and the Fur Trappers
+LOCATION:Toad\, 1912 Massachusetts Ave\, Cambridge\, MA 02140
+DESCRIPTION:https://www.mccarthystoad.com/calendar
+URL:https://www.mccarthystoad.com/calendar
+END:VEVENT
+END:VCALENDAR

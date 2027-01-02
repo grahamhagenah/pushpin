@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2818a2c213e7aad19935f4f490cd7687c4b6b1b1@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART:20270109T003000Z
+DTEND:20270109T023000Z
+SUMMARY:Tom Hagerty Band
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9afd9b7691a8467e0bb0bf188b83746441b6c84a@pushpin.city
+DTSTAMP:20270310T000000Z
+DTSTART:20270311T003000Z
+DTEND:20270311T023000Z
+SUMMARY:Ladysmith Black Mambazo
+LOCATION:UMass Fine Arts Center\, 151 Presidents Dr\, Amherst\, MA 01003
+DESCRIPTION:https://arts.umass.edu/performing-arts/events/2026-2027/ladysmi
+ th-black-mambazo
+URL:https://arts.umass.edu/performing-arts/events/2026-2027/ladysmith-black
+ -mambazo
+END:VEVENT
+END:VCALENDAR

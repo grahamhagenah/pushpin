@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:995648c5bf26a66509e7c0287fbc60aaf4c84528@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T220000Z
+DTEND:20270125T000000Z
+SUMMARY:Jim & Tonic ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

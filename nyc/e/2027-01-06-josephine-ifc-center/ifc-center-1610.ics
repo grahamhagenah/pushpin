@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf1b451df20b1e8d12fdea931b39e1eabfa1dbae@pushpin.city
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T211000Z
+DTEND:20270106T231000Z
+SUMMARY:Josephine
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/josephine/
+URL:https://www.ifccenter.com/films/josephine/
+END:VEVENT
+END:VCALENDAR

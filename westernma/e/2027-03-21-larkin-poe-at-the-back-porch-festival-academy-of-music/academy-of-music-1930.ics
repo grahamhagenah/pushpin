@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:98b75e616dd4717b9f89d0fbcf4f1608f5d0a5e0@pushpin.city
+DTSTAMP:20270321T000000Z
+DTSTART:20270321T233000Z
+DTEND:20270322T013000Z
+SUMMARY:Larkin Poe at The Back Porch Festival
+LOCATION:Academy of Music\, 274 Main St\, Northampton\, MA 01060
+DESCRIPTION:https://aomtheatre.com/aom_event/larkin-poe-at-the-back-porch-f
+ estival/
+URL:https://aomtheatre.com/aom_event/larkin-poe-at-the-back-porch-festival/
+END:VEVENT
+END:VCALENDAR

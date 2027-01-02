@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f9e81c071e0e7c004ca6f3bfff8169cd5012f98f@pushpin.city
+DTSTAMP:20270325T000000Z
+DTSTART:20270325T233000Z
+DTEND:20270326T013000Z
+SUMMARY:Mayrig
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/mayrig/
+URL:https://www.theplatformkendall.org/productions/mayrig/
+END:VEVENT
+END:VCALENDAR

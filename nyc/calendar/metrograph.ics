@@ -1,0 +1,2059 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Metrograph
+X-WR-CALDESC:What’s coming up at Metrograph\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:eb43bd5b588651d23c697d518d217ea58544a145@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T195000Z
+DTEND:20270102T215000Z
+SUMMARY:Boogie Nights
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Thomas Anderson · 1997 · 155min · 35mm\nhttps://metrogr
+ aph.com/film/9999001236-boogie-nights/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999001236-boogie-nights/
+END:VEVENT
+BEGIN:VEVENT
+UID:f3e6ecfd50877a43669e89992a776022fcca4a0a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Stalker
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrei Tarkovsky · 1979 · 163min · DCP\nhttps://metrograph.c
+ om/film/9999001012-stalker/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999001012-stalker/
+END:VEVENT
+BEGIN:VEVENT
+UID:9569d17884b0b044ae9054a29a7f591278fc17c7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T230000Z
+DTEND:20270103T010000Z
+SUMMARY:Climax
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Gaspar Noe · 2018 · 97min · DCP\nhttps://metrograph.com/film
+ /9999001814-climax/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999001814-climax/
+END:VEVENT
+BEGIN:VEVENT
+UID:07cadcefc8fb9f6295863277740696afea3eec43@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T231500Z
+DTEND:20270103T011500Z
+SUMMARY:Assault on Precinct 13
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John Carpenter · 1976 · 91min · DCP\nhttps://metrograph.com/
+ film/9999002148-assault-on-precinct-13/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999002148-assault-on-precinct-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:75e3a07aaab7c40eb383a4a54a950d850d594b67@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T011000Z
+DTEND:20270103T031000Z
+SUMMARY:Phantom Thread [35mm]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Thomas Anderson · 2017 · 130min · 35mm\nhttps://metrogr
+ aph.com/film/9999001750-phantom-thread-35mm/\nFrom Pushpin NYC: https://pu
+ shpin.city/nyc/
+URL:https://metrograph.com/film/9999001750-phantom-thread-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:82e283348490cf1668b5961a441d508f49a05a75@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T011500Z
+DTEND:20270103T031500Z
+SUMMARY:Die Hard With A Vengeance
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John McTiernan · 1995 · 128min · DCP\nhttps://metrograph.com
+ /film/9999000254-die-hard-with-a-vengeance/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://metrograph.com/film/9999000254-die-hard-with-a-vengeance/
+END:VEVENT
+BEGIN:VEVENT
+UID:dbb38e818017a6a76c4854d350cd6ee23a6f6af9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T035000Z
+DTEND:20270103T055000Z
+SUMMARY:Blade Runner: The Final Cut
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ridley Scott · 1982 · 117min · 35mm\nhttps://metrograph.com/
+ film/9999000718-blade-runner-the-final-cut/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://metrograph.com/film/9999000718-blade-runner-the-final-cut/
+END:VEVENT
+BEGIN:VEVENT
+UID:65a3f69ae496ca473f2f59bed0dc29e4ae1bd326@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T040000Z
+DTEND:20270103T060000Z
+SUMMARY:Millennium Mambo
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Hou Hsiao-hsien · 2001 · 107min · DCP\nhttps://metrograph.co
+ m/film/9999001804-millennium-mambo/\nFrom Pushpin NYC: https://pushpin.cit
+ y/nyc/
+URL:https://metrograph.com/film/9999001804-millennium-mambo/
+END:VEVENT
+BEGIN:VEVENT
+UID:702fb35960bb7dbd18f1208b8f4c6b78e26c202d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T160000Z
+DTEND:20270103T180000Z
+SUMMARY:Fantasia
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:James Algar\, Samuel Armstrong\, Ford Beebe Jr. · 1940 · 125m
+ in · 35mm\nhttps://metrograph.com/film/9999004578-fantasia/\nFrom Pushpin
+  NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999004578-fantasia/
+END:VEVENT
+BEGIN:VEVENT
+UID:ac30e66d8448508eb1686b028f7e5765103dc8b7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T161000Z
+DTEND:20270103T181000Z
+SUMMARY:Carol [DCP]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Todd Haynes · 2015 · 118min · DCP\nhttps://metrograph.com/fi
+ lm/9999000605-carol-dcp/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000605-carol-dcp/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b759c9c758fec66878017d4c256e3b958e9ac70@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T183000Z
+DTEND:20270103T203000Z
+SUMMARY:A Tale of Winter
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Éric Rohmer · 1992 · 114min · DCP\nhttps://metrograph.com/f
+ ilm/9999002457-a-tale-of-winter/\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://metrograph.com/film/9999002457-a-tale-of-winter/
+END:VEVENT
+BEGIN:VEVENT
+UID:122485299d862af4d1b6976a85e71ed61f5f3433@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T184500Z
+DTEND:20270103T204500Z
+SUMMARY:Tabu: A Story of the South Seas
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:F. W. Murnau · 1931 · 86min · 35mm\nhttps://metrograph.com/f
+ ilm/9999005160-tabu-a-story-of-the-south-seas/\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005160-tabu-a-story-of-the-south-seas/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba1a62c01c4fa7224656fe6104d3dbd70c627ef9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T204500Z
+DTEND:20270103T224500Z
+SUMMARY:Black Narcissus
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Michael Powell\, Emeric Pressburger · 1947 · 101min · DCP\nh
+ ttps://metrograph.com/film/9999002347-black-narcissus/\nFrom Pushpin NYC: 
+ https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999002347-black-narcissus/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ede3e89473ad566b104f7835542deabb1f57783@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T210000Z
+DTEND:20270103T230000Z
+SUMMARY:Moolaadé
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ousmane Sembène · 2003 · 124min · 35mm\nhttps://metrograph.
+ com/film/9999005161-moolaade/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005161-moolaade/
+END:VEVENT
+BEGIN:VEVENT
+UID:a39fbe2c753cf9fce9479372ca78b90db94f1224@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T230000Z
+DTEND:20270104T010000Z
+SUMMARY:Fanny and Alexander (Theatrical version)
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ingmar Bergman · 1982 · 188min · DCP\nhttps://metrograph.com
+ /film/9999003566-fanny-and-alexander-theatrical-version/\nFrom Pushpin NYC
+ : https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999003566-fanny-and-alexander-theatrical-v
+ ersion/
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8c28650ecb67d282c1ba9b9dc09e7a29f9ade2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T233500Z
+DTEND:20270104T013500Z
+SUMMARY:Eyes Wide Shut
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Stanley Kubrick · 1999 · 159min · 35mm\nhttps://metrograph.c
+ om/film/9999000045-eyes-wide-shut/\nFrom Pushpin NYC: https://pushpin.city
+ /nyc/
+URL:https://metrograph.com/film/9999000045-eyes-wide-shut/
+END:VEVENT
+BEGIN:VEVENT
+UID:8628090a65289f2111bc37b6bea122bb99a21c22@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T023500Z
+DTEND:20270104T043500Z
+SUMMARY:Thief
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Michael Mann · 1981 · 122min · 4K DCP\nhttps://metrograph.co
+ m/film/9999000974-thief/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000974-thief/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7e5313c45ef0a0851538b65f2fd14db448251ea@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T024500Z
+DTEND:20270104T044500Z
+SUMMARY:Blade Runner: The Final Cut
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ridley Scott · 1982 · 117min · 35mm\nhttps://metrograph.com/
+ film/9999000718-blade-runner-the-final-cut/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://metrograph.com/film/9999000718-blade-runner-the-final-cut/
+END:VEVENT
+BEGIN:VEVENT
+UID:aafa8f64062ce6e79e95884a809cee253a7a09bb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T180000Z
+DTEND:20270104T200000Z
+SUMMARY:Stalker
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrei Tarkovsky · 1979 · 163min · DCP\nhttps://metrograph.c
+ om/film/9999001012-stalker/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999001012-stalker/
+END:VEVENT
+BEGIN:VEVENT
+UID:54e61f1eb83ef7e5e9535667a161369fb7eafa5e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T191000Z
+DTEND:20270104T211000Z
+SUMMARY:The Day He Arrives
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Hong Sangsoo · 2012 · 90min · 35mm\nhttps://metrograph.com/f
+ ilm/9999005152-the-day-he-arrives/\nFrom Pushpin NYC: https://pushpin.city
+ /nyc/
+URL:https://metrograph.com/film/9999005152-the-day-he-arrives/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d43b835288208e0a411dd176e9994832b14d2ed@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T210000Z
+DTEND:20270104T230000Z
+SUMMARY:The Day She Returns
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Hong Sangsoo · 2026 · 84min · DCP\nhttps://metrograph.com/fi
+ lm/9999005144-the-day-she-returns/\nFrom Pushpin NYC: https://pushpin.city
+ /nyc/
+URL:https://metrograph.com/film/9999005144-the-day-she-returns/
+END:VEVENT
+BEGIN:VEVENT
+UID:118f89fed82f3b74fc0216e9f79b03db355923f9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T211500Z
+DTEND:20270104T231500Z
+SUMMARY:Magnolia
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Thomas Anderson · 1999 · 188min · 35mm\nhttps://metrogr
+ aph.com/film/9999001240-magnolia/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999001240-magnolia/
+END:VEVENT
+BEGIN:VEVENT
+UID:f072ba11d0db9cd91f1a16576453f9aa0cf87dd4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T225000Z
+DTEND:20270105T005000Z
+SUMMARY:7 Women
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John Ford · 1966 · 87min · DCP\nhttps://metrograph.com/film/
+ 9999005139-7-women/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005139-7-women/
+END:VEVENT
+BEGIN:VEVENT
+UID:7953951f2694a95e67fbf54145d0ade861799cfb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T004000Z
+DTEND:20270105T024000Z
+SUMMARY:Rex: A Dinosaur's Story
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Haruki Kadokawa · 1993 · 106min · DCP\nhttps://metrograph.co
+ m/film/9999005128-rex-a-dinosaurs-story/\nFrom Pushpin NYC: https://pushpi
+ n.city/nyc/
+URL:https://metrograph.com/film/9999005128-rex-a-dinosaurs-story/
+END:VEVENT
+BEGIN:VEVENT
+UID:7528eb61c6827f446d380e9f951cecbfdd150ad7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T005000Z
+DTEND:20270105T025000Z
+SUMMARY:Metropolitan
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Whit Stillman · 1990 · 98min · DCP\nhttps://metrograph.com/f
+ ilm/9999004611-metropolitan/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999004611-metropolitan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2e09b251c42b42f86d234bb6d7b534ac2f51eecd@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T025000Z
+DTEND:20270105T045000Z
+SUMMARY:Under The Skin
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jonathan Glazer · 2013 · 108min · DCP\nhttps://metrograph.co
+ m/film/9999003246-under-the-skin/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999003246-under-the-skin/
+END:VEVENT
+BEGIN:VEVENT
+UID:9266f1a193d3532167132c9a33c66119882e81cc@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T030000Z
+DTEND:20270105T050000Z
+SUMMARY:Chronovisor
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jack Auen\, Kevin Walker · 2026 · 100min · DCP\nhttps://metr
+ ograph.com/film/9999005130-chronovisor/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999005130-chronovisor/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6fdfb6f11185b281578f310ac44f83690f96e21@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T183000Z
+DTEND:20270105T203000Z
+SUMMARY:Pather Panchali
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Satyajit Ray · 1955 · 125min · DCP\nhttps://metrograph.com/f
+ ilm/9999002990-pather-panchali/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://metrograph.com/film/9999002990-pather-panchali/
+END:VEVENT
+BEGIN:VEVENT
+UID:f2c3b14a315ad69bdcfe570c5b72df24e00a44c5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T190000Z
+DTEND:20270105T210000Z
+SUMMARY:The Umbrellas of Cherbourg
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jaques Demy · 1964 · 92min · DCP\nhttps://metrograph.com/fil
+ m/9999000606-the-umbrellas-of-cherbourg/\nFrom Pushpin NYC: https://pushpi
+ n.city/nyc/
+URL:https://metrograph.com/film/9999000606-the-umbrellas-of-cherbourg/
+END:VEVENT
+BEGIN:VEVENT
+UID:2634ee1e61f65f5f88b9d58f5828d989e1e33178@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T210000Z
+DTEND:20270105T230000Z
+SUMMARY:Batman Returns
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tim Burton · 1992 · 126min · 35mm\nhttps://metrograph.com/fi
+ lm/9999003758-batman-returns/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999003758-batman-returns/
+END:VEVENT
+BEGIN:VEVENT
+UID:ece0b230ea35a082a8c9457c0420d849f717f58f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T211000Z
+DTEND:20270105T231000Z
+SUMMARY:The Housemaid
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Kim Ki-young · 1960 · 108min · DCP\nhttps://metrograph.com/f
+ ilm/9999003128-the-housemaid/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999003128-the-housemaid/
+END:VEVENT
+BEGIN:VEVENT
+UID:d652d31ba551db03e3711f30bd9568a99e358b9b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T233000Z
+DTEND:20270106T013000Z
+SUMMARY:Ikiru
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Akira Kurosawa · 1952 · 143min · DCP\nhttps://metrograph.com
+ /film/9999000381-ikiru/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000381-ikiru/
+END:VEVENT
+BEGIN:VEVENT
+UID:6504c4bf3c66899ad6a6e291685ba69fabd1aed3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T233500Z
+DTEND:20270106T013500Z
+SUMMARY:Remake
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ross McElwee · 2025 · 114min · DCP\nhttps://metrograph.com/f
+ ilm/9999005123-remake/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005123-remake/
+END:VEVENT
+BEGIN:VEVENT
+UID:c10a3cd690f83de4fb225f243ad91c4ca529f78f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T021500Z
+DTEND:20270106T041500Z
+SUMMARY:Nocturama
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bertrand Bonello · 2016 · 130min · DCP\nhttps://metrograph.c
+ om/film/9999000995-nocturama/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000995-nocturama/
+END:VEVENT
+BEGIN:VEVENT
+UID:48f5683b6c2ff45a426a9cb73908382ea3440bd0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T023000Z
+DTEND:20270106T043000Z
+SUMMARY:Taxi Driver
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Martin Scorsese · 1976 · 113min · 4K DCP\nhttps://metrograph
+ .com/film/9999000036-taxi-driver/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999000036-taxi-driver/
+END:VEVENT
+BEGIN:VEVENT
+UID:0662d002d9cdfa043052bfc5a4f46a96d03cd56c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T181500Z
+DTEND:20270106T201500Z
+SUMMARY:Once Upon A Time In The West
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Sergio Leone · 1968 · 164min · DCP\nhttps://metrograph.com/f
+ ilm/9999001482-once-upon-a-time-in-the-west/\nFrom Pushpin NYC: https://pu
+ shpin.city/nyc/
+URL:https://metrograph.com/film/9999001482-once-upon-a-time-in-the-west/
+END:VEVENT
+BEGIN:VEVENT
+UID:8d630aed91c3b8b5748369b7ffd27e2a2d539ad0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T183000Z
+DTEND:20270106T203000Z
+SUMMARY:Phantom Thread [35mm]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Thomas Anderson · 2017 · 130min · 35mm\nhttps://metrogr
+ aph.com/film/9999001750-phantom-thread-35mm/\nFrom Pushpin NYC: https://pu
+ shpin.city/nyc/
+URL:https://metrograph.com/film/9999001750-phantom-thread-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:32155d679b9e233acc3eb657f621f3cf30e4e48b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T211000Z
+DTEND:20270106T231000Z
+SUMMARY:The Grandmaster [Extended Hong Kong Cut]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Wong Kar-wai · 2013 · 130min · DCP\nhttps://metrograph.com/f
+ ilm/9999001260-the-grandmaster-extended-hong-kong-cut/\nFrom Pushpin NYC: 
+ https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999001260-the-grandmaster-extended-hong-ko
+ ng-cut/
+END:VEVENT
+BEGIN:VEVENT
+UID:67d7e08774660f7af3869b42e1857cc3c1febda5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T213000Z
+DTEND:20270106T233000Z
+SUMMARY:Gertrud
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Carl Theodor Dreyer · 1964 · 116min · 35mm\nhttps://metrogra
+ ph.com/film/9999005150-gertrud/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://metrograph.com/film/9999005150-gertrud/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba80aade9d86b977b7bada87ec991666ab91f20c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T235000Z
+DTEND:20270107T015000Z
+SUMMARY:Chronovisor
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jack Auen\, Kevin Walker · 2026 · 100min · DCP\nhttps://metr
+ ograph.com/film/9999005130-chronovisor/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999005130-chronovisor/
+END:VEVENT
+BEGIN:VEVENT
+UID:1ae7458b718b5d8db9d6d4daf10b1cb54e8f5d9d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T000000Z
+DTEND:20270107T020000Z
+SUMMARY:A Tale of Winter
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Éric Rohmer · 1992 · 114min · DCP\nhttps://metrograph.com/f
+ ilm/9999002457-a-tale-of-winter/\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://metrograph.com/film/9999002457-a-tale-of-winter/
+END:VEVENT
+BEGIN:VEVENT
+UID:29cd47414b379070f8bf0aa688e506810f0be286@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T020000Z
+DTEND:20270107T040000Z
+SUMMARY:Eyes Wide Shut
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Stanley Kubrick · 1999 · 159min · 35mm\nhttps://metrograph.c
+ om/film/9999000045-eyes-wide-shut/\nFrom Pushpin NYC: https://pushpin.city
+ /nyc/
+URL:https://metrograph.com/film/9999000045-eyes-wide-shut/
+END:VEVENT
+BEGIN:VEVENT
+UID:4bbcfab576aeddc98e697615c1d441009dda8d81@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T023000Z
+DTEND:20270107T043000Z
+SUMMARY:Sorcerer
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:William Friedkin · 1977 · 121min · 4K DCP\nhttps://metrograp
+ h.com/film/9999000862-sorcerer/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://metrograph.com/film/9999000862-sorcerer/
+END:VEVENT
+BEGIN:VEVENT
+UID:276df0104dc23fb48d2d79563cfe3aaeba7e8d37@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T190000Z
+DTEND:20270108T210000Z
+SUMMARY:Marie Antoinette
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Sofia Coppola · 2006 · 123min · DCP\nhttps://metrograph.com/
+ film/9999005164-marie-antoinette/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999005164-marie-antoinette/
+END:VEVENT
+BEGIN:VEVENT
+UID:088a3c948867915d0beaa6e67c0b1ec3cce673dd@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T191500Z
+DTEND:20270108T211500Z
+SUMMARY:The Conformist
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bernardo Bertolucci · 1970 · 113min · 4K DCP\nhttps://metrog
+ raph.com/film/9999001040-the-conformist/\nFrom Pushpin NYC: https://pushpi
+ n.city/nyc/
+URL:https://metrograph.com/film/9999001040-the-conformist/
+END:VEVENT
+BEGIN:VEVENT
+UID:370dc6fc55d7554234f54e67c46ba541f81be7df@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T213000Z
+DTEND:20270108T233000Z
+SUMMARY:Phantom Thread [35mm]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Thomas Anderson · 2017 · 130min · 35mm\nhttps://metrogr
+ aph.com/film/9999001750-phantom-thread-35mm/\nFrom Pushpin NYC: https://pu
+ shpin.city/nyc/
+URL:https://metrograph.com/film/9999001750-phantom-thread-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:c53dcab4ddd187ba4fc4ea09c8d4ed68e307926f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T213500Z
+DTEND:20270108T233500Z
+SUMMARY:Parasite
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bong Joon Ho · 2019 · 132min · 4K DCP\nhttps://metrograph.co
+ m/film/9999005163-parasite/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005163-parasite/
+END:VEVENT
+BEGIN:VEVENT
+UID:c0674f6979b934158af6ac3349369257d761fac5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T001000Z
+DTEND:20270109T021000Z
+SUMMARY:Minotaur
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2026 · 135min · DCP\nhttps://metrograph
+ .com/film/9999005165-minotaur/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://metrograph.com/film/9999005165-minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:1297bab822d6086385680961b684ae78bb94193f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T002500Z
+DTEND:20270109T022500Z
+SUMMARY:Last Action Hero
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John McTiernan · 1993 · 130min · DCP\nhttps://metrograph.com
+ /film/9999005166-last-action-hero/\nFrom Pushpin NYC: https://pushpin.city
+ /nyc/
+URL:https://metrograph.com/film/9999005166-last-action-hero/
+END:VEVENT
+BEGIN:VEVENT
+UID:180d631e3d12cc02ada19fc85aa20a418583e317@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T031500Z
+DTEND:20270109T051500Z
+SUMMARY:Animal Kingdom
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:David Michôd · 2010 · 113min · DCP\nhttps://metrograph.com/
+ film/9999005167-animal-kingdom/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://metrograph.com/film/9999005167-animal-kingdom/
+END:VEVENT
+BEGIN:VEVENT
+UID:4e26a946707a6be8bc70804cbda418d61faf423b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T034000Z
+DTEND:20270109T054000Z
+SUMMARY:Predator [35mm]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John McTiernan · 1987 · 107min · 35mm\nhttps://metrograph.co
+ m/film/9999001721-predator-35mm/\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://metrograph.com/film/9999001721-predator-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:00af0124e6b086930d107682808a6fb985350781@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T160000Z
+DTEND:20270109T180000Z
+SUMMARY:The Leopard
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Luchino Visconti · 1963 · 186min · 35mm\nhttps://metrograph.
+ com/film/9999002419-the-leopard/\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://metrograph.com/film/9999002419-the-leopard/
+END:VEVENT
+BEGIN:VEVENT
+UID:cdd6822edc5f3d87e553df56355733de51840c0f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T161500Z
+DTEND:20270109T181500Z
+SUMMARY:The Gold Rush
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Charlie Chaplin · 1925 · 95min · 4K DCP\nhttps://metrograph.
+ com/film/9999004627-the-gold-rush/\nFrom Pushpin NYC: https://pushpin.city
+ /nyc/
+URL:https://metrograph.com/film/9999004627-the-gold-rush/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa69aca5b28a08bf3c6b6942ad3459c0fcbffa8b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T181500Z
+DTEND:20270109T201500Z
+SUMMARY:Marie Antoinette
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Sofia Coppola · 2006 · 123min · DCP\nhttps://metrograph.com/
+ film/9999005164-marie-antoinette/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999005164-marie-antoinette/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6c405142df344c5eb1bec634514b934c35a883a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T193500Z
+DTEND:20270109T213500Z
+SUMMARY:The Return
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2003 · 110min · 35mm\nhttps://metrograp
+ h.com/film/9999005168-the-return/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999005168-the-return/
+END:VEVENT
+BEGIN:VEVENT
+UID:1098fbba2d93178afc43371a4fe92f5425f05835@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T205000Z
+DTEND:20270109T225000Z
+SUMMARY:King Kong
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Merian C. Cooper\, Ernest B. Schoedsack · 1933 · 100min · 35
+ mm\nhttps://metrograph.com/film/9999000269-king-kong/\nFrom Pushpin NYC: h
+ ttps://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000269-king-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:94c0a3476fe96bdad0b6325557ac7fa1a0f09270@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T223000Z
+DTEND:20270110T003000Z
+SUMMARY:Leviathan
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2014 · 140min · DCP\nhttps://metrograph
+ .com/film/9999005169-leviathan/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://metrograph.com/film/9999005169-leviathan/
+END:VEVENT
+BEGIN:VEVENT
+UID:4fe53b91a1599360d07a1b2493456f7b96ab497e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T230000Z
+DTEND:20270110T010000Z
+SUMMARY:The Conformist
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bernardo Bertolucci · 1970 · 113min · 4K DCP\nhttps://metrog
+ raph.com/film/9999001040-the-conformist/\nFrom Pushpin NYC: https://pushpi
+ n.city/nyc/
+URL:https://metrograph.com/film/9999001040-the-conformist/
+END:VEVENT
+BEGIN:VEVENT
+UID:c69198cfcb8b68ab59cbd3d1c96d94a51f192da3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T011500Z
+DTEND:20270110T031500Z
+SUMMARY:The Magnificent Ambersons
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Orson Welles · 1942 · 88min · 35mm\nhttps://metrograph.com/f
+ ilm/9999000406-the-magnificent-ambersons/\nFrom Pushpin NYC: https://pushp
+ in.city/nyc/
+URL:https://metrograph.com/film/9999000406-the-magnificent-ambersons/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e32e7d5983d33040b66b1f747676cd7d6d56d5e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T012000Z
+DTEND:20270110T032000Z
+SUMMARY:The Spider's Stratagem
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bernardo Bertolucci · 1970 · 100min · 4K DCP\nhttps://metrog
+ raph.com/film/9999005170-the-spiders-stratagem/\nFrom Pushpin NYC: https:/
+ /pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005170-the-spiders-stratagem/
+END:VEVENT
+BEGIN:VEVENT
+UID:0cda3e6a71c443cd49724818ae28c0dd7b5f5edc@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T031500Z
+DTEND:20270110T051500Z
+SUMMARY:Last Action Hero
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John McTiernan · 1993 · 130min · DCP\nhttps://metrograph.com
+ /film/9999005166-last-action-hero/\nFrom Pushpin NYC: https://pushpin.city
+ /nyc/
+URL:https://metrograph.com/film/9999005166-last-action-hero/
+END:VEVENT
+BEGIN:VEVENT
+UID:7c033554200c04ef1b7b9569085e2ed41bfa1bff@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T033000Z
+DTEND:20270110T053000Z
+SUMMARY:The Devils
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ken Russell · 1971 · 111min · 35mm\nhttps://metrograph.com/f
+ ilm/9999005171-the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005171-the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:838675d62efd38096fd8263f303b9e85ea55d446@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
+SUMMARY:My Neighbor Totoro
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Hayao Miyazaki · 1988 · 86min · DCP\nhttps://metrograph.com/
+ film/9999000143-my-neighbor-totoro/\nFrom Pushpin NYC: https://pushpin.cit
+ y/nyc/
+URL:https://metrograph.com/film/9999000143-my-neighbor-totoro/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c71aa5de298930cc3cf100ed98dd34c4c89b7ab@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
+SUMMARY:Sleeping Beauty
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Clyde Geronimi\, Les Clark\, Eric Larson · 1959 · 75min · 35
+ mm\nhttps://metrograph.com/film/9999004379-sleeping-beauty/\nFrom Pushpin 
+ NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999004379-sleeping-beauty/
+END:VEVENT
+BEGIN:VEVENT
+UID:825e2da541b126fe0c7c749edc5119ce65f155cb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T174500Z
+DTEND:20270110T194500Z
+SUMMARY:Halle Lindholm selects You\, the Living
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Roy Andersson · 2007 · 95min · 35mm\nhttps://metrograph.com/
+ film/9999005172-halle-lindholm-selects-you-the-living/\nFrom Pushpin NYC: 
+ https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005172-halle-lindholm-selects-you-the-l
+ iving/
+END:VEVENT
+BEGIN:VEVENT
+UID:0d35b9699cc342f15b8a0a6995619dee83da78ff@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T175000Z
+DTEND:20270110T195000Z
+SUMMARY:Goodbye\, Dragon Inn
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 2003 · 82min · DCP\nhttps://metrograph.com
+ /film/9999000006-goodbye-dragon-inn/\nFrom Pushpin NYC: https://pushpin.ci
+ ty/nyc/
+URL:https://metrograph.com/film/9999000006-goodbye-dragon-inn/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ebb2e1c04bce366c4a5f06f854dd9382e4ca943@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T193500Z
+DTEND:20270110T213500Z
+SUMMARY:The Hunt for Red October
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John McTiernan · 1990 · 135min · DCP\nhttps://metrograph.com
+ /film/9999005173-the-hunt-for-red-october/\nFrom Pushpin NYC: https://push
+ pin.city/nyc/
+URL:https://metrograph.com/film/9999005173-the-hunt-for-red-october/
+END:VEVENT
+BEGIN:VEVENT
+UID:97b3c08f91200a98c0545f6bd76d2c00ec33eda3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T194500Z
+DTEND:20270110T214500Z
+SUMMARY:Late Fame
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Kent Jones · 2025 · 96min · DCP\nhttps://metrograph.com/film
+ /9999005174-late-fame/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005174-late-fame/
+END:VEVENT
+BEGIN:VEVENT
+UID:872eee1355c7eef31ecb9b8a58bbd07c9a18d3f9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T221500Z
+DTEND:20270111T001500Z
+SUMMARY:Route One/USA
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Robert Kramer · 1990 · 254min · DCP\nhttps://metrograph.com/
+ film/9999005175-route-one-usa/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://metrograph.com/film/9999005175-route-one-usa/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f48b95df2ecf69fff3532b7e84cc9b51daf3920@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T222500Z
+DTEND:20270111T002500Z
+SUMMARY:The River
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 1997 · 118min · DCP\nhttps://metrograph.co
+ m/film/9999003420-the-river/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999003420-the-river/
+END:VEVENT
+BEGIN:VEVENT
+UID:392bc34e3142796b91d2922709fb75e8cf7d3bac@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T005000Z
+DTEND:20270111T025000Z
+SUMMARY:The Hole
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 1998 · 89min · 35mm\nhttps://metrograph.co
+ m/film/9999000265-the-hole/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000265-the-hole/
+END:VEVENT
+BEGIN:VEVENT
+UID:2e7a1e2afcf9b6808ae428dc9d949abd2f7cfd3d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T024500Z
+DTEND:20270111T044500Z
+SUMMARY:Mind Game
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Masaaki Yuasa · 2004 · 103min · DCP\nhttps://metrograph.com/
+ film/9999001363-mind-game/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999001363-mind-game/
+END:VEVENT
+BEGIN:VEVENT
+UID:9002ee9cb68d9ecb03e0b0c60fb6f2639dc2cdd2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T030000Z
+DTEND:20270111T050000Z
+SUMMARY:Assault on Precinct 13
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John Carpenter · 1976 · 91min · DCP\nhttps://metrograph.com/
+ film/9999002148-assault-on-precinct-13/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999002148-assault-on-precinct-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:b9ef2292dccb96966c2859a9413ce8523c284820@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T180000Z
+DTEND:20270111T200000Z
+SUMMARY:The Godfather Part II
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Francis Ford Coppola · 1974 · 202min · 4K DCP\nhttps://metro
+ graph.com/film/9999003350-the-godfather-part-ii/\nFrom Pushpin NYC: https:
+ //pushpin.city/nyc/
+URL:https://metrograph.com/film/9999003350-the-godfather-part-ii/
+END:VEVENT
+BEGIN:VEVENT
+UID:b12575c0641206d2214e45b64d5a665d4e5433f7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T190000Z
+DTEND:20270111T210000Z
+SUMMARY:Ikiru
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Akira Kurosawa · 1952 · 143min · DCP\nhttps://metrograph.com
+ /film/9999000381-ikiru/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000381-ikiru/
+END:VEVENT
+BEGIN:VEVENT
+UID:9303b7752c522062de3167c8541cd0714f9eac74@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T215000Z
+DTEND:20270111T235000Z
+SUMMARY:Phantom Thread [35mm]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Thomas Anderson · 2017 · 130min · 35mm\nhttps://metrogr
+ aph.com/film/9999001750-phantom-thread-35mm/\nFrom Pushpin NYC: https://pu
+ shpin.city/nyc/
+URL:https://metrograph.com/film/9999001750-phantom-thread-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:eac6e870f1553ec7813bc5f83bf611718a3b1e02@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T220000Z
+DTEND:20270112T000000Z
+SUMMARY:Minotaur
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2026 · 135min · DCP\nhttps://metrograph
+ .com/film/9999005165-minotaur/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://metrograph.com/film/9999005165-minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:4036bed65a05c6fd61395fbaccbd34d7c5c90863@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T003000Z
+DTEND:20270112T023000Z
+SUMMARY:Black Narcissus
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Michael Powell\, Emeric Pressburger · 1947 · 101min · DCP\nh
+ ttps://metrograph.com/film/9999002347-black-narcissus/\nFrom Pushpin NYC: 
+ https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999002347-black-narcissus/
+END:VEVENT
+BEGIN:VEVENT
+UID:58f61d55a7ee9e7e6e75832482e5050c67e0f998@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T004500Z
+DTEND:20270112T024500Z
+SUMMARY:King Kong
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Merian C. Cooper\, Ernest B. Schoedsack · 1933 · 100min · 35
+ mm\nhttps://metrograph.com/film/9999000269-king-kong/\nFrom Pushpin NYC: h
+ ttps://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000269-king-kong/
+END:VEVENT
+BEGIN:VEVENT
+UID:1afd6d3f1e1f7eb6e86e3140445a41f6d1a82611@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T024500Z
+DTEND:20270112T044500Z
+SUMMARY:Chronovisor
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jack Auen\, Kevin Walker · 2026 · 100min · DCP\nhttps://metr
+ ograph.com/film/9999005130-chronovisor/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999005130-chronovisor/
+END:VEVENT
+BEGIN:VEVENT
+UID:13bdd2ecbcf61b32392f464d6a937e016013fcae@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T025000Z
+DTEND:20270112T045000Z
+SUMMARY:The Hole [35mm]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 1998 · 93min · 35mm\nhttps://metrograph.co
+ m/film/9999004933-the-hole-35mm/\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://metrograph.com/film/9999004933-the-hole-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:b588eea139c2238eca1aecfb4a60de45508d0409@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T181000Z
+DTEND:20270112T201000Z
+SUMMARY:Carol [DCP]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Todd Haynes · 2015 · 118min · DCP\nhttps://metrograph.com/fi
+ lm/9999000605-carol-dcp/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000605-carol-dcp/
+END:VEVENT
+BEGIN:VEVENT
+UID:e572e88db886a2dc65edbda0ca5f63c7456f87db@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T190000Z
+DTEND:20270112T210000Z
+SUMMARY:From Russia with Love
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Terence Young · 1963 · 115min · 4K DCP\nhttps://metrograph.c
+ om/film/9999003312-from-russia-with-love/\nFrom Pushpin NYC: https://pushp
+ in.city/nyc/
+URL:https://metrograph.com/film/9999003312-from-russia-with-love/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e3aea890a3912c9c8e86cb31e0db0283ff0fb8b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T203500Z
+DTEND:20270112T223500Z
+SUMMARY:Fanny and Alexander (Theatrical version)
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ingmar Bergman · 1982 · 188min · DCP\nhttps://metrograph.com
+ /film/9999003566-fanny-and-alexander-theatrical-version/\nFrom Pushpin NYC
+ : https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999003566-fanny-and-alexander-theatrical-v
+ ersion/
+END:VEVENT
+BEGIN:VEVENT
+UID:f64b1b707eadbdc8c6009ef9ba87e41f899932cc@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T213000Z
+DTEND:20270112T233000Z
+SUMMARY:Moolaadé
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ousmane Sembène · 2003 · 124min · 35mm\nhttps://metrograph.
+ com/film/9999005161-moolaade/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005161-moolaade/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a035429805d83f9deaad71d6aac4b6ae983e492@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T001000Z
+DTEND:20270113T021000Z
+SUMMARY:Chronovisor
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jack Auen\, Kevin Walker · 2026 · 100min · DCP\nhttps://metr
+ ograph.com/film/9999005130-chronovisor/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999005130-chronovisor/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d18a4f3336a0038c1aef8f76289a10e2f41bea3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T001500Z
+DTEND:20270113T021500Z
+SUMMARY:Il Posto
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ermanno Olmi · 1961 · 93min · 35mm\nhttps://metrograph.com/f
+ ilm/9999005162-il-posto/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005162-il-posto/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e39e8fe6b4a61a75f6a8269e5a6c5b928086feb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T021500Z
+DTEND:20270113T041500Z
+SUMMARY:Stalker
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrei Tarkovsky · 1979 · 163min · DCP\nhttps://metrograph.c
+ om/film/9999001012-stalker/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999001012-stalker/
+END:VEVENT
+BEGIN:VEVENT
+UID:f5cdd2cf6b69e26bf4985311af44deedb486a765@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T023000Z
+DTEND:20270113T043000Z
+SUMMARY:Die Hard With A Vengeance
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John McTiernan · 1995 · 128min · DCP\nhttps://metrograph.com
+ /film/9999000254-die-hard-with-a-vengeance/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://metrograph.com/film/9999000254-die-hard-with-a-vengeance/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9dfec23c1f8bcfc7918fd3145faca69a05d6f45@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T190000Z
+DTEND:20270113T210000Z
+SUMMARY:Boogie Nights
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Thomas Anderson · 1997 · 155min · 35mm\nhttps://metrogr
+ aph.com/film/9999001236-boogie-nights/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999001236-boogie-nights/
+END:VEVENT
+BEGIN:VEVENT
+UID:aec5bb61d0240ffa1b7eaf951a5d96403816d070@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T193000Z
+DTEND:20270113T213000Z
+SUMMARY:Minotaur
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2026 · 135min · DCP\nhttps://metrograph
+ .com/film/9999005165-minotaur/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://metrograph.com/film/9999005165-minotaur/
+END:VEVENT
+BEGIN:VEVENT
+UID:a38d3415c773dc396354d633522924ae43f58a29@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T220000Z
+DTEND:20270114T000000Z
+SUMMARY:Metropolitan
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Whit Stillman · 1990 · 98min · DCP\nhttps://metrograph.com/f
+ ilm/9999004611-metropolitan/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999004611-metropolitan/
+END:VEVENT
+BEGIN:VEVENT
+UID:39c3f2ac9614f19f2b9a42d6c5c7b416ee65aa18@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T221500Z
+DTEND:20270114T001500Z
+SUMMARY:Tabu: A Story of the South Seas
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:F. W. Murnau · 1931 · 86min · 35mm\nhttps://metrograph.com/f
+ ilm/9999005160-tabu-a-story-of-the-south-seas/\nFrom Pushpin NYC: https://
+ pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005160-tabu-a-story-of-the-south-seas/
+END:VEVENT
+BEGIN:VEVENT
+UID:139883cf1e903a60ae83f3f20445fa269a027c05@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T001000Z
+DTEND:20270114T021000Z
+SUMMARY:The Conformist
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bernardo Bertolucci · 1970 · 113min · 4K DCP\nhttps://metrog
+ raph.com/film/9999001040-the-conformist/\nFrom Pushpin NYC: https://pushpi
+ n.city/nyc/
+URL:https://metrograph.com/film/9999001040-the-conformist/
+END:VEVENT
+BEGIN:VEVENT
+UID:c1ece8244b1a3dcfcd7dd8eecc6540a897404c13@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T001500Z
+DTEND:20270114T021500Z
+SUMMARY:Pather Panchali
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Satyajit Ray · 1955 · 125min · DCP\nhttps://metrograph.com/f
+ ilm/9999002990-pather-panchali/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://metrograph.com/film/9999002990-pather-panchali/
+END:VEVENT
+BEGIN:VEVENT
+UID:e292866b338b6fcbf683fcfd74fc82964b39fa83@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T023000Z
+DTEND:20270114T043000Z
+SUMMARY:Eyes Wide Shut
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Stanley Kubrick · 1999 · 159min · 35mm\nhttps://metrograph.c
+ om/film/9999000045-eyes-wide-shut/\nFrom Pushpin NYC: https://pushpin.city
+ /nyc/
+URL:https://metrograph.com/film/9999000045-eyes-wide-shut/
+END:VEVENT
+BEGIN:VEVENT
+UID:73a4e696fe64038d48730cdf260a3c141e5e5e91@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T024500Z
+DTEND:20270114T044500Z
+SUMMARY:Parasite
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bong Joon Ho · 2019 · 132min · 4K DCP\nhttps://metrograph.co
+ m/film/9999005163-parasite/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005163-parasite/
+END:VEVENT
+BEGIN:VEVENT
+UID:6b01d05af9d2387534b9ef741bae8b340aebd2e5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T180000Z
+DTEND:20270114T200000Z
+SUMMARY:The Tree of Life
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Terrence Malick · 2011 · 139min · 4K DCP\nhttps://metrograph
+ .com/film/9999005154-the-tree-of-life/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999005154-the-tree-of-life/
+END:VEVENT
+BEGIN:VEVENT
+UID:6bc05642cc39de38aeec996c90752f0fabb3b768@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T183000Z
+DTEND:20270114T203000Z
+SUMMARY:Marie Antoinette
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Sofia Coppola · 2006 · 123min · DCP\nhttps://metrograph.com/
+ film/9999005164-marie-antoinette/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999005164-marie-antoinette/
+END:VEVENT
+BEGIN:VEVENT
+UID:564c7355a5f705deb0caf9ee3d48f6ccddbaf336@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T204500Z
+DTEND:20270114T224500Z
+SUMMARY:Under The Skin
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jonathan Glazer · 2013 · 108min · DCP\nhttps://metrograph.co
+ m/film/9999003246-under-the-skin/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999003246-under-the-skin/
+END:VEVENT
+BEGIN:VEVENT
+UID:4242eebb5e70dbdddb720e600113f2ad2a487896@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T210000Z
+DTEND:20270114T230000Z
+SUMMARY:Magnolia
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Thomas Anderson · 1999 · 188min · 35mm\nhttps://metrogr
+ aph.com/film/9999001240-magnolia/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999001240-magnolia/
+END:VEVENT
+BEGIN:VEVENT
+UID:36a3fe39e12efe94486805d6abc02e18da9aa96f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T230000Z
+DTEND:20270115T010000Z
+SUMMARY:Assault on Precinct 13
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John Carpenter · 1976 · 91min · DCP\nhttps://metrograph.com/
+ film/9999002148-assault-on-precinct-13/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999002148-assault-on-precinct-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:d671dcc5da75d661ed390d29a2175bf098f9f4d7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T004000Z
+DTEND:20270115T024000Z
+SUMMARY:Chronovisor
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jack Auen\, Kevin Walker · 2026 · 100min · DCP\nhttps://metr
+ ograph.com/film/9999005130-chronovisor/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999005130-chronovisor/
+END:VEVENT
+BEGIN:VEVENT
+UID:bcc412964b6e1eee72a7817590047f924816b491@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T005000Z
+DTEND:20270115T025000Z
+SUMMARY:The Magnificent Ambersons
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Orson Welles · 1942 · 88min · 35mm\nhttps://metrograph.com/f
+ ilm/9999000406-the-magnificent-ambersons/\nFrom Pushpin NYC: https://pushp
+ in.city/nyc/
+URL:https://metrograph.com/film/9999000406-the-magnificent-ambersons/
+END:VEVENT
+BEGIN:VEVENT
+UID:bcbafe30c3cb18cb624e09085f94baa9011db1e2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T024500Z
+DTEND:20270115T044500Z
+SUMMARY:Millennium Mambo
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Hou Hsiao-hsien · 2001 · 107min · DCP\nhttps://metrograph.co
+ m/film/9999001804-millennium-mambo/\nFrom Pushpin NYC: https://pushpin.cit
+ y/nyc/
+URL:https://metrograph.com/film/9999001804-millennium-mambo/
+END:VEVENT
+BEGIN:VEVENT
+UID:61b0c6d23a7dc546256b4ab293cf3eefc2b3a969@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T025000Z
+DTEND:20270115T045000Z
+SUMMARY:Blade Runner: The Final Cut
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ridley Scott · 1982 · 117min · 35mm\nhttps://metrograph.com/
+ film/9999000718-blade-runner-the-final-cut/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://metrograph.com/film/9999000718-blade-runner-the-final-cut/
+END:VEVENT
+BEGIN:VEVENT
+UID:31102cba0d957a12def9d642346aae5c713f7071@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T180000Z
+DTEND:20270115T200000Z
+SUMMARY:The Godfather
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Francis Ford Coppola · 1972 · 175min · 35mm\nhttps://metrogr
+ aph.com/film/9999003349-the-godfather/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999003349-the-godfather/
+END:VEVENT
+BEGIN:VEVENT
+UID:46e523cb9ebe3d6e047d5662fdafcec28bc38fbe@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T183000Z
+DTEND:20270115T203000Z
+SUMMARY:The Hunt for Red October
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John McTiernan · 1990 · 135min · DCP\nhttps://metrograph.com
+ /film/9999005173-the-hunt-for-red-october/\nFrom Pushpin NYC: https://push
+ pin.city/nyc/
+URL:https://metrograph.com/film/9999005173-the-hunt-for-red-october/
+END:VEVENT
+BEGIN:VEVENT
+UID:f7c129f9d55b9b4969da0bc4e26c1554095d0ca3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T211500Z
+DTEND:20270115T231500Z
+SUMMARY:Viridiana
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Luis Buñuel · 1961 · 91min · DCP\nhttps://metrograph.com/fi
+ lm/9999002348-viridiana/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999002348-viridiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:941fc11adc5924474a8a5808b98088543a5f7bd0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T212500Z
+DTEND:20270115T232500Z
+SUMMARY:The Leopard
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Luchino Visconti · 1963 · 186min · 35mm\nhttps://metrograph.
+ com/film/9999002419-the-leopard/\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://metrograph.com/film/9999002419-the-leopard/
+END:VEVENT
+BEGIN:VEVENT
+UID:f30f401ee8ac93f80126c4a74e8c5243713d6be9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270115T231500Z
+DTEND:20270116T011500Z
+SUMMARY:Testament of Orpheus
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jean Cocteau · 1960 · 80min · 4K DCP\nhttps://metrograph.com
+ /film/9999005159-testament-of-orpheus/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999005159-testament-of-orpheus/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e069f1072a1112dafe5702d6602e28274d025b3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+SUMMARY:Vive L'Amour
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 1994 · 118min · 4K DCP\nhttps://metrograph
+ .com/film/9999002623-vive-lamour/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999002623-vive-lamour/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa8f4792972a6eb40982601361525844a1af09fa@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T011000Z
+DTEND:20270116T031000Z
+SUMMARY:Cocktail
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ronald Donaldson · 1988 · 104min · 35mm\nhttps://metrograph.
+ com/film/9999005177-cocktail/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005177-cocktail/
+END:VEVENT
+BEGIN:VEVENT
+UID:410ec21fa0c3c688276787d8a71bdcd5ad149222@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T032000Z
+DTEND:20270116T052000Z
+SUMMARY:The River
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 1997 · 118min · DCP\nhttps://metrograph.co
+ m/film/9999003420-the-river/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999003420-the-river/
+END:VEVENT
+BEGIN:VEVENT
+UID:14f4878c9e031d3405783ec92af9e4b2fad61ec5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T033000Z
+DTEND:20270116T053000Z
+SUMMARY:The Devils
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ken Russell · 1971 · 111min · 35mm\nhttps://metrograph.com/f
+ ilm/9999005171-the-devils/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005171-the-devils/
+END:VEVENT
+BEGIN:VEVENT
+UID:66a5add02c71b718bbab40c98933fac6d397d3f0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T160000Z
+DTEND:20270116T180000Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Yimou Zhang · 1991 · 125min · 4K DCP\nhttps://metrograph.com
+ /film/9999004742-raise-the-red-lantern/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999004742-raise-the-red-lantern/
+END:VEVENT
+BEGIN:VEVENT
+UID:b76274ad3ba90bd6a5760a9c8091c613d856dbb0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T163000Z
+DTEND:20270116T183000Z
+SUMMARY:1900 [Part 1]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bernardo Bertolucci · 1976 · 162min · 4K DCP\nhttps://metrog
+ raph.com/film/9999005178-1900-part-1/\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://metrograph.com/film/9999005178-1900-part-1/
+END:VEVENT
+BEGIN:VEVENT
+UID:79d31deb61af2b067ba1a9058a4b0fd9c1a7035c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T183000Z
+DTEND:20270116T203000Z
+SUMMARY:Predator [35mm]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John McTiernan · 1987 · 107min · 35mm\nhttps://metrograph.co
+ m/film/9999001721-predator-35mm/\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://metrograph.com/film/9999001721-predator-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c1917969ddd85a0c16cea7b245a6920a2774f75@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T200000Z
+DTEND:20270116T220000Z
+SUMMARY:1900 [Part 2]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bernardo Bertolucci · 1976 · 154min · 4K DCP\nhttps://metrog
+ raph.com/film/9999005179-1900-part-2/\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://metrograph.com/film/9999005179-1900-part-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:b27e76e9267bff0134ac53a8a7f4e55a7e9b1c72@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T204500Z
+DTEND:20270116T224500Z
+SUMMARY:ACE presents The History of Concrete
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John Wilson · 2026 · 101min · DCP\nhttps://metrograph.com/fi
+ lm/9999005180-ace-presents-the-history-of-concrete/\nFrom Pushpin NYC: htt
+ ps://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005180-ace-presents-the-history-of-conc
+ rete/
+END:VEVENT
+BEGIN:VEVENT
+UID:685278178cd97f706fa7bd61b852338fd56c650b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T230000Z
+DTEND:20270117T010000Z
+SUMMARY:Leviathan
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2014 · 140min · DCP\nhttps://metrograph
+ .com/film/9999005169-leviathan/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://metrograph.com/film/9999005169-leviathan/
+END:VEVENT
+BEGIN:VEVENT
+UID:886ff8791f3f87d1cd5c88c662c82e55dcd12930@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270116T233000Z
+DTEND:20270117T013000Z
+SUMMARY:Downtown 81 [35mm]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Edo Bertoglio · 2000 · 75min · 35mm\nhttps://metrograph.com/
+ film/9999003936-downtown-81-35mm/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999003936-downtown-81-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:ad15b98f07d85b96c633fed63edbfee00437328c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T011500Z
+DTEND:20270117T031500Z
+SUMMARY:Face/Off
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John Woo · 1997 · 138min · 35mm\nhttps://metrograph.com/film
+ /9999002723-face-off/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999002723-face-off/
+END:VEVENT
+BEGIN:VEVENT
+UID:17949fc58edcc91b70790db75c55dac57d967033@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T014500Z
+DTEND:20270117T034500Z
+SUMMARY:Wolf's Hole
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Věra Chytilová · 1987 · 92min · DCP\nhttps://metrograph.co
+ m/film/9999005137-wolfs-hole/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005137-wolfs-hole/
+END:VEVENT
+BEGIN:VEVENT
+UID:01ad5ade2215d758ba4f62a5d1516ed89ecd8309@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T035000Z
+DTEND:20270117T055000Z
+SUMMARY:Vive L'Amour
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 1994 · 118min · 4K DCP\nhttps://metrograph
+ .com/film/9999002623-vive-lamour/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999002623-vive-lamour/
+END:VEVENT
+BEGIN:VEVENT
+UID:146b1a73bbb66bb7c67d954eea0a0d7d13026e33@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T040000Z
+DTEND:20270117T060000Z
+SUMMARY:Wild at Heart [4K DCP]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:David Lynch · 1990 · 125min · 4K DCP\nhttps://metrograph.com
+ /film/9999001280-wild-at-heart-4k-dcp/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999001280-wild-at-heart-4k-dcp/
+END:VEVENT
+BEGIN:VEVENT
+UID:f3fc757e06e95f6643080822dcbe39b481a6b4d1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T161000Z
+DTEND:20270117T181000Z
+SUMMARY:The King And The Mockingbird
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Grimault · 1980 · 87min · DCP\nhttps://metrograph.com/f
+ ilm/9999001439-the-king-and-the-mockingbird/\nFrom Pushpin NYC: https://pu
+ shpin.city/nyc/
+URL:https://metrograph.com/film/9999001439-the-king-and-the-mockingbird/
+END:VEVENT
+BEGIN:VEVENT
+UID:fbda8a3b192fe00816cf4adf27ae98dcead3b773@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T161500Z
+DTEND:20270117T181500Z
+SUMMARY:Sleeping Beauty
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Clyde Geronimi\, Les Clark\, Eric Larson · 1959 · 75min · 35
+ mm\nhttps://metrograph.com/film/9999004379-sleeping-beauty/\nFrom Pushpin 
+ NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999004379-sleeping-beauty/
+END:VEVENT
+BEGIN:VEVENT
+UID:7920634daff5dc7393f6881fc33669ff8400f411@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T180000Z
+DTEND:20270117T200000Z
+SUMMARY:Elena
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2011 · 109min · DCP\nhttps://metrograph
+ .com/film/9999005181-elena/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005181-elena/
+END:VEVENT
+BEGIN:VEVENT
+UID:679f28f5c3bc1aea1d89f6d4b6e8944674a69bd7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T180000Z
+DTEND:20270117T200000Z
+SUMMARY:Written on the Wind
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Douglas Sirk · 1956 · 99min · 35mm\nhttps://metrograph.com/f
+ ilm/9999002279-written-on-the-wind/\nFrom Pushpin NYC: https://pushpin.cit
+ y/nyc/
+URL:https://metrograph.com/film/9999002279-written-on-the-wind/
+END:VEVENT
+BEGIN:VEVENT
+UID:afa3f16255710f5e31d36692df295b55981741ed@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T201500Z
+DTEND:20270117T221500Z
+SUMMARY:Loveless
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2017 · 127min · DCP\nhttps://metrograph
+ .com/film/9999005182-loveless/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://metrograph.com/film/9999005182-loveless/
+END:VEVENT
+BEGIN:VEVENT
+UID:20a52cfe747bf518203f84df4e4402029ae97235@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T201500Z
+DTEND:20270117T221500Z
+SUMMARY:Paul Grimstad Presents Pink Floyd: The Wall
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Alan Parker · 1982 · 95min · 35mm\nhttps://metrograph.com/fi
+ lm/9999005183-paul-grimstad-presents-pink-floyd-the-wall/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005183-paul-grimstad-presents-pink-floy
+ d-the-wall/
+END:VEVENT
+BEGIN:VEVENT
+UID:fb54fc5d99ecd7bdc0ff25d99502fd4856da1173@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T224000Z
+DTEND:20270118T004000Z
+SUMMARY:The Damned
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Luchino Visconti · 1969 · 156min · 35mm\nhttps://metrograph.
+ com/film/9999000109-the-damned/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://metrograph.com/film/9999000109-the-damned/
+END:VEVENT
+BEGIN:VEVENT
+UID:6d799baa526257556f72ab9dc21de615a4d11634@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T224500Z
+DTEND:20270118T004500Z
+SUMMARY:The Banishment
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2007 · 157min · 4K DCP\nhttps://metrogr
+ aph.com/film/9999005184-the-banishment/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999005184-the-banishment/
+END:VEVENT
+BEGIN:VEVENT
+UID:98931891bba636bd73c84e3983e8418cd8b53df6@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T014500Z
+DTEND:20270118T034500Z
+SUMMARY:Strange Days
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Kathryn Bigelow · 1995 · 145min · 35mm\nhttps://metrograph.c
+ om/film/9999001112-strange-days/\nFrom Pushpin NYC: https://pushpin.city/n
+ yc/
+URL:https://metrograph.com/film/9999001112-strange-days/
+END:VEVENT
+BEGIN:VEVENT
+UID:c71f3253f196ae2b99dbe15435f2d429a50639fe@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T020000Z
+DTEND:20270118T040000Z
+SUMMARY:Vive L'Amour
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 1994 · 118min · 4K DCP\nhttps://metrograph
+ .com/film/9999002623-vive-lamour/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999002623-vive-lamour/
+END:VEVENT
+BEGIN:VEVENT
+UID:8691a40cc71cc0093da11af5a10390c1a01f96e6@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T155000Z
+DTEND:20270118T175000Z
+SUMMARY:My Neighbor Totoro
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Hayao Miyazaki · 1988 · 86min · DCP\nhttps://metrograph.com/
+ film/9999000143-my-neighbor-totoro/\nFrom Pushpin NYC: https://pushpin.cit
+ y/nyc/
+URL:https://metrograph.com/film/9999000143-my-neighbor-totoro/
+END:VEVENT
+BEGIN:VEVENT
+UID:d3d62876a403f1e3e089c235d164297d45b963b2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T160000Z
+DTEND:20270118T180000Z
+SUMMARY:Viridiana
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Luis Buñuel · 1961 · 91min · DCP\nhttps://metrograph.com/fi
+ lm/9999002348-viridiana/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999002348-viridiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2bb1e8cb8cf8ee4e4c210012651036e78cb6821e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T174500Z
+DTEND:20270118T194500Z
+SUMMARY:Vive L'Amour
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 1994 · 118min · 4K DCP\nhttps://metrograph
+ .com/film/9999002623-vive-lamour/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999002623-vive-lamour/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f652734e1ef12cd72bbaf02c4bf27b3c03b63f7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T180000Z
+DTEND:20270118T200000Z
+SUMMARY:1900 [Part 1]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bernardo Bertolucci · 1976 · 162min · 4K DCP\nhttps://metrog
+ raph.com/film/9999005178-1900-part-1/\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://metrograph.com/film/9999005178-1900-part-1/
+END:VEVENT
+BEGIN:VEVENT
+UID:926bb4bea818ea6a0707f531ddd6532cb5533c72@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T201000Z
+DTEND:20270118T221000Z
+SUMMARY:The Godfather
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Francis Ford Coppola · 1972 · 175min · 35mm\nhttps://metrogr
+ aph.com/film/9999003349-the-godfather/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999003349-the-godfather/
+END:VEVENT
+BEGIN:VEVENT
+UID:625beb5b5f7ff991836c4ead59cc7c1dfa596b42@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T213000Z
+DTEND:20270118T233000Z
+SUMMARY:1900 [Part 2]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Bernardo Bertolucci · 1976 · 154min · 4K DCP\nhttps://metrog
+ raph.com/film/9999005179-1900-part-2/\nFrom Pushpin NYC: https://pushpin.c
+ ity/nyc/
+URL:https://metrograph.com/film/9999005179-1900-part-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:d9fdd4397b70d5733314a7c29154191fd4538041@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T233500Z
+DTEND:20270119T013500Z
+SUMMARY:Ran
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Akira Kurosawa · 1985 · 160min · 4K DCP\nhttps://metrograph.
+ com/film/9999003781-ran/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999003781-ran/
+END:VEVENT
+BEGIN:VEVENT
+UID:6261d5f8512617fd9ebf588d3d4766e6608d2cc9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270119T003000Z
+DTEND:20270119T023000Z
+SUMMARY:Basic
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John McTiernan · 2003 · 98min · 35mm\nhttps://metrograph.com
+ /film/9999005176-basic/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005176-basic/
+END:VEVENT
+BEGIN:VEVENT
+UID:b53d275aba34a0d52815dc06ae6974b5a6e600a3@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270119T024500Z
+DTEND:20270119T044500Z
+SUMMARY:Cocktail
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Ronald Donaldson · 1988 · 104min · 35mm\nhttps://metrograph.
+ com/film/9999005177-cocktail/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005177-cocktail/
+END:VEVENT
+BEGIN:VEVENT
+UID:8d7fe4a50068ee8ac76a85888e8c9b1c8172a666@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270119T024500Z
+DTEND:20270119T044500Z
+SUMMARY:Wild at Heart [4K DCP]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:David Lynch · 1990 · 125min · 4K DCP\nhttps://metrograph.com
+ /film/9999001280-wild-at-heart-4k-dcp/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999001280-wild-at-heart-4k-dcp/
+END:VEVENT
+BEGIN:VEVENT
+UID:8238aedc04b4af0c7324b509369285030ed05785@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T181500Z
+DTEND:20270122T201500Z
+SUMMARY:The Return
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2003 · 110min · 35mm\nhttps://metrograp
+ h.com/film/9999005168-the-return/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999005168-the-return/
+END:VEVENT
+BEGIN:VEVENT
+UID:e1608d0c13c3663d79dee3d899b9dfd354346dd6@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T203000Z
+DTEND:20270122T223000Z
+SUMMARY:Loveless
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2017 · 127min · DCP\nhttps://metrograph
+ .com/film/9999005182-loveless/\nFrom Pushpin NYC: https://pushpin.city/nyc
+ /
+URL:https://metrograph.com/film/9999005182-loveless/
+END:VEVENT
+BEGIN:VEVENT
+UID:4d011e5eee07202f15648b1036df95bc892a76a9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T203000Z
+DTEND:20270122T223000Z
+SUMMARY:Raise the Red Lantern
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Yimou Zhang · 1991 · 125min · 4K DCP\nhttps://metrograph.com
+ /film/9999004742-raise-the-red-lantern/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999004742-raise-the-red-lantern/
+END:VEVENT
+BEGIN:VEVENT
+UID:1953678ce550e7a923e810927b26bc3519c6df0e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+SUMMARY:Masayume
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Nao Yoshigai · 2026 · 110min · DCP\nhttps://metrograph.com/f
+ ilm/9999005185-masayume/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005185-masayume/
+END:VEVENT
+BEGIN:VEVENT
+UID:8981a9d2c65e9fc1853b4a8005de9a37903e7f60@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+SUMMARY:One from the Heart
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Francis Ford Coppola · 1982 · 107min · 35mm\nhttps://metrogr
+ aph.com/film/9999005187-one-from-the-heart/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://metrograph.com/film/9999005187-one-from-the-heart/
+END:VEVENT
+BEGIN:VEVENT
+UID:9df420f817ff547b73144a0e8a20b21b73f757b1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T014000Z
+DTEND:20270123T034000Z
+SUMMARY:Rebels of the Neon God
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Tsai Ming-liang · 1992 · 106min · DCP\nhttps://metrograph.co
+ m/film/9999003028-rebels-of-the-neon-god/\nFrom Pushpin NYC: https://pushp
+ in.city/nyc/
+URL:https://metrograph.com/film/9999003028-rebels-of-the-neon-god/
+END:VEVENT
+BEGIN:VEVENT
+UID:a474fcb1bedd8413dc52e49cf2a435e887d28cac@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T035000Z
+DTEND:20270123T055000Z
+SUMMARY:Ishtar
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Elaine May · 1987 · 107min · 4K DCP\nhttps://metrograph.com/
+ film/9999001178-ishtar/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999001178-ishtar/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e5cb501c5a4152cff677a7c325d8c1f7c1a23cb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T160000Z
+DTEND:20270123T180000Z
+SUMMARY:The Godfather
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Francis Ford Coppola · 1972 · 175min · 35mm\nhttps://metrogr
+ aph.com/film/9999003349-the-godfather/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999003349-the-godfather/
+END:VEVENT
+BEGIN:VEVENT
+UID:c4b1e1ca3b650ffcac4c64c693ede98c38172c9f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T163000Z
+DTEND:20270123T183000Z
+SUMMARY:La Religieuse (The Nun)
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jacques Rivette · 1966 · 140min · 4K DCP\nhttps://metrograph
+ .com/film/9999002356-la-religieuse-the-nun/\nFrom Pushpin NYC: https://pus
+ hpin.city/nyc/
+URL:https://metrograph.com/film/9999002356-la-religieuse-the-nun/
+END:VEVENT
+BEGIN:VEVENT
+UID:af2304f338c855dbea877d3088226ec25a1acff4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T191500Z
+DTEND:20270123T211500Z
+SUMMARY:Giant
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:George Stevens · 1956 · 201min · 4K DCP\nhttps://metrograph.
+ com/film/9999005186-giant/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005186-giant/
+END:VEVENT
+BEGIN:VEVENT
+UID:cf7f7d4f687d1c08bf3b950a01fa1c6a13cdd4ec@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T192500Z
+DTEND:20270123T212500Z
+SUMMARY:Apocalypse Now: Redux
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Francis Ford Coppola · 2001 · 202min · 35mm\nhttps://metrogr
+ aph.com/film/9999001347-apocalypse-now-redux/\nFrom Pushpin NYC: https://p
+ ushpin.city/nyc/
+URL:https://metrograph.com/film/9999001347-apocalypse-now-redux/
+END:VEVENT
+BEGIN:VEVENT
+UID:9c3b14937e82763a4cf16f90329b89d3362879ec@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T230000Z
+DTEND:20270124T010000Z
+SUMMARY:Masayume
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Nao Yoshigai · 2026 · 110min · DCP\nhttps://metrograph.com/f
+ ilm/9999005185-masayume/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005185-masayume/
+END:VEVENT
+BEGIN:VEVENT
+UID:915b2d6812cc1af50476556d24c342d2dfca290f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T231500Z
+DTEND:20270124T011500Z
+SUMMARY:The Trial
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Orson Welles · 1962 · 119min · 4K DCP\nhttps://metrograph.co
+ m/film/9999004450-the-trial/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999004450-the-trial/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b169c6ce456b33683ac7e921e75aa18fec72152@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T014000Z
+DTEND:20270124T034000Z
+SUMMARY:Animal Kingdom
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:David Michôd · 2010 · 113min · DCP\nhttps://metrograph.com/
+ film/9999005167-animal-kingdom/\nFrom Pushpin NYC: https://pushpin.city/ny
+ c/
+URL:https://metrograph.com/film/9999005167-animal-kingdom/
+END:VEVENT
+BEGIN:VEVENT
+UID:7f5736cb7284c4fb8296b963de543dee7893b8ba@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T014500Z
+DTEND:20270124T034500Z
+SUMMARY:Javier Acevedo selects Carrie
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Brian De Palma · 1976 · 98min · 4K DCP\nhttps://metrograph.c
+ om/film/9999000198-javier-acevedo-selects-carrie/\nFrom Pushpin NYC: https
+ ://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999000198-javier-acevedo-selects-carrie/
+END:VEVENT
+BEGIN:VEVENT
+UID:a950170ba4a62fd141b71edc7c414d4061876d86@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T035000Z
+DTEND:20270124T055000Z
+SUMMARY:Basic Instinct
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Verhoeven · 1992 · 127min · 35mm\nhttps://metrograph.co
+ m/film/9999000456-basic-instinct/\nFrom Pushpin NYC: https://pushpin.city/
+ nyc/
+URL:https://metrograph.com/film/9999000456-basic-instinct/
+END:VEVENT
+BEGIN:VEVENT
+UID:caa54e19a59b4403fb8cb302396596b31a5622ad@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T040000Z
+DTEND:20270124T060000Z
+SUMMARY:Climax
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Gaspar Noe · 2018 · 97min · DCP\nhttps://metrograph.com/film
+ /9999001814-climax/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999001814-climax/
+END:VEVENT
+BEGIN:VEVENT
+UID:5e00db6322b0203151f1424f2090b78ce8eda048@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T160000Z
+DTEND:20270124T180000Z
+SUMMARY:Sleeping Beauty
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Clyde Geronimi\, Les Clark\, Eric Larson · 1959 · 75min · 35
+ mm\nhttps://metrograph.com/film/9999004379-sleeping-beauty/\nFrom Pushpin 
+ NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999004379-sleeping-beauty/
+END:VEVENT
+BEGIN:VEVENT
+UID:673a2859f7c513438cd466646408c78e358f6b13@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T163000Z
+DTEND:20270124T183000Z
+SUMMARY:Art Cinema for Tots: Tales from the Forest
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Yuri Norstein · 1973 · 42min · DCP\nhttps://metrograph.com/f
+ ilm/9999005138-art-cinema-for-tots-tales-from-the-forest/\nFrom Pushpin NY
+ C: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005138-art-cinema-for-tots-tales-from-t
+ he-forest/
+END:VEVENT
+BEGIN:VEVENT
+UID:b9a92251db161a8fc67207f0d43e6b4abd4956a0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T174500Z
+DTEND:20270124T194500Z
+SUMMARY:Curse of the Golden Flower
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Yimou Zhang · 2006 · 114min · 35mm\nhttps://metrograph.com/f
+ ilm/9999005188-curse-of-the-golden-flower/\nFrom Pushpin NYC: https://push
+ pin.city/nyc/
+URL:https://metrograph.com/film/9999005188-curse-of-the-golden-flower/
+END:VEVENT
+BEGIN:VEVENT
+UID:d25bd4b41da67ce017a0f67a95ce7b0c8985d058@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T180000Z
+DTEND:20270124T200000Z
+SUMMARY:The King And The Mockingbird
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Paul Grimault · 1980 · 87min · DCP\nhttps://metrograph.com/f
+ ilm/9999001439-the-king-and-the-mockingbird/\nFrom Pushpin NYC: https://pu
+ shpin.city/nyc/
+URL:https://metrograph.com/film/9999001439-the-king-and-the-mockingbird/
+END:VEVENT
+BEGIN:VEVENT
+UID:d75ba11f9ac1d993d0c260cf34cf910948bff60a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T200000Z
+DTEND:20270124T220000Z
+SUMMARY:Masayume
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Nao Yoshigai · 2026 · 110min · DCP\nhttps://metrograph.com/f
+ ilm/9999005185-masayume/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005185-masayume/
+END:VEVENT
+BEGIN:VEVENT
+UID:28e46c95ca0de2730faf0c04b943795d8ca81475@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T201000Z
+DTEND:20270124T221000Z
+SUMMARY:Kafka
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Steven Soderbergh · 1991 · 98min · 4K DCP\nhttps://metrograp
+ h.com/film/9999005189-kafka/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999005189-kafka/
+END:VEVENT
+BEGIN:VEVENT
+UID:5c8649f9244651520b19db6d251971133d302629@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T221000Z
+DTEND:20270125T001000Z
+SUMMARY:The Banishment
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Andrey Zvyagintsev · 2007 · 157min · 4K DCP\nhttps://metrogr
+ aph.com/film/9999005184-the-banishment/\nFrom Pushpin NYC: https://pushpin
+ .city/nyc/
+URL:https://metrograph.com/film/9999005184-the-banishment/
+END:VEVENT
+BEGIN:VEVENT
+UID:560f5644c998eee5c8c62de7970743a813e509ec@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T221500Z
+DTEND:20270125T001500Z
+SUMMARY:Face/Off
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:John Woo · 1997 · 138min · 35mm\nhttps://metrograph.com/film
+ /9999002723-face-off/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999002723-face-off/
+END:VEVENT
+BEGIN:VEVENT
+UID:d830c3ce99c5d17bca02db96fb76087fb66371f4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270125T010000Z
+DTEND:20270125T030000Z
+SUMMARY:Wild at Heart [4K DCP]
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:David Lynch · 1990 · 125min · 4K DCP\nhttps://metrograph.com
+ /film/9999001280-wild-at-heart-4k-dcp/\nFrom Pushpin NYC: https://pushpin.
+ city/nyc/
+URL:https://metrograph.com/film/9999001280-wild-at-heart-4k-dcp/
+END:VEVENT
+BEGIN:VEVENT
+UID:471c7b5459a50ed9496e2e3be86751bf980c7327@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270125T011000Z
+DTEND:20270125T031000Z
+SUMMARY:Ishtar
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Elaine May · 1987 · 107min · 4K DCP\nhttps://metrograph.com/
+ film/9999001178-ishtar/\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999001178-ishtar/
+END:VEVENT
+BEGIN:VEVENT
+UID:6ebf61dcf0019e234c5beb16c5f7e9c5047bb835@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270131T160000Z
+DTEND:20270131T180000Z
+SUMMARY:Class Relations
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:Jean-Marie Straub\, Danièle Huillet · 1983 · 126min · 35mm\
+ nhttps://metrograph.com/film/9999003382-class-relations/\nFrom Pushpin NYC
+ : https://pushpin.city/nyc/
+URL:https://metrograph.com/film/9999003382-class-relations/
+END:VEVENT
+END:VCALENDAR

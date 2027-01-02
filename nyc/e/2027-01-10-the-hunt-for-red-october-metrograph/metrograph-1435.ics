@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5c93626c340b24d0cf42941fe81672a82d86d9fd@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T193500Z
+DTEND:20270110T213500Z
+SUMMARY:The Hunt for Red October
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999005173-the-hunt-for-red-october
+ /
+URL:https://metrograph.com/film/9999005173-the-hunt-for-red-october/
+END:VEVENT
+END:VCALENDAR

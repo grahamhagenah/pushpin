@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:81962fc25276e4e982ceb6e1fe9950a90d2ac3ed@pushpin.city
+DTSTAMP:20270326T000000Z
+DTSTART:20270326T230000Z
+DTEND:20270327T010000Z
+SUMMARY:Goodnight Moonshine
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/goodnight-moonshine/
+URL:https://www.passim.org/live-music/events/goodnight-moonshine/
+END:VEVENT
+END:VCALENDAR

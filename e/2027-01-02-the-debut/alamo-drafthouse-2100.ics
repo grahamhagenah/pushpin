@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:270102a86740f5b0f499d0b99832ee7b46bf6a9a@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270103T020000Z
+DTEND:20270103T040000Z
+SUMMARY:The Debut
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/the-debut
+URL:https://drafthouse.com/boston/show/the-debut
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:310778cb0bfe9f5280c4d450b7a0cdf6033b1bcc@pushpin.city
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Philip Glass' A Madrigal Opera directed by R.B. Schlather\, featuri
+ ng Trinity Choir
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/philip-glasss-madrigal-op
+ era-3-13-2027-90-anniversary
+URL:https://www.nationalsawdust.org/event/philip-glasss-madrigal-opera-3-13
+ -2027-90-anniversary
+END:VEVENT
+END:VCALENDAR

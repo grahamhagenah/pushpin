@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:619f8e254291704a30d7fdcd78a49682f6d3cb5e@pushpin.city
+DTSTAMP:20270312T000000Z
+DTSTART:20270313T030000Z
+DTEND:20270313T050000Z
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1752665
+URL:https://www.sinclaircambridge.com/events/detail/1752665
+END:VEVENT
+END:VCALENDAR

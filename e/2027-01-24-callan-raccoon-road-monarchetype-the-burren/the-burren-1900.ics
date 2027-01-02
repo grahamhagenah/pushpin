@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fb27f216191cc92bc28fc3bab58d161fcf4a8dad@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270125T000000Z
+DTEND:20270125T020000Z
+SUMMARY:Callan\, Raccoon Road\, Monarchetype
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1960
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1960
+END:VEVENT
+END:VCALENDAR

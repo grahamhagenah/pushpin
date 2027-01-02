@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:78a9ddfd9f0d2e9e6328043c5bde23f62a80be0e@pushpin.city
+DTSTAMP:20270401T000000Z
+DTSTART:20270402T000000Z
+DTEND:20270402T020000Z
+SUMMARY:Young Franco
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1746991
+URL:https://www.sinclaircambridge.com/events/detail/1746991
+END:VEVENT
+END:VCALENDAR

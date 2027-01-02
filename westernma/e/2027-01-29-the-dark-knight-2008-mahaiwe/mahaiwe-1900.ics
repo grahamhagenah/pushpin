@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0dd69980d0ffd752a9271962b75961b10aeac066@pushpin.city
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+SUMMARY:The Dark Knight (2008)
+LOCATION:Mahaiwe\, 14 Castle Street\, Great Barrington\, MA
+DESCRIPTION:https://mahaiwe.org/event/the-dark-knight-2008/
+URL:https://mahaiwe.org/event/the-dark-knight-2008/
+END:VEVENT
+END:VCALENDAR

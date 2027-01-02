@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:54440d42441df0eec57b8302a0e41955e6346c32@pushpin.city
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+SUMMARY:Into the Jaws of the Ogre
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/film/into-the-jaws-of-the-ogre?event=
+ 183801
+URL:https://www.mfa.org/event/film/into-the-jaws-of-the-ogre?event=183801
+END:VEVENT
+END:VCALENDAR

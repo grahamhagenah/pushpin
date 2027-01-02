@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:023d6acf0d791e2ceb63227733fbdc42c1d88889@pushpin.city
+DTSTAMP:20270131T000000Z
+DTSTART:20270201T003000Z
+DTEND:20270201T023000Z
+SUMMARY:Hans – A Young Man in Germany
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62597
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62597
+END:VEVENT
+END:VCALENDAR

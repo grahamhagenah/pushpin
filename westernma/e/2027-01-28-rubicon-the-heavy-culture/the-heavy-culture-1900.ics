@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:657326015368fc90501c9a5899744a94680a0fc9@pushpin.city
+DTSTAMP:20270128T000000Z
+DTSTART:20270129T000000Z
+DTEND:20270129T020000Z
+SUMMARY:Rubicon
+LOCATION:The Heavy Culture\, 1 Northampton St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.theheavyculture.coop/event-details-registration/rub
+ icon
+URL:https://www.theheavyculture.coop/event-details-registration/rubicon
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51601397c10b1a40852ff095275f4f8bf52bfc7d@pushpin.city
+DTSTAMP:20270119T000000Z
+DTSTART:20270120T000000Z
+DTEND:20270120T020000Z
+SUMMARY:The Two Jakes
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/the-two-jakes/
+URL:https://nitehawkcinema.com/prospectpark/movies/the-two-jakes/
+END:VEVENT
+END:VCALENDAR

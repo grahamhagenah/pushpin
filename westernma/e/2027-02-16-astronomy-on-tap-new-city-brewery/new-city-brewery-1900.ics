@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fecbb60430401493dd9ef32b9dd94ee4c46db860@pushpin.city
+DTSTAMP:20270216T000000Z
+DTSTART:20270217T000000Z
+DTEND:20270217T020000Z
+SUMMARY:Astronomy on Tap
+LOCATION:New City Brewery\, 180 Pleasant St\, Easthampton\, MA 01027
+DESCRIPTION:https://www.newcitybrewery.com/events-1/astronomy-on-tap-gkpbh
+URL:https://www.newcitybrewery.com/events-1/astronomy-on-tap-gkpbh
+END:VEVENT
+END:VCALENDAR

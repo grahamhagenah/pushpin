@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f78e80f13156d0c97ccba23c93e47ec074ba3d6@pushpin.city
+DTSTAMP:20270130T000000Z
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+SUMMARY:Moon Over My Hammy
+LOCATION:Shea Theater\, 71 Avenue A\, Turners Falls\, MA 01376
+DESCRIPTION:https://sheatheater.org/d/23351/Shea-Presents-Moon-Over-My-Hamm
+ y
+URL:https://sheatheater.org/d/23351/Shea-Presents-Moon-Over-My-Hammy
+END:VEVENT
+END:VCALENDAR

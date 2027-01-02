@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:857fd70c1605e2268e7bdbfc14b2770f3b313377@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T190000Z
+DTEND:20270105T210000Z
+SUMMARY:The Umbrellas of Cherbourg
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999000606-the-umbrellas-of-cherbou
+ rg/
+URL:https://metrograph.com/film/9999000606-the-umbrellas-of-cherbourg/
+END:VEVENT
+END:VCALENDAR

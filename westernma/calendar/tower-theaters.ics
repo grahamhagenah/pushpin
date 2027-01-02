@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Tower Theaters
+X-WR-CALDESC:What’s coming up at Tower Theaters\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:eb1bbd1ebe47e6ee87d7fd92278641f8e38a3616@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T164500Z
+DTEND:20270102T184500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\n2 hr. 31 mins\nhttps://www.tower
+ theaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:89d471f02b296d91917db30b87ec71498527b21e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T173000Z
+DTEND:20270102T193000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 12:30pm\, 3:15pm\, 6pm\n2 hr. 1 mins\nhttps://www.towert
+ heaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca2d4b8945b5a6498f371eacbb5b1b319ae72a27@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T164500Z
+DTEND:20270103T184500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\n2 hr. 31 mins\nhttps://www.tower
+ theaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d36539592e78e2aad0497e6ed36f1593be0218c@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 12:30pm\, 3:15pm\, 6pm\n2 hr. 1 mins\nhttps://www.towert
+ heaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:988c39b59efbb48af82fc3b75886f07e43cbcf7e@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T164500Z
+DTEND:20270104T184500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\n2 hr. 31 mins\nhttps://www.tower
+ theaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ac0a98c1f69bafe195da73e71b2427ce6368a41a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T173000Z
+DTEND:20270104T193000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 12:30pm\, 3:15pm\, 6pm\n2 hr. 1 mins\nhttps://www.towert
+ heaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:a61d0dff854ac61391bd351294a4311322e49140@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T143000Z
+DTEND:20270105T163000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 9:30am\, 11:45am\, 3pm\, 6:15pm\n2 hr. 31 mins\nhttps://
+ www.towertheaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/we
+ sternma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:de8c213e19d4d878a4d37bfc55c3fbafae54a853@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T143000Z
+DTEND:20270105T163000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 9:30am\, 12:30pm\, 3:15pm\, 6pm\n2 hr. 1 mins\nhttps://w
+ ww.towertheaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/wes
+ ternma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:7526361fd2fb3f0a1ab6c9a6e26398def2df5ead@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T200000Z
+DTEND:20270106T220000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 3pm\, 6:15pm\n2 hr. 31 mins\nhttps://www.towertheaters.c
+ om/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:daedb593f414a23bad7927f54739a67ef888c7b1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T201500Z
+DTEND:20270106T221500Z
+SUMMARY:Jumanji: Open World
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 3:15pm\, 6pm\n2 hr. 1 mins\nhttps://www.towertheaters.co
+ m/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:1bb90b89130a0af25b03b047e7ea36c92d768e42@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T164500Z
+DTEND:20270107T184500Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 11:45am\, 3pm\, 6:15pm\n2 hr. 31 mins\nhttps://www.tower
+ theaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:02122e73358d094d02e6ee5144bb5e641b34a7d8@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T173000Z
+DTEND:20270107T193000Z
+SUMMARY:Jumanji: Open World
+LOCATION:Tower Theaters\, 19 College St\, South Hadley\, MA 01075
+DESCRIPTION:Times: 12:30pm\, 3:15pm\, 6pm\n2 hr. 1 mins\nhttps://www.towert
+ heaters.com/\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.towertheaters.com/
+END:VEVENT
+END:VCALENDAR

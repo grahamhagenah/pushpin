@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e4c7de77b1d4cd17d35ebcccd679e29f81f6563@pushpin.city
+DTSTAMP:20270128T000000Z
+DTSTART:20270129T000000Z
+DTEND:20270129T020000Z
+SUMMARY:Outcry (Bidad)
+LOCATION:MFA\, 465 Huntington Ave\, Boston\, MA 02115
+DESCRIPTION:https://www.mfa.org/event/film/outcry-bidad?event=183731
+URL:https://www.mfa.org/event/film/outcry-bidad?event=183731
+END:VEVENT
+END:VCALENDAR

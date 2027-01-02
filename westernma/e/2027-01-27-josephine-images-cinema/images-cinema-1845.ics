@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9eb59eeab63c8563916323c73b50fb69da7cb4a9@pushpin.city
+DTSTAMP:20270127T000000Z
+DTSTART:20270127T234500Z
+DTEND:20270128T014500Z
+SUMMARY:Josephine
+LOCATION:Images Cinema\, 50 Spring St\, Williamstown\, MA 01267
+DESCRIPTION:https://www.imagescinema.org/movie/josephine
+URL:https://www.imagescinema.org/movie/josephine
+END:VEVENT
+END:VCALENDAR

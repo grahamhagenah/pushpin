@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e329b2835c0d90d4b75e6f568938afb147b2954f@pushpin.city
+DTSTAMP:20270130T000000Z
+DTSTART:20270131T000000Z
+DTEND:20270131T020000Z
+SUMMARY:The Byrne Brothers
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1946
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1946
+END:VEVENT
+END:VCALENDAR

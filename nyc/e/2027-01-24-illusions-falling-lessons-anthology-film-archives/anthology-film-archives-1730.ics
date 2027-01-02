@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b67c19324a055009fe60835ee09fbd334b6b047@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T223000Z
+DTEND:20270125T003000Z
+SUMMARY:Illusions + Falling Lessons
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62477
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62477
+END:VEVENT
+END:VCALENDAR

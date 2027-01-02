@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4fc34be636e695b7829fc35a182596d02def9b3c@pushpin.city
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Exhibition Opening Reception — William Blasko: Fellowship and Fea
+ thers
+LOCATION:Jamaica Plain Library
+DESCRIPTION:https://bpl.bibliocommons.com/events/6b328bee89c5d52f836399db
+URL:https://bpl.bibliocommons.com/events/6b328bee89c5d52f836399db
+END:VEVENT
+END:VCALENDAR

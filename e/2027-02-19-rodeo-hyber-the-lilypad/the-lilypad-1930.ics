@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c6e5ad4c0a6c5271815504dec9fb47b64a7448ff@pushpin.city
+DTSTAMP:20270219T000000Z
+DTSTART:20270220T003000Z
+DTEND:20270220T023000Z
+SUMMARY:Rodeo / Hyber
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/2/19/rodeo-hyber
+URL:https://www.lilypadinman.com/home/2027/2/19/rodeo-hyber
+END:VEVENT
+END:VCALENDAR

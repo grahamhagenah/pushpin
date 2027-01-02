@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7be7579631b7923e8c72e79c9cc7b25f99d11e81@pushpin.city
+DTSTAMP:20270118T000000Z
+DTSTART:20270118T201500Z
+DTEND:20270118T221500Z
+SUMMARY:Steel Magnolias
+LOCATION:Alamo Drafthouse\, 60 Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:https://drafthouse.com/boston/show/steel-magnolias
+URL:https://drafthouse.com/boston/show/steel-magnolias
+END:VEVENT
+END:VCALENDAR

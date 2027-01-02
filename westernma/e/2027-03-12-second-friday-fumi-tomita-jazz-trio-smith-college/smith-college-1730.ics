@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9743a17f2699920eb5658070dda2ec09cb020fde@pushpin.city
+DTSTAMP:20270312T000000Z
+DTSTART:20270312T223000Z
+DTEND:20270313T003000Z
+SUMMARY:Second Friday: Fumi Tomita Jazz Trio
+LOCATION:Smith College\, 10 Elm St\, Northampton\, MA 01063
+DESCRIPTION:https://www.smith.edu/news-events/events/second-friday-fumi-tom
+ ita-jazz-trio
+URL:https://www.smith.edu/news-events/events/second-friday-fumi-tomita-jazz
+ -trio
+END:VEVENT
+END:VCALENDAR

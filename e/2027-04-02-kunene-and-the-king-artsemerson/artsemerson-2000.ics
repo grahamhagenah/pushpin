@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35e030fa4a54e2b32ac72dbadde6ae27b0f1038a@pushpin.city
+DTSTAMP:20270402T000000Z
+DTSTART:20270403T000000Z
+DTEND:20270403T020000Z
+SUMMARY:Kunene and the King
+LOCATION:ArtsEmerson\, 559 Washington St\, Boston\, MA 02111
+DESCRIPTION:https://artsemerson.org/event/kunene-and-the-king-5/
+URL:https://artsemerson.org/event/kunene-and-the-king-5/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d8fce87a2a23d77cd7277269200c9a708ce588ce@pushpin.city
+DTSTAMP:20270107T000000Z
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+SUMMARY:Dock Street Fight Club\, Nate Deslauriers\, The John Wood Band
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://therockwell.org/calendar/dsfc-nate-deslauriers-the-john
+ -wood-band/
+URL:https://therockwell.org/calendar/dsfc-nate-deslauriers-the-john-wood-ba
+ nd/
+END:VEVENT
+END:VCALENDAR

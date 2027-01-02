@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:220c7686422ff95dccb8c0360a2297f62aca22a0@pushpin.city
+DTSTAMP:20270402T000000Z
+DTSTART:20270403T000000Z
+DTEND:20270403T020000Z
+SUMMARY:Baklava Express
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/baklava-express/
+URL:https://www.theplatformkendall.org/productions/baklava-express/
+END:VEVENT
+END:VCALENDAR

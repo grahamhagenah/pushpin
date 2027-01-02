@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2d3e075d3ca8e3d9f047cebd19fc4b335818228a@pushpin.city
+DTSTAMP:20270130T000000Z
+DTSTART:20270130T170000Z
+DTEND:20270130T190000Z
+SUMMARY:Wallace & Gromit: The Classic Shorts
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/wallace-gromit-t
+ he-classic-shorts/
+URL:https://nitehawkcinema.com/prospectpark/movies/wallace-gromit-the-class
+ ic-shorts/
+END:VEVENT
+END:VCALENDAR

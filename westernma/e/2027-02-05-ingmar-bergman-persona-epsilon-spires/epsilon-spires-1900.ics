@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3dc207a1ce78a618482c815123fe21812645f323@pushpin.city
+DTSTAMP:20270205T000000Z
+DTSTART:20270206T000000Z
+DTEND:20270206T020000Z
+SUMMARY:Ingmar Bergman PERSONA
+LOCATION:Epsilon Spires\, 190 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:https://www.epsilonspires.org/event-info/ingmar-bergman-persona
+URL:https://www.epsilonspires.org/event-info/ingmar-bergman-persona
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Boston · Sally O'Brien's
+X-WR-CALDESC:What’s coming up at Sally O'Brien's\, from Pushpin Boston.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:f564de1422a68fe9ab4ffd6a28a1376f831f7eeb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T003000Z
+DTEND:20270103T023000Z
+SUMMARY:Stan Martin Band
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:$10\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:f402f87438f87955a9dba0b118425e1172623840@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T220000Z
+DTEND:20270104T000000Z
+SUMMARY:Lonesome Steve & The Fugitives ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:Free Show\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c895b6e585906077347db908f4cfdab3cf86021@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T023000Z
+DTEND:20270104T043000Z
+SUMMARY:Dub Apocalypse
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:fce9c41dd6993af24dc85faa06b50b508aeb8242@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T003000Z
+DTEND:20270105T023000Z
+SUMMARY:The White Owls
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover Residency\nhttps://www.sallyobriensbar.com/music/\nFro
+ m Pushpin Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:dfc824afc936d035b31f2224632b925db517c184@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T003000Z
+DTEND:20270108T023000Z
+SUMMARY:Adam Sherman Band
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:https://www.sallyobriensbar.com/music/\nFrom Pushpin Boston: ht
+ tps://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:6127f0c0be879fcd8a612d8c711221f46fa1dcf4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T003000Z
+DTEND:20270109T023000Z
+SUMMARY:Tom Hagerty Band
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:$10\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f435ddf29f3ac43af6211f93e8283551d3e8555@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T003000Z
+DTEND:20270110T023000Z
+SUMMARY:Johnny Hoy & the Bluefish
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:$10\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b2e644bbd79881715f3e02774da91136ef7d7d1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T220000Z
+DTEND:20270111T000000Z
+SUMMARY:Ska Party! ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:Free Show\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:108e98ba2056f941265622c09eefef8a7e6cfb2d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T023000Z
+DTEND:20270111T043000Z
+SUMMARY:Dub Apocalypse
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:6250e5ce263a775357cb45794a83c2e81d9a58a6@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270112T003000Z
+DTEND:20270112T023000Z
+SUMMARY:The White Owls
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover Residency\nhttps://www.sallyobriensbar.com/music/\nFro
+ m Pushpin Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:86b1e2822d30c426004d6791677a8f1d45dcf13b@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270117T220000Z
+DTEND:20270118T000000Z
+SUMMARY:The Casitas ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:Free Show\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f1fb4f903c5e1a44e0e211032dc82da857f0a22@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270118T023000Z
+DTEND:20270118T043000Z
+SUMMARY:Dub Apocalypse
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:92b620f08dc4db332be69800a2ffc70813e0b8d5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270119T003000Z
+DTEND:20270119T023000Z
+SUMMARY:The White Owls
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover Residency\nhttps://www.sallyobriensbar.com/music/\nFro
+ m Pushpin Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:d034e1e2f48e4cd8b856d14b382bdbd7b3ce7bc0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270121T003000Z
+DTEND:20270121T023000Z
+SUMMARY:Ghost Truckers
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:Free show\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:80313b5301fa846059340790431d1c7ae6ba0fd0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T003000Z
+DTEND:20270122T023000Z
+SUMMARY:Eddie Scheer's Thursday Night Special
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:Free show\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:13c9d26be90f0a46c2d2c3442303f462ce68890a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270123T003000Z
+DTEND:20270123T023000Z
+SUMMARY:Dave Hull & The Dirty Angels
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:$10\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:86c5427b619b0edf2db175cb667be42103597542@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T003000Z
+DTEND:20270124T023000Z
+SUMMARY:Mule Variations
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:$10\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f3d141eba8fdfddeaf4efbe1a6b232fbbcfaf90@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270124T220000Z
+DTEND:20270125T000000Z
+SUMMARY:Jim & Tonic ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:Free Show\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:ef659fc5e9cca545239f9a2bdbfbe52328d8b033@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270125T023000Z
+DTEND:20270125T043000Z
+SUMMARY:Dub Apocalypse
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:9ebc305bb499b2d74ec860135844a02e27a71902@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270126T003000Z
+DTEND:20270126T023000Z
+SUMMARY:The White Owls
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover Residency\nhttps://www.sallyobriensbar.com/music/\nFro
+ m Pushpin Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc00517517ec1c28b61ceaaa657d14935c1236da@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270130T003000Z
+DTEND:20270130T023000Z
+SUMMARY:Theo Griffin
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:$10\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a0d421efcb96d75a09a25293b54403362590e6f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270131T003000Z
+DTEND:20270131T023000Z
+SUMMARY:Peter Hoffman's Better Great Than Never ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b7da50b7ac657c08877c369805f53a390a88fe0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270131T023000Z
+DTEND:20270131T043000Z
+SUMMARY:Scott Damgaard & The Bubbs
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:$10\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin Bosto
+ n: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:b7877bd834a4db3d85b9a62f4fa1b399f1b160f4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270131T220000Z
+DTEND:20270201T000000Z
+SUMMARY:Haymakers\, Stop Calling Me Frank ... followed by ...
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:Free Show\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin
+  Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:65429d572e759bdad08f83efaea6f5db6335b0ce@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270201T023000Z
+DTEND:20270201T043000Z
+SUMMARY:Dub Apocalypse
+LOCATION:Sally O'Brien's\, 335 Somerville Ave\, Somerville\, MA 02143
+DESCRIPTION:No cover\nhttps://www.sallyobriensbar.com/music/\nFrom Pushpin 
+ Boston: https://pushpin.city/
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+END:VCALENDAR

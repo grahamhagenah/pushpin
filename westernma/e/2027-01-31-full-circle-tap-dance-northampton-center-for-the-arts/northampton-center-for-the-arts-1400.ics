@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7b23110d9d124232cd685b25333d9dfb754e80bd@pushpin.city
+DTSTAMP:20270131T000000Z
+DTSTART:20270131T190000Z
+DTEND:20270131T210000Z
+SUMMARY:Full Circle Tap Dance
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/full-circle-tap-dance
+URL:https://www.nohoarts.org/full-circle-tap-dance
+END:VEVENT
+END:VCALENDAR

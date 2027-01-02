@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a743ea0c15fa08cdbbfbccc6d1fce3bd2fe0ad1@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270106T000000Z
+DTEND:20270106T020000Z
+SUMMARY:Coolidge Breakthrough Artist Award Honoring Markus Schleinzer
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/events/coolidge-breakthrough-artist-award-
+ honoring-markus-schleinzer
+URL:https://coolidge.org/events/coolidge-breakthrough-artist-award-honoring
+ -markus-schleinzer
+END:VEVENT
+END:VCALENDAR

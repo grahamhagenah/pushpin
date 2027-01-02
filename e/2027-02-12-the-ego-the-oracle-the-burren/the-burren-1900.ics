@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d928557318f8efdab42ac76806f46803960e6ad@pushpin.city
+DTSTAMP:20270212T000000Z
+DTSTART:20270213T000000Z
+DTEND:20270213T020000Z
+SUMMARY:The Ego & The Oracle
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1746
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1746
+END:VEVENT
+END:VCALENDAR

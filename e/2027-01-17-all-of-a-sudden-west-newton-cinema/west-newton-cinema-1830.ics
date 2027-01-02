@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e03631d60475bb9debda8e6eec8bd3c7f8ba637@pushpin.city
+DTSTAMP:20270117T000000Z
+DTSTART:20270117T233000Z
+DTEND:20270118T013000Z
+SUMMARY:All of a Sudden
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/all-of-a-sudden
+URL:https://www.westnewtoncinema.com/movie/all-of-a-sudden
+END:VEVENT
+END:VCALENDAR

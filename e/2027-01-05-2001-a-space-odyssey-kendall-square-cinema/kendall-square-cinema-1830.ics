@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6feaa00f08f2e0ff177fc1145862e6678b0ab579@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T233000Z
+DTEND:20270106T013000Z
+SUMMARY:2001: A Space Odyssey
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/720f0206-
+ f5f1-5383-b787-2babb3c265ea
+URL:https://booking.landmarktheatres.com/launch/ticketing/720f0206-f5f1-538
+ 3-b787-2babb3c265ea
+END:VEVENT
+END:VCALENDAR

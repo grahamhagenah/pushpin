@@ -1,0 +1,231 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin NYC · Spectacle
+X-WR-CALDESC:What’s coming up at Spectacle\, from Pushpin NYC.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:eedede77d7cce35d099267f233ff1e70ae6ad903@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Anime No Gogo
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/anime-no-gogo/\nFrom Pushpin N
+ YC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/anime-no-gogo/
+END:VEVENT
+BEGIN:VEVENT
+UID:36bb7b9491f2629fd19b604faabcf1ca7da36037@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T220000Z
+DTEND:20270103T000000Z
+SUMMARY:Nostos: The Return
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#nostos
+ \nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#nostos
+END:VEVENT
+BEGIN:VEVENT
+UID:d389d2807713e9ee8b3feb68bbf00c8130c4e8f9@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T003000Z
+DTEND:20270103T023000Z
+SUMMARY:Smile at Last
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#smile\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#smile
+END:VEVENT
+BEGIN:VEVENT
+UID:bc927b49e653848dab3738a77d98cc8da0fd1733@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T030000Z
+DTEND:20270103T050000Z
+SUMMARY:Lightning Over Braddock
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#lightn
+ ing\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#lightning
+END:VEVENT
+BEGIN:VEVENT
+UID:787b2e4bc3238105a263ea2f36451c3d44814418@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T045500Z
+DTEND:20270103T065500Z
+SUMMARY:Die Hard Dracula
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#dracul
+ a\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#dracula
+END:VEVENT
+BEGIN:VEVENT
+UID:444a3c985ad1e71aee0a290ff6386bfe5f86df66@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T200000Z
+DTEND:20270103T220000Z
+SUMMARY:Fist Church
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/fist-church/\nFrom Pushpin NYC
+ : https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/fist-church/
+END:VEVENT
+BEGIN:VEVENT
+UID:6285cece79634b1912d973cc25e6befd659dc78f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T220000Z
+DTEND:20270104T000000Z
+SUMMARY:I Have Graduated
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#gradua
+ ted\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#graduated
+END:VEVENT
+BEGIN:VEVENT
+UID:7ab910d228dc9d8ae2575fef9a482242b2931968@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T003000Z
+DTEND:20270104T023000Z
+SUMMARY:Empire City
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#empire
+ \nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#empire
+END:VEVENT
+BEGIN:VEVENT
+UID:e7c893e49da97b3e44852b7b1e197c4501001217@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T030000Z
+DTEND:20270104T050000Z
+SUMMARY:Ori
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#ori\nF
+ rom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#ori
+END:VEVENT
+BEGIN:VEVENT
+UID:e31d63783ab6bf613398afbd5e2f385aeffe66d5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T003000Z
+DTEND:20270105T023000Z
+SUMMARY:Analife
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#analif
+ e\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#analife
+END:VEVENT
+BEGIN:VEVENT
+UID:534d91962048c04dfaa51db42d54a81b5435ff9d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270105T030000Z
+DTEND:20270105T050000Z
+SUMMARY:Stormy Monday
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#stormy
+ \nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#stormy
+END:VEVENT
+BEGIN:VEVENT
+UID:3f169b7f49445f58c5b9f889cbc805705471588a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T030000Z
+DTEND:20270106T050000Z
+SUMMARY:Frank Heath PGM
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#heath\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#heath
+END:VEVENT
+BEGIN:VEVENT
+UID:5c1f8b3174650676cd530cabaf489e7c68555b6a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T003000Z
+DTEND:20270107T023000Z
+SUMMARY:Revelations of Divine Love + Q&A
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#revela
+ tions\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#revelations
+END:VEVENT
+BEGIN:VEVENT
+UID:253a49668ba0a3d37d9558f264a71bd8daf61062@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T030000Z
+DTEND:20270107T050000Z
+SUMMARY:Smile at Last
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#smile\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#smile
+END:VEVENT
+BEGIN:VEVENT
+UID:3e5b0c2d8bfb50186d01930f874ea82961ec97a7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T003000Z
+DTEND:20270108T023000Z
+SUMMARY:Nostos: The Return
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#nostos
+ \nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#nostos
+END:VEVENT
+BEGIN:VEVENT
+UID:a089171b95e3bf01875c7a327a9d1ab7617655e7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T030000Z
+DTEND:20270108T050000Z
+SUMMARY:Dangerous Seductress
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#danger
+ ous\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#dangerous
+END:VEVENT
+BEGIN:VEVENT
+UID:c7392911d1ed7cde24646a287518849c92dde5b8@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T220000Z
+DTEND:20270109T000000Z
+SUMMARY:The Crow double feature
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#ohio\n
+ From Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#ohio
+END:VEVENT
+BEGIN:VEVENT
+UID:3411bda7046ddd82856d4a75086f81af3f4f6421@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T003000Z
+DTEND:20270109T023000Z
+SUMMARY:Workingman's Death
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#death\
+ nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#death
+END:VEVENT
+BEGIN:VEVENT
+UID:ded6963cbc65e1e4a28ff7d389192125c1a75858@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T030000Z
+DTEND:20270109T050000Z
+SUMMARY:Dadetown
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#dadeto
+ wn\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#dadetown
+END:VEVENT
+BEGIN:VEVENT
+UID:7c0034f55ebbf295d1909e929ef98021a81cb8a4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T045500Z
+DTEND:20270109T065500Z
+SUMMARY:Motorama
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#motora
+ ma\nFrom Pushpin NYC: https://pushpin.city/nyc/
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#motorama
+END:VEVENT
+END:VCALENDAR

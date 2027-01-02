@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14116e4aaeb3383c0c67336a99aec47755853a80@pushpin.city
+DTSTAMP:20270321T000000Z
+DTSTART:20270322T000000Z
+DTEND:20270322T020000Z
+SUMMARY:Welcome to Night Vale: Attack of the Space People
+LOCATION:Royale\, 279 Tremont St\, Boston\, MA 02116
+DESCRIPTION:https://www.axs.com/events/1695454/welcome-to-night-vale-attack
+ -of-the-space-people-tickets
+URL:https://www.axs.com/events/1695454/welcome-to-night-vale-attack-of-the-
+ space-people-tickets
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a01d03943554caa64cd700e44d8c2f7867b82d76@pushpin.city
+DTSTAMP:20270226T000000Z
+DTSTART:20270227T010000Z
+DTEND:20270227T030000Z
+SUMMARY:Living Sound Lab
+LOCATION:ISSUE Project Room\, 22 Boerum Pl\, Brooklyn\, NY 11201
+DESCRIPTION:https://issueprojectroom.org/event/living-sound-lab
+URL:https://issueprojectroom.org/event/living-sound-lab
+END:VEVENT
+END:VCALENDAR

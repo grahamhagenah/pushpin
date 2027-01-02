@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e677f874fb65ed04ef490b4fdd34a1b802294d38@pushpin.city
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Until we get to the core / Hasta llegar al meollo
+LOCATION:Mass MoCA\, 1040 Mass MoCA Way\, North Adams\, MA 01247
+DESCRIPTION:https://massmoca.org/event/until-we-get-to-the-core-hasta-llega
+ r-al-meollo/
+URL:https://massmoca.org/event/until-we-get-to-the-core-hasta-llegar-al-meo
+ llo/
+END:VEVENT
+END:VCALENDAR

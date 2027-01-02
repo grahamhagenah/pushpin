@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de325ed0b5b1fd9e311b65566338c189d44987d8@pushpin.city
+DTSTAMP:20270227T000000Z
+DTSTART:20270228T020000Z
+DTEND:20270228T040000Z
+SUMMARY:Buffalo Rose
+LOCATION:Parlor Room\, 32 Masonic St\, Northampton\, MA 01060
+DESCRIPTION:https://theparlorroom.my.salesforce-sites.com/ticket/#/instance
+ s/a0FV500000OhH2zMAF
+URL:https://theparlorroom.my.salesforce-sites.com/ticket/#/instances/a0FV50
+ 0000OhH2zMAF
+END:VEVENT
+END:VCALENDAR

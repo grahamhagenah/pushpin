@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6fe114c736378bbb4694600e30e50e8ab58333d7@pushpin.city
+DTSTAMP:20270219T000000Z
+DTSTART:20270220T000000Z
+DTEND:20270220T020000Z
+SUMMARY:The Ives Collective performs Eric Sawyer's new dramatic song cycle:
+  "Who Am I?"
+LOCATION:Amherst College\, 220 South Pleasant St\, Amherst\, MA 01002
+DESCRIPTION:https://www.amherst.edu/academiclife/departments/music/events/n
+ ode/944940
+URL:https://www.amherst.edu/academiclife/departments/music/events/node/9449
+ 40
+END:VEVENT
+END:VCALENDAR

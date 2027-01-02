@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3b64c942d736dc9e63c8a5f27d15c85717a60853@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T233000Z
+DTEND:20270105T013000Z
+SUMMARY:Steal This Story\, Please!
+LOCATION:IFC Center\, 323 Sixth Ave\, New York\, NY 10014
+DESCRIPTION:https://www.ifccenter.com/films/steal-this-story-please/
+URL:https://www.ifccenter.com/films/steal-this-story-please/
+END:VEVENT
+END:VCALENDAR

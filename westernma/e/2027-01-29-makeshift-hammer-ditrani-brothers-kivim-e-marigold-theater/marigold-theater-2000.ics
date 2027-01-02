@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a0147b3eb98d4b37ec07a9c73a79f269e9d800a4@pushpin.city
+DTSTAMP:20270129T000000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T030000Z
+SUMMARY:Makeshift Hammer // DiTrani Brothers // Kivimäe
+LOCATION:Marigold Theater\, 84 Cottage St\, Easthampton\, MA 01027
+DESCRIPTION:https://marigold.org/makeshift-hammer-ditrani-brothers-kivimae/
+URL:https://marigold.org/makeshift-hammer-ditrani-brothers-kivimae/
+END:VEVENT
+END:VCALENDAR

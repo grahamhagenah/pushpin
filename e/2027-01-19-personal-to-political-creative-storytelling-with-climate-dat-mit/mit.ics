@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5f08924509bab527583a0be176d541d2f1f9eda6@pushpin.city
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Personal to Political: Creative Storytelling with Climate Data
+LOCATION:MIT\, 77 Massachusetts Ave\, Cambridge\, MA 02139
+DESCRIPTION:https://calendar.mit.edu/event/personal-to-political-creative-s
+ torytelling-with-climate-data
+URL:https://calendar.mit.edu/event/personal-to-political-creative-storytell
+ ing-with-climate-data
+END:VEVENT
+END:VCALENDAR

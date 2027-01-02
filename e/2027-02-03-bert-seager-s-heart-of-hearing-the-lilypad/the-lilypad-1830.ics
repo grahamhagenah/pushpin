@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dbf6455832f1c6015b8edc1db92f7ee5aa30389a@pushpin.city
+DTSTAMP:20270203T000000Z
+DTSTART:20270203T233000Z
+DTEND:20270204T013000Z
+SUMMARY:Bert Seager's Heart of Hearing
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+DESCRIPTION:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-he
+ aring
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing
+END:VEVENT
+END:VCALENDAR

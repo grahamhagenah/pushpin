@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ffef23e7a3abd0c5d453e5106ad4607be6b6bde6@pushpin.city
+DTSTAMP:20270115T000000Z
+DTSTART:20270116T001500Z
+DTEND:20270116T021500Z
+SUMMARY:The Beekeeper 2
+LOCATION:Beacon Cinema\, 57 North St\, Pittsfield\, MA 01201
+DESCRIPTION:https://www.phoenixmovies.net/movies/the-beekeeper-2/HO00001828
+URL:https://www.phoenixmovies.net/movies/the-beekeeper-2/HO00001828
+END:VEVENT
+END:VCALENDAR

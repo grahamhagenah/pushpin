@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07e71b44da0e34c04377b981dc3c9c2ade030438@pushpin.city
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:On Wonder:
+LOCATION:Mass MoCA\, 1040 Mass MoCA Way\, North Adams\, MA 01247
+DESCRIPTION:https://massmoca.org/event/save-the-dateon-wonder-a-public-expl
+ oration-of-uncommon-creativity/
+URL:https://massmoca.org/event/save-the-dateon-wonder-a-public-exploration-
+ of-uncommon-creativity/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d3cc4198232f52ce046b72ba75fe2980577d8d45@pushpin.city
+DTSTAMP:20270110T000000Z
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
+SUMMARY:The Hustler
+LOCATION:Nitehawk Williamsburg\, 136 Metropolitan Ave\, Brooklyn\, NY 11249
+DESCRIPTION:https://nitehawkcinema.com/williamsburg/movies/the-hustler/
+URL:https://nitehawkcinema.com/williamsburg/movies/the-hustler/
+END:VEVENT
+END:VCALENDAR

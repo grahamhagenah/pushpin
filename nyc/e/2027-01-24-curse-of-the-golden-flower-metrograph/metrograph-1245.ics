@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e9383f75ead1c150d64009f96e5cebf41ad5538@pushpin.city
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T174500Z
+DTEND:20270124T194500Z
+SUMMARY:Curse of the Golden Flower
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999005188-curse-of-the-golden-flow
+ er/
+URL:https://metrograph.com/film/9999005188-curse-of-the-golden-flower/
+END:VEVENT
+END:VCALENDAR

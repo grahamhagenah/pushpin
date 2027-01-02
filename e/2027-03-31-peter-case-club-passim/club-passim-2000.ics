@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3b6c7619e12d6a363accf9a0ebda348ad66ab6f8@pushpin.city
+DTSTAMP:20270331T000000Z
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+SUMMARY:Peter Case
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/peter-case/
+URL:https://www.passim.org/live-music/events/peter-case/
+END:VEVENT
+END:VCALENDAR

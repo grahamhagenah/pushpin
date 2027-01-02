@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5eb31cc01ae6e75b4a87bf4ffe5a59ae8ae8728@pushpin.city
+DTSTAMP:20270304T000000Z
+DTSTART:20270305T003000Z
+DTEND:20270305T023000Z
+SUMMARY:Michael Mayo
+LOCATION:UMass Fine Arts Center\, 151 Presidents Dr\, Amherst\, MA 01003
+DESCRIPTION:https://arts.umass.edu/performing-arts/events/2026-2027/michael
+ -mayo
+URL:https://arts.umass.edu/performing-arts/events/2026-2027/michael-mayo
+END:VEVENT
+END:VCALENDAR

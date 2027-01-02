@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3df0fb79af23cabd14788ac08cd38312844f5676@pushpin.city
+DTSTAMP:20270326T000000Z
+DTSTART:20270326T230000Z
+DTEND:20270327T010000Z
+SUMMARY:Red NOT Chili Peppers
+LOCATION:Paradise\, 967 Commonwealth Ave\, Boston\, MA 02215
+DESCRIPTION:https://www.ticketmaster.com/red-not-chili-peppers-boston-massa
+ chusetts-03-26-2027/event/01006547C66A3321
+URL:https://www.ticketmaster.com/red-not-chili-peppers-boston-massachusetts
+ -03-26-2027/event/01006547C66A3321
+END:VEVENT
+END:VCALENDAR

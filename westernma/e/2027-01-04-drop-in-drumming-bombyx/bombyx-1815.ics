@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:23804a3ea1fdea5bf13b2a114cd738c1e9dea3de@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T231500Z
+DTEND:20270105T011500Z
+SUMMARY:Drop-in Drumming
+LOCATION:Bombyx\, 130 Pine St\, Florence\, MA 01062
+DESCRIPTION:https://bombyx.live/events/drop-in-drumming-2/
+URL:https://bombyx.live/events/drop-in-drumming-2/
+END:VEVENT
+END:VCALENDAR

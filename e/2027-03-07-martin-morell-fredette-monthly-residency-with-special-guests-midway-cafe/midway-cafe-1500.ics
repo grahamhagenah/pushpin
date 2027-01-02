@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bbce4cdd96466c614ef2a3f04c55e2e15f81af18@pushpin.city
+DTSTAMP:20270307T000000Z
+DTSTART:20270307T200000Z
+DTEND:20270307T220000Z
+SUMMARY:Martin / Morell / Fredette (monthly residency) with special guests!
+LOCATION:Midway Cafe\, 3496 Washington St\, Boston\, MA 02130
+DESCRIPTION:https://tockify.com/midwaycafejp/detail/1474/1804449600000
+URL:https://tockify.com/midwaycafejp/detail/1474/1804449600000
+END:VEVENT
+END:VCALENDAR

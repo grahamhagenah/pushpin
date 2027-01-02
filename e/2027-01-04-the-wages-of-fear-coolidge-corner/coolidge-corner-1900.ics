@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f1bf5c72d49eb6830fa8e72c64bc6675419e71ce@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270105T000000Z
+DTEND:20270105T020000Z
+SUMMARY:The Wages of Fear
+LOCATION:Coolidge Corner\, 290 Harvard St\, Brookline\, MA 02446
+DESCRIPTION:https://coolidge.org/films/wages-fear
+URL:https://coolidge.org/films/wages-fear
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8931b3950ee00c4b53c146d03b61a800e12c09b3@pushpin.city
+DTSTAMP:20270305T000000Z
+DTSTART:20270306T013000Z
+DTEND:20270306T033000Z
+SUMMARY:SuperSonic - North America’s Tribute To Oasis
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.sinclaircambridge.com/events/detail/1698558
+URL:https://www.sinclaircambridge.com/events/detail/1698558
+END:VEVENT
+END:VCALENDAR

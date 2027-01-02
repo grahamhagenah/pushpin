@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2842e0abb5b2c33330e711cbf37a25d0ba84fca2@pushpin.city
+DTSTAMP:20270227T000000Z
+DTSTART:20270227T210000Z
+DTEND:20270227T230000Z
+SUMMARY:Amber Angelina
+LOCATION:Toad\, 1912 Massachusetts Ave\, Cambridge\, MA 02140
+DESCRIPTION:https://www.mccarthystoad.com/calendar
+URL:https://www.mccarthystoad.com/calendar
+END:VEVENT
+END:VCALENDAR

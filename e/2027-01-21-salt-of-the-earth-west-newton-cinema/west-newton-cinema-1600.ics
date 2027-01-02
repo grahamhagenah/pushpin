@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afed13b3d9e6b47a401eca822e04c840ded4a22f@pushpin.city
+DTSTAMP:20270121T000000Z
+DTSTART:20270121T210000Z
+DTEND:20270121T230000Z
+SUMMARY:Salt Of The Earth
+LOCATION:West Newton Cinema\, 1296 Washington St\, Newton\, MA 02465
+DESCRIPTION:https://www.westnewtoncinema.com/movie/salt-of-the-earth
+URL:https://www.westnewtoncinema.com/movie/salt-of-the-earth
+END:VEVENT
+END:VCALENDAR

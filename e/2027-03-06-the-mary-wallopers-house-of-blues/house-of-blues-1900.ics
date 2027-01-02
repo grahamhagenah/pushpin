@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24c677e26038ce339d2f61fed5b4f651b95f9c53@pushpin.city
+DTSTAMP:20270306T000000Z
+DTSTART:20270307T000000Z
+DTEND:20270307T020000Z
+SUMMARY:The Mary Wallopers
+LOCATION:House of Blues\, 15 Lansdowne St\, Boston\, MA 02215
+DESCRIPTION:https://www.ticketmaster.com/the-mary-wallopers-boston-massachu
+ setts-03-06-2027/event/01006502EC2F866C
+URL:https://www.ticketmaster.com/the-mary-wallopers-boston-massachusetts-03
+ -06-2027/event/01006502EC2F866C
+END:VEVENT
+END:VCALENDAR

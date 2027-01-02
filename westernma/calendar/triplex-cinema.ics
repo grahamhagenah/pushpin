@@ -1,0 +1,523 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pushpin Western Mass · Triplex Cinema
+X-WR-CALDESC:What’s coming up at Triplex Cinema\, from Pushpin Western Ma
+ ss.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:73fa28d3127ad92631dd994661ab24266fb26179@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T173000Z
+DTEND:20270102T193000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:30pm\, 4pm\, 7:30pm\nBeloved heroes from three distin
+ ct universes are set on a deadly collision course and face an existential 
+ threat unlike anything they've ever encountered.\nhttps://www.thetriplex.o
+ rg/movie/avengers-doomsday\nFrom Pushpin Western Mass: https://pushpin.cit
+ y/westernma/
+URL:https://www.thetriplex.org/movie/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:8991921cd508ac5a29c02689c63d9674b4d7c50a@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T174500Z
+DTEND:20270102T194500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:45pm\, 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman i
+ s cast in a bit part at a small community theater\, she transforms from a 
+ shy\, unassuming housewife into a zealous method actor willing to do anyth
+ ing to protect the artistic integrity of her marginal role—even if it me
+ ans waging war against the show’s domineering director.\nhttps://www.the
+ triplex.org/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:8c2265708458302183f640aba056745cb71825e0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T180000Z
+DTEND:20270102T200000Z
+SUMMARY:Dune Part Three
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 1pm\, 4:15pm\, 7:45pm\nEmperor Paul Atreides faces the f
+ allout from his ascent to power as political plots and a galaxy-wide holy 
+ war endanger the future only he can see.\nhttps://www.thetriplex.org/movie
+ /dune-part-three\nFrom Pushpin Western Mass: https://pushpin.city/westernm
+ a/
+URL:https://www.thetriplex.org/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:6ddfc5dbd016e2ae5d908afa5d3cd5b62e6d26b4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:Werwulf
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 2pm\, 5pm\, 8pm\nA harrowing tale of devotion\, damnatio
+ n and the devil within.\nhttps://www.thetriplex.org/movie/werwulf\nFrom Pu
+ shpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.thetriplex.org/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:ef54eb5d4ea0f191c55866436c1123bdc07ce7a0@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T173000Z
+DTEND:20270103T193000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:30pm\, 4pm\, 7:30pm\nBeloved heroes from three distin
+ ct universes are set on a deadly collision course and face an existential 
+ threat unlike anything they've ever encountered.\nhttps://www.thetriplex.o
+ rg/movie/avengers-doomsday\nFrom Pushpin Western Mass: https://pushpin.cit
+ y/westernma/
+URL:https://www.thetriplex.org/movie/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:4127cc7d1151d1b045b7f034a3dcd9eab7c75ac8@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T174500Z
+DTEND:20270103T194500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:45pm\, 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman i
+ s cast in a bit part at a small community theater\, she transforms from a 
+ shy\, unassuming housewife into a zealous method actor willing to do anyth
+ ing to protect the artistic integrity of her marginal role—even if it me
+ ans waging war against the show’s domineering director.\nhttps://www.the
+ triplex.org/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:0e64059b31e156393f7bce00953b3510529c0479@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T180000Z
+DTEND:20270103T200000Z
+SUMMARY:Dune Part Three
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 1pm\, 4:15pm\, 7:45pm\nEmperor Paul Atreides faces the f
+ allout from his ascent to power as political plots and a galaxy-wide holy 
+ war endanger the future only he can see.\nhttps://www.thetriplex.org/movie
+ /dune-part-three\nFrom Pushpin Western Mass: https://pushpin.city/westernm
+ a/
+URL:https://www.thetriplex.org/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:0e990b923e1281ff84c95434c92a886b8ec3e976@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270103T190000Z
+DTEND:20270103T210000Z
+SUMMARY:Werwulf
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 2pm\, 5pm\, 8pm\nA harrowing tale of devotion\, damnatio
+ n and the devil within.\nhttps://www.thetriplex.org/movie/werwulf\nFrom Pu
+ shpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.thetriplex.org/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:983f41e7cbd751a5c22617ed255d3242284d9380@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T201500Z
+DTEND:20270104T221500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman is cast in 
+ a bit part at a small community theater\, she transforms from a shy\, unas
+ suming housewife into a zealous method actor willing to do anything to pro
+ tect the artistic integrity of her marginal role—even if it means waging
+  war against the show’s domineering director.\nhttps://www.thetriplex.or
+ g/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.city/western
+ ma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:64937e5c6b54d87d7bfaa536512fb889b375d54f@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T210000Z
+DTEND:20270104T230000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 4pm\, 7:30pm\nBeloved heroes from three distinct univers
+ es are set on a deadly collision course and face an existential threat unl
+ ike anything they've ever encountered.\nhttps://www.thetriplex.org/movie/a
+ vengers-doomsday\nFrom Pushpin Western Mass: https://pushpin.city/westernm
+ a/
+URL:https://www.thetriplex.org/movie/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:134441f4e78c534a4f79b00cc795bb138fcd0fcf@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T211500Z
+DTEND:20270104T231500Z
+SUMMARY:Dune Part Three
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 4:15pm\, 7:45pm\nEmperor Paul Atreides faces the fallout
+  from his ascent to power as political plots and a galaxy-wide holy war en
+ danger the future only he can see.\nhttps://www.thetriplex.org/movie/dune-
+ part-three\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.thetriplex.org/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:87f567ded0f2665920ce08e27237b8af050e1ac8@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270104T220000Z
+DTEND:20270105T000000Z
+SUMMARY:Werwulf
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 5pm\, 8pm\nA harrowing tale of devotion\, damnation and 
+ the devil within.\nhttps://www.thetriplex.org/movie/werwulf\nFrom Pushpin 
+ Western Mass: https://pushpin.city/westernma/
+URL:https://www.thetriplex.org/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:3fcb6dcc4d0f65e780e2c11dbf818880fdae96c1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T201500Z
+DTEND:20270106T221500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman is cast in 
+ a bit part at a small community theater\, she transforms from a shy\, unas
+ suming housewife into a zealous method actor willing to do anything to pro
+ tect the artistic integrity of her marginal role—even if it means waging
+  war against the show’s domineering director.\nhttps://www.thetriplex.or
+ g/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.city/western
+ ma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:680754df83b6160fd5e7cbf2955950ddb2a290bb@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T210000Z
+DTEND:20270106T230000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 4pm\, 7:30pm\nBeloved heroes from three distinct univers
+ es are set on a deadly collision course and face an existential threat unl
+ ike anything they've ever encountered.\nhttps://www.thetriplex.org/movie/a
+ vengers-doomsday\nFrom Pushpin Western Mass: https://pushpin.city/westernm
+ a/
+URL:https://www.thetriplex.org/movie/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:f2b8a84f583944b56f889dc95c16286b20ac78e8@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T211500Z
+DTEND:20270106T231500Z
+SUMMARY:Dune Part Three
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 4:15pm\, 7:45pm\nEmperor Paul Atreides faces the fallout
+  from his ascent to power as political plots and a galaxy-wide holy war en
+ danger the future only he can see.\nhttps://www.thetriplex.org/movie/dune-
+ part-three\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.thetriplex.org/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:e81784e9441942d76a5018fe0416f1d21f36fe82@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270106T220000Z
+DTEND:20270107T000000Z
+SUMMARY:Werwulf
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 5pm\, 8pm\nA harrowing tale of devotion\, damnation and 
+ the devil within.\nhttps://www.thetriplex.org/movie/werwulf\nFrom Pushpin 
+ Western Mass: https://pushpin.city/westernma/
+URL:https://www.thetriplex.org/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:2982438b280bb10091bef346338487c5f76e7604@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T173000Z
+DTEND:20270107T193000Z
+SUMMARY:Avengers: Doomsday
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:30pm\, 4pm\, 7:30pm\nBeloved heroes from three distin
+ ct universes are set on a deadly collision course and face an existential 
+ threat unlike anything they've ever encountered.\nhttps://www.thetriplex.o
+ rg/movie/avengers-doomsday\nFrom Pushpin Western Mass: https://pushpin.cit
+ y/westernma/
+URL:https://www.thetriplex.org/movie/avengers-doomsday
+END:VEVENT
+BEGIN:VEVENT
+UID:0d03e3e9e15c44f48bd8235ddc9323c4c936c2d4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T174500Z
+DTEND:20270107T194500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:45pm\, 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman i
+ s cast in a bit part at a small community theater\, she transforms from a 
+ shy\, unassuming housewife into a zealous method actor willing to do anyth
+ ing to protect the artistic integrity of her marginal role—even if it me
+ ans waging war against the show’s domineering director.\nhttps://www.the
+ triplex.org/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:e417b203db9de668ac06bf78b2d509e1073132e4@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T180000Z
+DTEND:20270107T200000Z
+SUMMARY:Dune Part Three
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 1pm\, 4:15pm\, 7:45pm\nEmperor Paul Atreides faces the f
+ allout from his ascent to power as political plots and a galaxy-wide holy 
+ war endanger the future only he can see.\nhttps://www.thetriplex.org/movie
+ /dune-part-three\nFrom Pushpin Western Mass: https://pushpin.city/westernm
+ a/
+URL:https://www.thetriplex.org/movie/dune-part-three
+END:VEVENT
+BEGIN:VEVENT
+UID:3b3ba761415c42ae38855166361afe549db72581@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270107T190000Z
+DTEND:20270107T210000Z
+SUMMARY:Werwulf
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 2pm\, 5pm\, 8pm\nA harrowing tale of devotion\, damnatio
+ n and the devil within.\nhttps://www.thetriplex.org/movie/werwulf\nFrom Pu
+ shpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.thetriplex.org/movie/werwulf
+END:VEVENT
+BEGIN:VEVENT
+UID:f4687cd534425a111b245f5176440ff04078c3a1@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T174500Z
+DTEND:20270108T194500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:45pm\, 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman i
+ s cast in a bit part at a small community theater\, she transforms from a 
+ shy\, unassuming housewife into a zealous method actor willing to do anyth
+ ing to protect the artistic integrity of her marginal role—even if it me
+ ans waging war against the show’s domineering director.\nhttps://www.the
+ triplex.org/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:0beae927eeda09c20602a919b16639f1c211c677@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270108T183000Z
+DTEND:20270108T203000Z
+SUMMARY:Artificial
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7:30pm\nIn November 2023\, amidst the 
+ height of a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with 
+ the company board to make one of the defining decisions that has drastical
+ ly reshaped the company as we know it\, the firing of current CEO Sam Altm
+ an. This controversial decision would lead to immense backlash\, ultimatel
+ y resulting in Altman's return five days later.\nhttps://www.thetriplex.or
+ g/movie/artificial\nFrom Pushpin Western Mass: https://pushpin.city/wester
+ nma/
+URL:https://www.thetriplex.org/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:efdaf165a684f9c4e8f68f96f4930529c2b8c434@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T174500Z
+DTEND:20270109T194500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:45pm\, 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman i
+ s cast in a bit part at a small community theater\, she transforms from a 
+ shy\, unassuming housewife into a zealous method actor willing to do anyth
+ ing to protect the artistic integrity of her marginal role—even if it me
+ ans waging war against the show’s domineering director.\nhttps://www.the
+ triplex.org/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:0410fdfd9b5c58fa7d3f8bbf9f63f30f51463506@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270109T183000Z
+DTEND:20270109T203000Z
+SUMMARY:Artificial
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7:30pm\nIn November 2023\, amidst the 
+ height of a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with 
+ the company board to make one of the defining decisions that has drastical
+ ly reshaped the company as we know it\, the firing of current CEO Sam Altm
+ an. This controversial decision would lead to immense backlash\, ultimatel
+ y resulting in Altman's return five days later.\nhttps://www.thetriplex.or
+ g/movie/artificial\nFrom Pushpin Western Mass: https://pushpin.city/wester
+ nma/
+URL:https://www.thetriplex.org/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:4ff2ab5d43661a395988630e5554992686e4f3a2@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T174500Z
+DTEND:20270110T194500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:45pm\, 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman i
+ s cast in a bit part at a small community theater\, she transforms from a 
+ shy\, unassuming housewife into a zealous method actor willing to do anyth
+ ing to protect the artistic integrity of her marginal role—even if it me
+ ans waging war against the show’s domineering director.\nhttps://www.the
+ triplex.org/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:de9726e4a722b4660a07775cbf956354730bf023@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270110T183000Z
+DTEND:20270110T203000Z
+SUMMARY:Artificial
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7:30pm\nIn November 2023\, amidst the 
+ height of a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with 
+ the company board to make one of the defining decisions that has drastical
+ ly reshaped the company as we know it\, the firing of current CEO Sam Altm
+ an. This controversial decision would lead to immense backlash\, ultimatel
+ y resulting in Altman's return five days later.\nhttps://www.thetriplex.or
+ g/movie/artificial\nFrom Pushpin Western Mass: https://pushpin.city/wester
+ nma/
+URL:https://www.thetriplex.org/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:07b6874b4c25d529abc8584d3f90a970eb5bcb63@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T201500Z
+DTEND:20270111T221500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman is cast in 
+ a bit part at a small community theater\, she transforms from a shy\, unas
+ suming housewife into a zealous method actor willing to do anything to pro
+ tect the artistic integrity of her marginal role—even if it means waging
+  war against the show’s domineering director.\nhttps://www.thetriplex.or
+ g/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.city/western
+ ma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:582b90a111b0aa8096a1028854d024007d0e67f5@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270111T213000Z
+DTEND:20270111T233000Z
+SUMMARY:Artificial
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 4:30pm\, 7:30pm\nIn November 2023\, amidst the height of
+  a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with the compa
+ ny board to make one of the defining decisions that has drastically reshap
+ ed the company as we know it\, the firing of current CEO Sam Altman. This 
+ controversial decision would lead to immense backlash\, ultimately resulti
+ ng in Altman's return five days later.\nhttps://www.thetriplex.org/movie/a
+ rtificial\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.thetriplex.org/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:134b28bfa028e9535ca36a523d31ee54e1346537@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T201500Z
+DTEND:20270113T221500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman is cast in 
+ a bit part at a small community theater\, she transforms from a shy\, unas
+ suming housewife into a zealous method actor willing to do anything to pro
+ tect the artistic integrity of her marginal role—even if it means waging
+  war against the show’s domineering director.\nhttps://www.thetriplex.or
+ g/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.city/western
+ ma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b962c7f3052b71e1147769c9d26e9d7d1a13a7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270113T213000Z
+DTEND:20270113T233000Z
+SUMMARY:Artificial
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 4:30pm\, 7:30pm\nIn November 2023\, amidst the height of
+  a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with the compa
+ ny board to make one of the defining decisions that has drastically reshap
+ ed the company as we know it\, the firing of current CEO Sam Altman. This 
+ controversial decision would lead to immense backlash\, ultimately resulti
+ ng in Altman's return five days later.\nhttps://www.thetriplex.org/movie/a
+ rtificial\nFrom Pushpin Western Mass: https://pushpin.city/westernma/
+URL:https://www.thetriplex.org/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:654d5428d7514ec3678a09afd407766e4906eab7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T174500Z
+DTEND:20270114T194500Z
+SUMMARY:The Debut
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 12:45pm\, 3:15pm\, 5:45pm\, 8:15pm\nWhen Mona Friedman i
+ s cast in a bit part at a small community theater\, she transforms from a 
+ shy\, unassuming housewife into a zealous method actor willing to do anyth
+ ing to protect the artistic integrity of her marginal role—even if it me
+ ans waging war against the show’s domineering director.\nhttps://www.the
+ triplex.org/movie/the-debut\nFrom Pushpin Western Mass: https://pushpin.ci
+ ty/westernma/
+URL:https://www.thetriplex.org/movie/the-debut
+END:VEVENT
+BEGIN:VEVENT
+UID:a53b8c107a2e89c04bc7ae8ddb68a23554c29122@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270114T183000Z
+DTEND:20270114T203000Z
+SUMMARY:Artificial
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Times: 1:30pm\, 4:30pm\, 7:30pm\nIn November 2023\, amidst the 
+ height of a global AI boom\, OpenAI co-founder Ilya Sutskever teamed with 
+ the company board to make one of the defining decisions that has drastical
+ ly reshaped the company as we know it\, the firing of current CEO Sam Altm
+ an. This controversial decision would lead to immense backlash\, ultimatel
+ y resulting in Altman's return five days later.\nhttps://www.thetriplex.or
+ g/movie/artificial\nFrom Pushpin Western Mass: https://pushpin.city/wester
+ nma/
+URL:https://www.thetriplex.org/movie/artificial
+END:VEVENT
+BEGIN:VEVENT
+UID:440086001da8104e68dfedf4015892a338efd55d@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+SUMMARY:The Cider House Rules
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Celebrate the legacy of Sir Michael Caine when we screen The Ci
+ der House Rules on January 21st! Filmed throughout New England (including 
+ downtown Great Barrington!)\, Caine earned his second Academy Award® for 
+ this John Irving adaptation about an orphan (Tobey Maguire) who sets out t
+ o see the world after growing up under the care of a doting doctor (Caine)
+  and falls in love with the girlfriend (Charlize Theron) of a soldier (Pau
+ l Rudd) fighting overseas in World War II.\nhttps://www.thetriplex.org/mov
+ ie/the-cider-house-rules\nFrom Pushpin Western Mass: https://pushpin.city/
+ westernma/
+URL:https://www.thetriplex.org/movie/the-cider-house-rules
+END:VEVENT
+BEGIN:VEVENT
+UID:096f87d7770d68f90a87714a7d52f9cc4ba4e6d7@pushpin.city
+DTSTAMP:20270102T180020Z
+DTSTART:20270126T010000Z
+DTEND:20270126T030000Z
+SUMMARY:Mishmash and No Comply Present: Tim and Eric's Billion Dollar Movie
+LOCATION:Triplex Cinema\, 70 Railroad St\, Great Barrington\, MA 01230
+DESCRIPTION:Dismissed by critics when it premiered 15 years ago (“A nause
+ ating child's nightmare of Sisyphean despair.” - Adam Lee Davies\, Littl
+ e White Lies)\, only Mishmash and No Comply Foods would be brave enough to
+  bring Tim and Eric’s Billion Dollar back to the big screen! Join them o
+ n January 25th for a special screening of Tim Heidecker and Eric Wareheim
+ ’s bizarre and hilarious story of the fictional Tim and Eric\, who reope
+ n a failing mall in an attempt to earn back the billion dollars they waste
+ d on their debut movie.\nhttps://www.thetriplex.org/movie/tim-and-erics-bi
+ llion-dollar-movie\nFrom Pushpin Western Mass: https://pushpin.city/wester
+ nma/
+URL:https://www.thetriplex.org/movie/tim-and-erics-billion-dollar-movie
+END:VEVENT
+END:VCALENDAR

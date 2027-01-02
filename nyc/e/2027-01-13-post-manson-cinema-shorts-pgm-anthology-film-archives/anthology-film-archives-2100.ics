@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:15b28e35cf4f5be5d2d09abe7b4f5f444af6fffb@pushpin.city
+DTSTAMP:20270113T000000Z
+DTSTART:20270114T020000Z
+DTEND:20270114T040000Z
+SUMMARY:Post-Manson Cinema Shorts PGM
+LOCATION:Anthology Film Archives\, 32 Second Ave\, New York\, NY 10003
+DESCRIPTION:https://www.anthologyfilmarchives.org/film_screenings/calendar?
+ view=list&month=01&year=2027#showing-62536
+URL:https://www.anthologyfilmarchives.org/film_screenings/calendar?view=lis
+ t&month=01&year=2027#showing-62536
+END:VEVENT
+END:VCALENDAR

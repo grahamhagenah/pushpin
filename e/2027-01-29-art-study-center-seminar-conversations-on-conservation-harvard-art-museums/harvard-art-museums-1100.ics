@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2ca1fb8341d9fe6a49798ce73f084af27093dae7@pushpin.city
+DTSTAMP:20270129T000000Z
+DTSTART:20270129T160000Z
+DTEND:20270129T180000Z
+SUMMARY:Art Study Center Seminar: Conversations on Conservation
+LOCATION:Harvard Art Museums\, 32 Quincy St\, Cambridge\, MA 02138
+DESCRIPTION:https://harvardartmuseums.org/event/4322
+URL:https://harvardartmuseums.org/event/4322
+END:VEVENT
+END:VCALENDAR

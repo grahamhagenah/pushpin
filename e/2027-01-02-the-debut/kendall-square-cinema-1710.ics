@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17acc61066ca44e77d887b66c7b9d66c9187de75@pushpin.city
+DTSTAMP:20270102T000000Z
+DTSTART:20270102T221000Z
+DTEND:20270103T001000Z
+SUMMARY:The Debut
+LOCATION:Kendall Square Cinema\, 355 Binney St\, Cambridge\, MA 02142
+DESCRIPTION:https://booking.landmarktheatres.com/launch/ticketing/51cb143d-
+ 298a-534a-b508-e277cc982d52
+URL:https://booking.landmarktheatres.com/launch/ticketing/51cb143d-298a-534
+ a-b508-e277cc982d52
+END:VEVENT
+END:VCALENDAR

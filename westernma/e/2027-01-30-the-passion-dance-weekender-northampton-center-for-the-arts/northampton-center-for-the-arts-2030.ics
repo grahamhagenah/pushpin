@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0fa1512227701e89dd00cc7044f90e7251fcd31e@pushpin.city
+DTSTAMP:20270130T000000Z
+DTSTART:20270131T013000Z
+DTEND:20270131T033000Z
+SUMMARY:The Passion: Dance Weekender
+LOCATION:Northampton Center for the Arts\, 33 Hawley St\, Northampton\, MA 
+ 01060
+DESCRIPTION:https://www.nohoarts.org/the-passion-dance-weekender
+URL:https://www.nohoarts.org/the-passion-dance-weekender
+END:VEVENT
+END:VCALENDAR

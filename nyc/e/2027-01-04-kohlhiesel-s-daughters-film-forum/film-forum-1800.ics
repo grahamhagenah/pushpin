@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d3c535d259410b1cfff13c63ab0993788c691b61@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270104T230000Z
+DTEND:20270105T010000Z
+SUMMARY:Kohlhiesel's Daughters
+LOCATION:Film Forum\, 209 W Houston St\, New York\, NY 10014
+DESCRIPTION:https://filmforum.org/film/kohlhiesels-daughters-silent-lubitsc
+ h
+URL:https://filmforum.org/film/kohlhiesels-daughters-silent-lubitsch
+END:VEVENT
+END:VCALENDAR

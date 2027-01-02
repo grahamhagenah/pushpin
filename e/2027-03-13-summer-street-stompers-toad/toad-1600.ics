@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94c68a938d5d426ae0f0a87771efb84e845d7b22@pushpin.city
+DTSTAMP:20270313T000000Z
+DTSTART:20270313T210000Z
+DTEND:20270313T230000Z
+SUMMARY:Summer Street Stompers
+LOCATION:Toad\, 1912 Massachusetts Ave\, Cambridge\, MA 02140
+DESCRIPTION:https://www.mccarthystoad.com/calendar
+URL:https://www.mccarthystoad.com/calendar
+END:VEVENT
+END:VCALENDAR

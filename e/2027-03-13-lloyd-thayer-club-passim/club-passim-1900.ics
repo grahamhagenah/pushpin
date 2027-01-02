@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a287588b1242906f846e34afebafaa359142361a@pushpin.city
+DTSTAMP:20270313T000000Z
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:Lloyd Thayer
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+DESCRIPTION:https://www.passim.org/live-music/events/lloyd-thayer/
+URL:https://www.passim.org/live-music/events/lloyd-thayer/
+END:VEVENT
+END:VCALENDAR

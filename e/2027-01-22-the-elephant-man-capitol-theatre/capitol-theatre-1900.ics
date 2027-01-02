@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8bf263ef0f3d85dfb982a2e3b639673f4248e2ac@pushpin.city
+DTSTAMP:20270122T000000Z
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+SUMMARY:The Elephant Man
+LOCATION:Capitol Theatre\, 204 Massachusetts Ave\, Arlington\, MA 02474
+DESCRIPTION:https://www.capitoltheatreusa.com/movie/the-elephant-man/
+URL:https://www.capitoltheatreusa.com/movie/the-elephant-man/
+END:VEVENT
+END:VCALENDAR

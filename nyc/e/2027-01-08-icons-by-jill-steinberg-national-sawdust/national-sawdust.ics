@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:611689da120c4c6a7d5ce42fd180d7d032edb660@pushpin.city
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:ICONS by Jill Steinberg
+LOCATION:National Sawdust\, 80 N 6th St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.nationalsawdust.org/event/icons-by-jill-steinberg
+URL:https://www.nationalsawdust.org/event/icons-by-jill-steinberg
+END:VEVENT
+END:VCALENDAR

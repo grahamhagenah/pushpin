@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46987d7acf183a2cfb16a13d041b58a3ee703745@pushpin.city
+DTSTAMP:20270104T000000Z
+DTSTART:20270105T003000Z
+DTEND:20270105T023000Z
+SUMMARY:Analife
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#analif
+ e
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#analife
+END:VEVENT
+END:VCALENDAR

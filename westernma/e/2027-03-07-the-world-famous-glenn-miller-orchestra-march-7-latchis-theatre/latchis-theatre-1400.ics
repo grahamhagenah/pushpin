@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Western Mass//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d07d844a25d34f0d87f3b48778cf24bb8feac79e@pushpin.city
+DTSTAMP:20270307T000000Z
+DTSTART:20270307T190000Z
+DTEND:20270307T210000Z
+SUMMARY:The World Famous Glenn Miller Orchestra – March 7
+LOCATION:Latchis Theatre\, 50 Main St\, Brattleboro\, VT 05301
+DESCRIPTION:https://latchis.com/event/the-world-famous-glenn-miller-orchest
+ ra-march-7/
+URL:https://latchis.com/event/the-world-famous-glenn-miller-orchestra-march
+ -7/
+END:VEVENT
+END:VCALENDAR

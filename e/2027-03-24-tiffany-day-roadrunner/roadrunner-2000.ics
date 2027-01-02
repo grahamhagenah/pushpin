@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4789c14c6ce37d4e92b86022aa9dab5bebf86aec@pushpin.city
+DTSTAMP:20270324T000000Z
+DTSTART:20270325T000000Z
+DTEND:20270325T020000Z
+SUMMARY:Tiffany Day
+LOCATION:Roadrunner\, 89 Guest St\, Boston\, MA 02135
+DESCRIPTION:https://www.axs.com/events/1696809/tiffany-day-tickets
+URL:https://www.axs.com/events/1696809/tiffany-day-tickets
+END:VEVENT
+END:VCALENDAR

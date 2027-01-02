@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:104df6f05724bf00211f0be847299409e231b512@pushpin.city
+DTSTAMP:20270123T000000Z
+DTSTART:20270124T014500Z
+DTEND:20270124T034500Z
+SUMMARY:Javier Acevedo selects Carrie
+LOCATION:Metrograph\, 7 Ludlow St\, New York\, NY 10002
+DESCRIPTION:https://metrograph.com/film/9999000198-javier-acevedo-selects-c
+ arrie/
+URL:https://metrograph.com/film/9999000198-javier-acevedo-selects-carrie/
+END:VEVENT
+END:VCALENDAR

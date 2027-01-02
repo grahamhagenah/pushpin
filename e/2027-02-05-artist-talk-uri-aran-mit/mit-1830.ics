@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:64e02a0f884b4aa5c4d1a1fde826101a88511fe2@pushpin.city
+DTSTAMP:20270205T000000Z
+DTSTART:20270205T233000Z
+DTEND:20270206T013000Z
+SUMMARY:Artist Talk: Uri Aran
+LOCATION:MIT\, 20 AMES ST\, Cambridge\, MA 02142
+DESCRIPTION:https://calendar.mit.edu/event/artist-talk-uri-aran
+URL:https://calendar.mit.edu/event/artist-talk-uri-aran
+END:VEVENT
+END:VCALENDAR

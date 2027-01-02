@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e99a107013de6473323161cbce6288504ac9b381@pushpin.city
+DTSTAMP:20270109T000000Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:The Young Americans - David Bowie's 80th Birthday Celebration
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=685
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=685
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:61e6af4573c14c942d0305a06344255e1e667be5@pushpin.city
+DTSTAMP:20270327T000000Z
+DTSTART:20270328T000000Z
+DTEND:20270328T020000Z
+SUMMARY:Keyon Harrold
+LOCATION:The Platform\, 315 Kendall St\, Cambridge\, MA 02142
+DESCRIPTION:https://www.theplatformkendall.org/productions/keyon-harrold-fy
+ 27/
+URL:https://www.theplatformkendall.org/productions/keyon-harrold-fy27/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e91c532ae4f5c7a69046f91b4040d923192c0180@pushpin.city
+DTSTAMP:20270310T000000Z
+DTSTART:20270311T003000Z
+DTEND:20270311T023000Z
+SUMMARY:Brian O’Donovan Legacy Series: Cathal Hayden\, Dónal Murphy & Pa
+ trick Doocey
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1933
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1933
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin Boston//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7d7976ec729f73497b30e531e0ad86cd550e030a@pushpin.city
+DTSTAMP:20270221T000000Z
+DTSTART:20270221T210000Z
+DTEND:20270221T230000Z
+SUMMARY:Brian O’Donovan Legacy Series: Elias Cardoso
+LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
+DESCRIPTION:https://tickets.24hourmusic.com/eventperformances.asp?evt=1961
+URL:https://tickets.24hourmusic.com/eventperformances.asp?evt=1961
+END:VEVENT
+END:VCALENDAR

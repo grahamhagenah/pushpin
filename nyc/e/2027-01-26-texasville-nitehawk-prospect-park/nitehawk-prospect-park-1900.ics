@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24191f644449d681b6b8394d20d9a84522dd5399@pushpin.city
+DTSTAMP:20270126T000000Z
+DTSTART:20270127T000000Z
+DTEND:20270127T020000Z
+SUMMARY:Texasville
+LOCATION:Nitehawk Prospect Park\, 188 Prospect Park West\, Brooklyn\, NY 11
+ 215
+DESCRIPTION:https://nitehawkcinema.com/prospectpark/movies/texasville/
+URL:https://nitehawkcinema.com/prospectpark/movies/texasville/
+END:VEVENT
+END:VCALENDAR

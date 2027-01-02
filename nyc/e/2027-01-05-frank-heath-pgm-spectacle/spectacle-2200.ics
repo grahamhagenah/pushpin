@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pushpin//Pushpin NYC//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9dba4b6c910983fff90a4d2db91fe7b832c1918a@pushpin.city
+DTSTAMP:20270105T000000Z
+DTSTART:20270106T030000Z
+DTEND:20270106T050000Z
+SUMMARY:Frank Heath PGM
+LOCATION:Spectacle\, 124 S 3rd St\, Brooklyn\, NY 11249
+DESCRIPTION:https://www.spectacletheater.com/best-of-spectacle-2026/#heath
+URL:https://www.spectacletheater.com/best-of-spectacle-2026/#heath
+END:VEVENT
+END:VCALENDAR
